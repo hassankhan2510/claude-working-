@@ -13,7 +13,8 @@ export const LogoMark: React.FC<{
 	animate?: boolean;
 	color?: string;
 	glow?: boolean;
-}> = ({size, drawStart = 0, animate = true, color, glow = true}) => {
+	hideDot?: boolean;
+}> = ({size, drawStart = 0, animate = true, color, glow = true, hideDot = false}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 
@@ -63,7 +64,7 @@ export const LogoMark: React.FC<{
 				strokeDasharray={`${arcLength * draw} ${circumference}`}
 				transform="rotate(-105 100 100)"
 			/>
-			<circle cx={100} cy={100} r={15 * Math.max(0, dot)} fill={color ?? colors.redGlow} />
+			{hideDot ? null : <circle cx={100} cy={100} r={15 * Math.max(0, dot)} fill={color ?? colors.redGlow} />}
 		</svg>
 	);
 };

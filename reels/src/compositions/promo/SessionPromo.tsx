@@ -15,7 +15,10 @@ import {Background} from '../../components/Background';
 import {Camera, CutFlash, Grain, LightLeak, Vignette} from '../../components/fx';
 import {KineticCaptions} from '../../components/KineticCaptions';
 import {LogoMark} from '../../components/LogoMark';
+import {HYPE_SCENES} from './hypeScenes';
 import {SCENES, type Speaker} from './scenes';
+
+const ALL_SCENES = {...SCENES, ...HYPE_SCENES};
 
 export type Beat = {type: string; start: number} & Record<string, unknown>;
 
@@ -26,8 +29,10 @@ export type SessionPromoProps = {
 	speaker: Speaker;
 	/** Word in the title drawn larger and in red, e.g. "Microsoft". */
 	highlight: string;
-	/** Short line in the top bar, e.g. "MON 7 DEC · 9 PM PKT". */
-	infoBar: string;
+	/** Short line in the top bar, e.g. "MON 7 DEC · 9 PM PKT". Empty = no top bar. */
+	infoBar?: string;
+	/** How long words stay grouped in the captions (ms). Lower = faster, fewer words. */
+	captionWindowMs?: number;
 	/** Scene list; each beat runs until the next one starts. */
 	beats: Beat[];
 	/** Words that stay red in the captions. */
@@ -73,9 +78,19 @@ const buildCues = (beats: Beat[]): Cue[] => {
 		const rows = (b.rows as {at: number}[] | undefined) ?? [];
 		rows.forEach((r) => cues.push({at: r.at, kind: 'hit'}));
 		for (const key of ['stampAt']) if (typeof b[key] === 'number') cues.push({at: b[key] as number, kind: 'hit'});
-		for (const key of ['pillAt', 'chipAt', 'revealAt', 'tapAt', 'subAt', 'realAt', 'strikeAt'])
+		const lines = (b.lines as {at: number}[] | undefined) ?? [];
+		lines.forEach((l) => cues.push({at: l.at, kind: 'hit'}));
+		const words = (b.words as {at: number}[] | undefined) ?? [];
+		words.forEach((w) => cues.push({at: w.at, kind: 'hit'}));
+		const cards = (b.cards as {at: number}[] | undefined) ?? [];
+		cards.forEach((c) => cues.push({at: c.at, kind: 'whoosh'}));
+		const msgs = (b.messages as {at: number}[] | undefined) ?? [];
+		msgs.forEach((m) => cues.push({at: m.at, kind: 'pop'}));
+		if (b.type === 'flash') cues.push({at: b.start, kind: 'hit'});
+		for (const key of ['finalAt']) if (typeof b[key] === 'number') cues.push({at: b[key] as number, kind: 'hit'});
+		for (const key of ['pillAt', 'chipAt', 'revealAt', 'tapAt', 'subAt', 'realAt', 'strikeAt', 'labelAt'])
 			if (typeof b[key] === 'number') cues.push({at: b[key] as number, kind: 'pop'});
-		if (b.type === 'tag' && typeof b.from === 'number' && typeof b.to === 'number') {
+		if ((b.type === 'tag' || b.type === 'follow') && typeof b.from === 'number' && typeof b.to === 'number') {
 			for (let t = b.from as number; t < (b.to as number); t += 0.16) cues.push({at: t, kind: 'tick'});
 		}
 	});
@@ -91,7 +106,7 @@ export const SessionPromo: React.FC<SessionPromoProps> = (props) => {
 	const idx = Math.max(0, beats.findLastIndex((b) => now >= b.start));
 	const beat = beats[idx];
 	const end = beats[idx + 1]?.start ?? durationInFrames / fps;
-	const Scene = SCENES[beat.type];
+	const Scene = ALL_SCENES[beat.type];
 
 	const cutFrames = useMemo(() => beats.map((b) => Math.round(b.start * fps)), [beats, fps]);
 	const cues = useMemo(() => buildCues(beats), [beats]);
@@ -132,8 +147,8 @@ export const SessionPromo: React.FC<SessionPromoProps> = (props) => {
 				) : null}
 			</Camera>
 
-			<TopBar info={props.infoBar} />
-			<KineticCaptions captions={props.captions} emphasis={props.emphasis} hidden={hidden} />
+			{props.infoBar ? <TopBar info={props.infoBar} /> : null}
+			<KineticCaptions captions={props.captions} emphasis={props.emphasis} hidden={hidden} windowMs={props.captionWindowMs} />
 
 			<CutFlash cutFrames={cutFrames} />
 			<Vignette />

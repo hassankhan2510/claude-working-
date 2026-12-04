@@ -34,7 +34,7 @@ const PAD = 90;
 // Building blocks
 // ---------------------------------------------------------------------------
 
-const Photo: React.FC<{photo: string; size: number; blur?: number; ring?: number; ringRotate?: number}> = ({
+export const Photo: React.FC<{photo: string; size: number; blur?: number; ring?: number; ringRotate?: number}> = ({
 	photo,
 	size,
 	blur = 0,
@@ -78,7 +78,7 @@ const Photo: React.FC<{photo: string; size: number; blur?: number; ring?: number
 	);
 };
 
-const Eyebrow: React.FC<{children: React.ReactNode; color?: string; size?: number}> = ({
+export const Eyebrow: React.FC<{children: React.ReactNode; color?: string; size?: number}> = ({
 	children,
 	color = colors.redGlow,
 	size = 30,
@@ -88,7 +88,7 @@ const Eyebrow: React.FC<{children: React.ReactNode; color?: string; size?: numbe
 	</div>
 );
 
-const Stamp: React.FC<{text: string; p: number; rotate?: number}> = ({text, p, rotate = -8}) => (
+export const Stamp: React.FC<{text: string; p: number; rotate?: number}> = ({text, p, rotate = -8}) => (
 	<div
 		style={{
 			transform: `rotate(${rotate}deg) scale(${2.2 - 1.2 * p})`,
@@ -110,7 +110,7 @@ const Stamp: React.FC<{text: string; p: number; rotate?: number}> = ({text, p, r
 	</div>
 );
 
-const Marquee: React.FC<{word: string; now: number}> = ({word, now}) => {
+export const Marquee: React.FC<{word: string; now: number}> = ({word, now}) => {
 	const rows = [
 		{y: 250, dir: -1, filled: false},
 		{y: 560, dir: 1, filled: true},

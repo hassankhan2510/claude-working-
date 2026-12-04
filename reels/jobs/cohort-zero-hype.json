@@ -1,0 +1,41 @@
+{
+  "composition": "SessionPromo",
+  "coverFrame": 140,
+  "props": {
+    "audio": "voiceovers/cohort-zero-hype.mp3",
+    "speaker": {"name": "Cohort Zero", "photo": "speakers/hassan-khan.jpg"},
+    "highlight": "Zero",
+    "infoBar": "",
+    "captionWindowMs": 450,
+    "hideCaptionsIn": ["title", "slam", "flash"],
+    "emphasis": ["Harvard", "Microsoft", "Ambassador", "zero", "free", "drive", "Cohort", "Mentor", "100", "live", "Pakistan", "ambassadors", "start", "Follow", "tag", "literally"],
+    "sfx": true,
+    "beats": [
+      {"type": "flash", "start": 0, "word": "HARVARD", "photos": ["speakers/dania-hassan.jpg", "speakers/sukhmani-singh.jpg"], "tilt": -2},
+      {"type": "flash", "start": 0.95, "word": "MICROSOFT", "photo": "speakers/saad-siddique.png", "round": true, "red": true, "tilt": 2},
+      {"type": "flash", "start": 1.8, "word": "AMBASSADOR", "photo": "speakers/khayyam-akbar.jpg", "sub": "Former Ambassador of Pakistan", "size": 120, "tilt": -1},
+      {"type": "slam", "start": 3.55, "lines": [{"text": "Aur fees?", "at": 3.69, "size": 190}]},
+      {"type": "zero", "start": 4.55, "sub": "Literally zero.", "subAt": 6.45},
+      {"type": "needs", "start": 7.65, "heading": "Sab kehte hain startup ke liye chahiye…", "headingAt": 8.18,
+        "items": [{"text": "Idea?", "at": 10.11}, {"text": "Paisa?", "at": 10.92}, {"text": "Connections?", "at": 11.64}],
+        "strikeAt": 12.95, "final": "DRIVE.", "finalAt": 14.05, "finalEyebrow": "Honestly? Bas chahiye"},
+      {"type": "slam", "start": 14.98, "lines": [{"text": "Baaki sab", "at": 15.01, "size": 160}, {"text": "hum dekh lenge.", "at": 15.63, "size": 130, "red": true}]},
+      {"type": "brand", "start": 16.65, "tagline": "Zero to one"},
+      {"type": "faces", "start": 18.5, "eyebrow": "Live sessions with people who’ve done it", "interval": 0.11,
+        "photos": ["speakers/dania-hassan.jpg", "speakers/saad-siddique.png", "speakers/khayyam-akbar.jpg", "speakers/zaydan-khan.jpg", "speakers/rivar-maharaj.jpg", "speakers/fareha-ali.jpg", "speakers/sukhmani-singh.jpg", "speakers/umar-bhatti.jpg", "speakers/muhammad-shahzaib-atif.jpg"]},
+      {"type": "chat", "start": 21.75, "messages": [
+        {"text": "yaar main stuck hoon…", "at": 21.91, "me": true, "name": "you"},
+        {"text": "Mentor mil jayega. Chalo baat karte hain.", "at": 22.64, "name": "Cohort Zero mentor"}
+      ]},
+      {"type": "posters", "start": 23.72,
+        "cards": [{"photo": "photos/partner-precisionx-hackathon.jpg", "at": 23.8}, {"photo": "photos/partner-aubic-cohort5.jpg", "at": 24.59}, {"photo": "photos/partner-go-global.jpg", "at": 25.07}, {"photo": "photos/partner-origin.jpg", "at": 26.0}],
+        "words": [{"text": "FELLOWSHIPS", "at": 23.8}, {"text": "GRANTS", "at": 24.59}, {"text": "HACKATHONS", "at": 25.07}]},
+      {"type": "counter", "start": 27.5, "photo": "photos/event-ibadat-talk-1.jpg", "value": 100, "suffix": "+", "at": 28.76, "label": "log LIVE.", "labelAt": 30.02},
+      {"type": "cities", "start": 30.88, "title": "Ambassadors across Pakistan", "titleAt": 30.95, "from": 31.3, "interval": 0.08,
+        "cities": ["Islamabad", "Rawalpindi", "Lahore", "Karachi", "Peshawar", "Faisalabad", "Multan", "Bahawalpur", "Sukkur", "Jamshoro", "Gujrat", "Mardan", "Gujranwala", "Mianwali", "D.I. Khan", "Wah Cantt", "Nawabshah", "Dadu", "Ghotki"]},
+      {"type": "slam", "start": 33.95, "lines": [{"text": "ZERO", "at": 34.05, "size": 320, "red": true}, {"text": "se sab start.", "at": 34.82, "size": 130}]},
+      {"type": "slam", "start": 35.92, "lines": [{"text": "Bas", "at": 36.03, "size": 170}, {"text": "START.", "at": 36.3, "size": 300, "red": true}]},
+      {"type": "follow", "start": 37.35, "handle": "cohort_zero", "bio": "Founders’ Files · Zero to one", "tapAt": 37.6, "tagName": "dost", "comment": "yaar kuch karna hai…", "from": 40.8, "to": 42.0}
+    ]
+  }
+}
