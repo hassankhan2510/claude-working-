@@ -1,0 +1,653 @@
+[
+ {
+  "text": "Harvard,",
+  "startMs": 110,
+  "endMs": 1020,
+  "timestampMs": 540,
+  "confidence": 0.949483
+ },
+ {
+  "text": " Microsoft,",
+  "startMs": 1020,
+  "endMs": 2040,
+  "timestampMs": 1520,
+  "confidence": 0.952973
+ },
+ {
+  "text": " a",
+  "startMs": 2040,
+  "endMs": 2080,
+  "timestampMs": 2160,
+  "confidence": 0.747398
+ },
+ {
+  "text": " former",
+  "startMs": 2080,
+  "endMs": 2580,
+  "timestampMs": 2520,
+  "confidence": 0.959183
+ },
+ {
+  "text": " ambassador,",
+  "startMs": 2580,
+  "endMs": 3690,
+  "timestampMs": 3180,
+  "confidence": 0.801589
+ },
+ {
+  "text": " and",
+  "startMs": 3690,
+  "endMs": 3910,
+  "timestampMs": 3800,
+  "confidence": 0.494706
+ },
+ {
+  "text": " fees?",
+  "startMs": 3910,
+  "endMs": 4640,
+  "timestampMs": 4080,
+  "confidence": 0.926273
+ },
+ {
+  "text": " Zero.",
+  "startMs": 4640,
+  "endMs": 5520,
+  "timestampMs": 5020,
+  "confidence": 0.739688
+ },
+ {
+  "text": " Yes,",
+  "startMs": 5520,
+  "endMs": 6150,
+  "timestampMs": 5860,
+  "confidence": 0.739084
+ },
+ {
+  "text": " literally",
+  "startMs": 6150,
+  "endMs": 7280,
+  "timestampMs": 6740,
+  "confidence": 0.893975
+ },
+ {
+  "text": " zero.",
+  "startMs": 7280,
+  "endMs": 7800,
+  "timestampMs": 7380,
+  "confidence": 0.771802
+ },
+ {
+  "text": " Look,",
+  "startMs": 7800,
+  "endMs": 8480,
+  "timestampMs": 8080,
+  "confidence": 0.486559
+ },
+ {
+  "text": " everyone",
+  "startMs": 8480,
+  "endMs": 9210,
+  "timestampMs": 8620,
+  "confidence": 0.754948
+ },
+ {
+  "text": " says",
+  "startMs": 9210,
+  "endMs": 9640,
+  "timestampMs": 8920,
+  "confidence": 0.7345
+ },
+ {
+  "text": " they",
+  "startMs": 9640,
+  "endMs": 10030,
+  "timestampMs": 9240,
+  "confidence": 0.433348
+ },
+ {
+  "text": " want",
+  "startMs": 10030,
+  "endMs": 10450,
+  "timestampMs": 9240,
+  "confidence": 0.482824
+ },
+ {
+  "text": " ideas,",
+  "startMs": 10450,
+  "endMs": 11150,
+  "timestampMs": 10260,
+  "confidence": 0.55471
+ },
+ {
+  "text": " money,",
+  "startMs": 11150,
+  "endMs": 11800,
+  "timestampMs": 11280,
+  "confidence": 0.95848
+ },
+ {
+  "text": " connections",
+  "startMs": 11800,
+  "endMs": 12920,
+  "timestampMs": 12300,
+  "confidence": 0.960373
+ },
+ {
+  "text": " for",
+  "startMs": 12920,
+  "endMs": 12920,
+  "timestampMs": 12940,
+  "confidence": 0.793701
+ },
+ {
+  "text": " startups.",
+  "startMs": 12920,
+  "endMs": 12920,
+  "timestampMs": 12940,
+  "confidence": 0.323845
+ },
+ {
+  "text": " Honestly,",
+  "startMs": 12920,
+  "endMs": 13820,
+  "timestampMs": 13400,
+  "confidence": 0.983067
+ },
+ {
+  "text": " they",
+  "startMs": 13820,
+  "endMs": 13880,
+  "timestampMs": 14020,
+  "confidence": 0.617729
+ },
+ {
+  "text": " just",
+  "startMs": 13880,
+  "endMs": 14140,
+  "timestampMs": 14060,
+  "confidence": 0.6819
+ },
+ {
+  "text": " want",
+  "startMs": 14140,
+  "endMs": 14410,
+  "timestampMs": 14080,
+  "confidence": 0.808534
+ },
+ {
+  "text": " a",
+  "startMs": 14410,
+  "endMs": 14470,
+  "timestampMs": 14240,
+  "confidence": 0.427994
+ },
+ {
+  "text": " drive.",
+  "startMs": 14470,
+  "endMs": 15080,
+  "timestampMs": 14440,
+  "confidence": 0.986624
+ },
+ {
+  "text": " We'll",
+  "startMs": 15080,
+  "endMs": 15430,
+  "timestampMs": 15440,
+  "confidence": 0.737954
+ },
+ {
+  "text": " see",
+  "startMs": 15430,
+  "endMs": 15660,
+  "timestampMs": 15440,
+  "confidence": 0.564828
+ },
+ {
+  "text": " everything",
+  "startMs": 15660,
+  "endMs": 16280,
+  "timestampMs": 15700,
+  "confidence": 0.460281
+ },
+ {
+  "text": " else.",
+  "startMs": 16280,
+  "endMs": 16760,
+  "timestampMs": 15700,
+  "confidence": 0.90197
+ },
+ {
+  "text": " This",
+  "startMs": 16760,
+  "endMs": 17220,
+  "timestampMs": 17160,
+  "confidence": 0.838683
+ },
+ {
+  "text": " is",
+  "startMs": 17220,
+  "endMs": 17530,
+  "timestampMs": 17400,
+  "confidence": 0.985641
+ },
+ {
+  "text": " Cohort",
+  "startMs": 17530,
+  "endMs": 18130,
+  "timestampMs": 17720,
+  "confidence": 0.253493
+ },
+ {
+  "text": " Zero.",
+  "startMs": 18130,
+  "endMs": 18600,
+  "timestampMs": 18280,
+  "confidence": 0.866392
+ },
+ {
+  "text": " Live",
+  "startMs": 18600,
+  "endMs": 18880,
+  "timestampMs": 18960,
+  "confidence": 0.894807
+ },
+ {
+  "text": " sessions",
+  "startMs": 18880,
+  "endMs": 19470,
+  "timestampMs": 19260,
+  "confidence": 0.987281
+ },
+ {
+  "text": " with",
+  "startMs": 19470,
+  "endMs": 19720,
+  "timestampMs": 19480,
+  "confidence": 0.837585
+ },
+ {
+  "text": " those",
+  "startMs": 19720,
+  "endMs": 20070,
+  "timestampMs": 19600,
+  "confidence": 0.814915
+ },
+ {
+  "text": " who",
+  "startMs": 20070,
+  "endMs": 20330,
+  "timestampMs": 20380,
+  "confidence": 0.489797
+ },
+ {
+  "text": " have",
+  "startMs": 20330,
+  "endMs": 20560,
+  "timestampMs": 20520,
+  "confidence": 0.59199
+ },
+ {
+  "text": " actually",
+  "startMs": 20560,
+  "endMs": 21120,
+  "timestampMs": 20920,
+  "confidence": 0.56436
+ },
+ {
+  "text": " done",
+  "startMs": 21120,
+  "endMs": 21400,
+  "timestampMs": 21180,
+  "confidence": 0.901874
+ },
+ {
+  "text": " it.",
+  "startMs": 21400,
+  "endMs": 21800,
+  "timestampMs": 21580,
+  "confidence": 0.785523
+ },
+ {
+  "text": " If",
+  "startMs": 21800,
+  "endMs": 21970,
+  "timestampMs": 22100,
+  "confidence": 0.222701
+ },
+ {
+  "text": " you're",
+  "startMs": 21970,
+  "endMs": 22250,
+  "timestampMs": 22100,
+  "confidence": 0.956528
+ },
+ {
+  "text": " stuck,",
+  "startMs": 22250,
+  "endMs": 22650,
+  "timestampMs": 22140,
+  "confidence": 0.988978
+ },
+ {
+  "text": " you'll",
+  "startMs": 22650,
+  "endMs": 22990,
+  "timestampMs": 22680,
+  "confidence": 0.945687
+ },
+ {
+  "text": " get",
+  "startMs": 22990,
+  "endMs": 23170,
+  "timestampMs": 22680,
+  "confidence": 0.846752
+ },
+ {
+  "text": " a",
+  "startMs": 23170,
+  "endMs": 23210,
+  "timestampMs": 22680,
+  "confidence": 0.701029
+ },
+ {
+  "text": " mentor.",
+  "startMs": 23210,
+  "endMs": 23800,
+  "timestampMs": 22980,
+  "confidence": 0.993655
+ },
+ {
+  "text": " Fellowships,",
+  "startMs": 23800,
+  "endMs": 24590,
+  "timestampMs": 24080,
+  "confidence": 0.702337
+ },
+ {
+  "text": " grants,",
+  "startMs": 24590,
+  "endMs": 25070,
+  "timestampMs": 24880,
+  "confidence": 0.951041
+ },
+ {
+  "text": " hackathons,",
+  "startMs": 25070,
+  "endMs": 26000,
+  "timestampMs": 25260,
+  "confidence": 0.991675
+ },
+ {
+  "text": " you",
+  "startMs": 26000,
+  "endMs": 26090,
+  "timestampMs": 26160,
+  "confidence": 0.408369
+ },
+ {
+  "text": " have",
+  "startMs": 26090,
+  "endMs": 26420,
+  "timestampMs": 26160,
+  "confidence": 0.508837
+ },
+ {
+  "text": " everything.",
+  "startMs": 26420,
+  "endMs": 27520,
+  "timestampMs": 26160,
+  "confidence": 0.70776
+ },
+ {
+  "text": " In",
+  "startMs": 27620,
+  "endMs": 27660,
+  "timestampMs": 27680,
+  "confidence": 0.155
+ },
+ {
+  "text": " our",
+  "startMs": 27660,
+  "endMs": 27870,
+  "timestampMs": 27840,
+  "confidence": 0.833166
+ },
+ {
+  "text": " big",
+  "startMs": 27870,
+  "endMs": 28080,
+  "timestampMs": 28160,
+  "confidence": 0.643538
+ },
+ {
+  "text": " sessions,",
+  "startMs": 28080,
+  "endMs": 28760,
+  "timestampMs": 28540,
+  "confidence": 0.792291
+ },
+ {
+  "text": " more",
+  "startMs": 28760,
+  "endMs": 29040,
+  "timestampMs": 29140,
+  "confidence": 0.506691
+ },
+ {
+  "text": " than",
+  "startMs": 29040,
+  "endMs": 29320,
+  "timestampMs": 29800,
+  "confidence": 0.981714
+ },
+ {
+  "text": " 100",
+  "startMs": 29320,
+  "endMs": 29940,
+  "timestampMs": 29800,
+  "confidence": 0.564423
+ },
+ {
+  "text": " people",
+  "startMs": 29940,
+  "endMs": 30350,
+  "timestampMs": 30040,
+  "confidence": 0.8874
+ },
+ {
+  "text": " are",
+  "startMs": 30350,
+  "endMs": 30560,
+  "timestampMs": 30120,
+  "confidence": 0.616308
+ },
+ {
+  "text": " live.",
+  "startMs": 30560,
+  "endMs": 30920,
+  "timestampMs": 30280,
+  "confidence": 0.508857
+ },
+ {
+  "text": " And",
+  "startMs": 30920,
+  "endMs": 31120,
+  "timestampMs": 31120,
+  "confidence": 0.709312
+ },
+ {
+  "text": " on",
+  "startMs": 31120,
+  "endMs": 31300,
+  "timestampMs": 31220,
+  "confidence": 0.336038
+ },
+ {
+  "text": " all",
+  "startMs": 31300,
+  "endMs": 31450,
+  "timestampMs": 31420,
+  "confidence": 0.472084
+ },
+ {
+  "text": " the",
+  "startMs": 31450,
+  "endMs": 31650,
+  "timestampMs": 31600,
+  "confidence": 0.728684
+ },
+ {
+  "text": " Pakistani",
+  "startMs": 31650,
+  "endMs": 32240,
+  "timestampMs": 31940,
+  "confidence": 0.227657
+ },
+ {
+  "text": " campuses,",
+  "startMs": 32240,
+  "endMs": 32920,
+  "timestampMs": 32720,
+  "confidence": 0.993517
+ },
+ {
+  "text": " ambassadors.",
+  "startMs": 32920,
+  "endMs": 33960,
+  "timestampMs": 33500,
+  "confidence": 0.668566
+ },
+ {
+  "text": " Let's",
+  "startMs": 33960,
+  "endMs": 34430,
+  "timestampMs": 34340,
+  "confidence": 0.179394
+ },
+ {
+  "text": " start",
+  "startMs": 34430,
+  "endMs": 34900,
+  "timestampMs": 35240,
+  "confidence": 0.864471
+ },
+ {
+  "text": " from",
+  "startMs": 34900,
+  "endMs": 35310,
+  "timestampMs": 35560,
+  "confidence": 0.272583
+ },
+ {
+  "text": " zero.",
+  "startMs": 35310,
+  "endMs": 35960,
+  "timestampMs": 35560,
+  "confidence": 0.652648
+ },
+ {
+  "text": " Just",
+  "startMs": 35960,
+  "endMs": 36440,
+  "timestampMs": 36280,
+  "confidence": 0.469824
+ },
+ {
+  "text": " start.",
+  "startMs": 36440,
+  "endMs": 37400,
+  "timestampMs": 36600,
+  "confidence": 0.855429
+ },
+ {
+  "text": " Follow",
+  "startMs": 37400,
+  "endMs": 37980,
+  "timestampMs": 37700,
+  "confidence": 0.96395
+ },
+ {
+  "text": " and",
+  "startMs": 37980,
+  "endMs": 38270,
+  "timestampMs": 38300,
+  "confidence": 0.532421
+ },
+ {
+  "text": " tag",
+  "startMs": 38270,
+  "endMs": 38560,
+  "timestampMs": 38460,
+  "confidence": 0.984275
+ },
+ {
+  "text": " that",
+  "startMs": 38560,
+  "endMs": 38950,
+  "timestampMs": 38620,
+  "confidence": 0.513619
+ },
+ {
+  "text": " friend",
+  "startMs": 38950,
+  "endMs": 39560,
+  "timestampMs": 38900,
+  "confidence": 0.889907
+ },
+ {
+  "text": " who",
+  "startMs": 39560,
+  "endMs": 39880,
+  "timestampMs": 39680,
+  "confidence": 0.586159
+ },
+ {
+  "text": " always",
+  "startMs": 39880,
+  "endMs": 40520,
+  "timestampMs": 40140,
+  "confidence": 0.672709
+ },
+ {
+  "text": " says,",
+  "startMs": 40520,
+  "endMs": 40960,
+  "timestampMs": 40420,
+  "confidence": 0.88311
+ },
+ {
+  "text": " \"I",
+  "startMs": 40960,
+  "endMs": 41080,
+  "timestampMs": 41080,
+  "confidence": 0.772616
+ },
+ {
+  "text": " want",
+  "startMs": 41080,
+  "endMs": 41380,
+  "timestampMs": 41320,
+  "confidence": 0.450423
+ },
+ {
+  "text": " to",
+  "startMs": 41380,
+  "endMs": 41480,
+  "timestampMs": 41620,
+  "confidence": 0.966173
+ },
+ {
+  "text": " do",
+  "startMs": 41480,
+  "endMs": 41660,
+  "timestampMs": 41780,
+  "confidence": 0.966918
+ },
+ {
+  "text": " something.\"",
+  "startMs": 41660,
+  "endMs": 42480,
+  "timestampMs": 41780,
+  "confidence": 0.991257
+ }
+]
