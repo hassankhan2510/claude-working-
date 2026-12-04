@@ -16,7 +16,15 @@ brand/
 posters/
   templates/          Reusable poster templates (HTML/SVG source)
   exports/            Final rendered PNG/PDF files ready to post
+reels/                Video studio (Remotion): templates, voice-overs, job files
+out/                  Finished videos, rendered and committed by GitHub Actions
+.github/workflows/    The free GitHub Actions workflow that renders videos
 ```
+
+## Making a video
+
+Send a voice-over to Claude, or follow [`reels/README.md`](reels/README.md). GitHub Actions
+transcribes it, renders an on-brand reel and commits the MP4 to `out/`.
 
 ## Working rules
 

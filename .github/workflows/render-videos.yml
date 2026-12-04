@@ -1,0 +1,114 @@
+name: Render videos
+
+# Renders Remotion videos from reels/jobs/*.json and commits the MP4s to out/.
+#
+# Runs automatically when a job file is added or changed in a push.
+# Run it by hand from the Actions tab ("Run workflow"), and type the job
+# name(s), comma separated, or "all".
+
+on:
+  push:
+    paths:
+      - 'reels/jobs/**'
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: 'Job name(s) from reels/jobs, comma separated, or "all"'
+        required: true
+        default: 'all'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: reels
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: reels/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Cache Whisper (speech-to-text)
+        uses: actions/cache@v4
+        with:
+          path: reels/.whisper
+          key: whisper-1.5.5-${{ runner.os }}-v1
+
+      - name: Work out which jobs to render
+        id: pick
+        env:
+          INPUT_JOBS: ${{ inputs.jobs }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            JOBS="$INPUT_JOBS"
+          else
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+              CHANGED=$(git diff-tree --root --no-commit-id --name-only --diff-filter=AM -r HEAD)
+            else
+              CHANGED=$(git diff --name-only --diff-filter=AM "$BEFORE" HEAD)
+            fi
+            JOBS=$(echo "$CHANGED" | grep -E '^reels/jobs/[^/]+\.json$' | xargs -r -n1 basename | sed 's/\.json$//' | paste -sd, -)
+          fi
+          echo "Jobs to render: ${JOBS:-none}"
+          echo "jobs=$JOBS" >> "$GITHUB_OUTPUT"
+
+      - name: Render
+        if: steps.pick.outputs.jobs != ''
+        run: npm run render -- "${{ steps.pick.outputs.jobs }}"
+
+      - name: Upload videos as a downloadable artifact
+        if: steps.pick.outputs.jobs != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_number }}
+          path: out/
+          retention-days: 30
+
+      - name: Commit videos to out/
+        if: steps.pick.outputs.jobs != ''
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add out reels/public/captions
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit."
+            exit 0
+          fi
+          git commit -m "Render: ${{ steps.pick.outputs.jobs }}"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Summary
+        if: steps.pick.outputs.jobs != ''
+        working-directory: .
+        run: |
+          {
+            echo "### Rendered: ${{ steps.pick.outputs.jobs }}"
+            echo ""
+            for f in out/*.mp4; do
+              echo "- [$(basename "$f")](${{ github.server_url }}/${{ github.repository }}/blob/${GITHUB_REF_NAME}/$f)"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
