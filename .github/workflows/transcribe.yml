@@ -1,0 +1,71 @@
+name: Transcribe voice-overs
+
+# When a voice-over is added to reels/public/voiceovers/, Whisper writes
+# word-level captions to reels/public/captions/<name>.json and commits them.
+# Captions can then be checked or corrected before a video is rendered.
+
+on:
+  push:
+    paths:
+      - 'reels/public/voiceovers/**'
+  workflow_dispatch:
+    inputs:
+      file:
+        description: 'Voice-over to (re)transcribe, e.g. voiceovers/intro.mp3 (empty = all without captions)'
+        required: false
+        default: ''
+      language:
+        description: 'Language: auto, en, ur, ...'
+        required: false
+        default: 'auto'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: reels
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: reels/package-lock.json
+
+      - run: npm ci
+
+      - uses: actions/cache@v4
+        with:
+          path: reels/.whisper
+          key: whisper-1.5.5-${{ runner.os }}-v1
+
+      - name: Transcribe
+        env:
+          LANGUAGE: ${{ inputs.language || 'auto' }}
+        run: npm run transcribe -- ${{ inputs.file }}
+
+      - name: Commit captions
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reels/public/captions
+          if git diff --cached --quiet; then echo "No new captions."; exit 0; fi
+          git commit -m "Captions for new voice-over(s)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
