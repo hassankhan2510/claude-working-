@@ -1,0 +1,42 @@
+{
+  "composition": "LinkedInPromo",
+  "coverFrame": 400,
+  "props": {
+    "audio": "voiceovers/microsoft-session-linkedin.mp3",
+    "music": {"src": "music/inspired-kevin-macleod.mp3", "speechVolume": 0.12, "gapVolume": 0.24, "endVolume": 0.42},
+    "speaker": {"name": "Saad Siddique", "photo": "speakers/saad-siddique.png"},
+    "header": "Live Session",
+    "infoBar": "MON 7 DEC · 9 PM PKT",
+    "highlight": "Microsoft",
+    "hideCaptionsIn": ["question", "contrast", "title", "list"],
+    "endSeconds": 3.6,
+    "endCard": {
+      "title": "Know someone who should be in the room?",
+      "sub": "Share this with them · Free · Mon 7 Dec, 9 PM PKT",
+      "cta": "Register · link in comments"
+    },
+    "beats": [
+      {"type": "question", "start": 0, "eyebrow": "A question worth asking"},
+      {"type": "contrast", "start": 4.015, "strike": "Not the theory.", "strikeAt": 4.45, "real": "The real answer.", "realAt": 5.2, "sub": "From someone who’s actually there.", "subAt": 6.35},
+      {"type": "speaker", "start": 7.765, "tags": ["Free", "Live session", "This Monday"], "nameAt": 11.05,
+        "chips": [
+          {"text": "Enterprise AI Transformation @ Microsoft", "at": 12.44, "red": true},
+          {"text": "MBA · UT Austin", "at": 15.5}
+        ]},
+      {"type": "title", "start": 17.015, "eyebrow": "The session"},
+      {"type": "list", "start": 20.265, "eyebrow": "We’ll cover",
+        "items": [
+          {"text": "What top global companies really look for", "at": 20.86},
+          {"text": "How to build a profile they notice", "at": 23.04},
+          {"text": "Steps you can start taking today", "at": 24.92}
+        ]},
+      {"type": "audience", "start": 27.015, "eyebrow": "Who it’s for", "badge": "Bring your questions · Live Q&A", "badgeAt": 31.52,
+        "items": [
+          {"text": "Student", "at": 27.67},
+          {"text": "Fresh graduate", "at": 28.29},
+          {"text": "Already working", "at": 29.19}
+        ]},
+      {"type": "date", "start": 33.515, "month": "DEC", "day": "7", "weekday": "MONDAY", "time": "9 PM", "zone": "PKT", "timeAt": 35.59}
+    ]
+  }
+}

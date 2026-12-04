@@ -19,6 +19,12 @@ import {
 	type SessionPromoProps,
 } from './compositions/promo/SessionPromo';
 import {
+	calculateLinkedInMetadata,
+	LINKEDIN,
+	LinkedInPromo,
+	type LinkedInPromoProps,
+} from './compositions/linkedin/LinkedInPromo';
+import {
 	calculateVoiceoverMetadata,
 	VoiceoverReel,
 	voiceoverReelDefaults,
@@ -42,6 +48,23 @@ export const RemotionRoot: React.FC = () => (
 				emphasis: [],
 			} satisfies SessionPromoProps}
 			calculateMetadata={calculateSessionPromoMetadata}
+		/>
+		<Composition
+			id="LinkedInPromo"
+			component={LinkedInPromo}
+			durationInFrames={300}
+			{...LINKEDIN}
+			defaultProps={{
+				audio: 'voiceovers/microsoft-session-linkedin.mp3',
+				captions: [],
+				speaker: {name: 'Speaker Name', photo: 'speakers/saad-siddique.png'},
+				header: 'Live Session',
+				infoBar: 'MON 7 DEC · 9 PM PKT',
+				highlight: 'Microsoft',
+				beats: [{type: 'question', start: 0, eyebrow: 'A question'}],
+				endCard: {title: 'Title', sub: 'Sub', cta: 'Register'},
+			} satisfies LinkedInPromoProps}
+			calculateMetadata={calculateLinkedInMetadata}
 		/>
 		<Composition
 			id="VoiceoverReel"
