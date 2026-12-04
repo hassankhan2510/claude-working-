@@ -10,7 +10,7 @@
 // renders, so wrong words can be fixed there by hand. Delete that file (or
 // set "retranscribe": true in the job) to transcribe again.
 import {execFileSync} from 'node:child_process';
-import {existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {
@@ -45,6 +45,23 @@ if (missing.length) {
 
 const run = (args) => execFileSync(remotion, args, {cwd: root, stdio: 'inherit'});
 
+/**
+ * Final pass: bring the mix to the loudness social apps play at (-14 LUFS by
+ * default), drop encoder metadata and move the index to the front so the file
+ * starts playing/uploading immediately. Video is copied, not re-encoded.
+ */
+const finishAudio = (file, lufs) => {
+	const tmp = join(tmpdir(), `finished-${Date.now()}.mp4`);
+	run([
+		'ffmpeg', '-y', '-i', file,
+		'-map', '0:v', '-map', '0:a', '-c:v', 'copy',
+		'-af', `loudnorm=I=${lufs}:TP=-1.5:LRA=11`, '-ar', '48000', '-c:a', 'aac', '-b:a', '192k',
+		'-map_metadata', '-1', '-movflags', '+faststart', tmp,
+	]);
+	copyFileSync(tmp, file);
+	rmSync(tmp);
+};
+
 for (const name of names) {
 	const job = JSON.parse(readFileSync(join(jobsDir, `${name}.json`), 'utf8'));
 	const props = {...(job.props ?? {})};
@@ -66,7 +83,9 @@ for (const name of names) {
 	const propsFile = join(tmpdir(), `${name}.props.json`);
 	writeFileSync(propsFile, JSON.stringify(props));
 	const common = ['src/index.ts', job.composition, `--props=${propsFile}`, ...browser];
-	run(['render', ...common, `--output=${join(outDir, `${name}.mp4`)}`]);
+	const video = join(outDir, `${name}.mp4`);
+	run(['render', ...common, `--output=${video}`]);
+	if (job.loudness !== false) finishAudio(video, job.loudness ?? -14);
 	run(['still', ...common, `--output=${join(outDir, `${name}-cover.png`)}`, `--frame=${job.coverFrame ?? 30}`]);
 }
 

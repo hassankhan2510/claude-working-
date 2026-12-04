@@ -14,6 +14,11 @@ import {
 	type SessionAnnouncementProps,
 } from './compositions/SessionAnnouncement';
 import {
+	calculateSessionPromoMetadata,
+	SessionPromo,
+	type SessionPromoProps,
+} from './compositions/promo/SessionPromo';
+import {
 	calculateVoiceoverMetadata,
 	VoiceoverReel,
 	voiceoverReelDefaults,
@@ -22,6 +27,22 @@ import {
 // Templates. Each one is rendered from a job file in reels/jobs/.
 export const RemotionRoot: React.FC = () => (
 	<>
+		<Composition
+			id="SessionPromo"
+			component={SessionPromo}
+			durationInFrames={300}
+			{...REEL}
+			defaultProps={{
+				audio: 'voiceovers/saad-siddique-session.mp3',
+				captions: [],
+				speaker: {name: 'Speaker Name', photo: 'speakers/saad-siddique.png'},
+				highlight: 'Microsoft',
+				infoBar: 'MON 7 DEC · 9 PM PKT',
+				beats: [{type: 'hook', start: 0}],
+				emphasis: [],
+			} satisfies SessionPromoProps}
+			calculateMetadata={calculateSessionPromoMetadata}
+		/>
 		<Composition
 			id="VoiceoverReel"
 			component={VoiceoverReel}

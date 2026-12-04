@@ -1,0 +1,45 @@
+{
+  "composition": "SessionPromo",
+  "coverFrame": 385,
+  "props": {
+    "audio": "voiceovers/saad-siddique-session.mp3",
+    "speaker": {"name": "Saad Siddique", "photo": "speakers/saad-siddique.png"},
+    "highlight": "Microsoft",
+    "infoBar": "MON 7 DEC · 9 PM PKT",
+    "emphasis": ["Microsoft", "Monday", "live", "Saad", "Siddique", "MBA", "today", "everyone", "real", "9", "PM", "Register", "Tag", "caption"],
+    "sfx": true,
+    "beats": [
+      {"type": "hook", "start": 0, "word": "MICROSOFT"},
+      {"type": "calendar", "start": 3.3, "month": "DECEMBER", "day": "7", "weekday": "MONDAY", "stamp": "Important", "stampAt": 5.15},
+      {"type": "live", "start": 6.6, "label": "LIVE SESSION", "pillAt": 8.11},
+      {"type": "title", "start": 9.4, "eyebrow": "The session", "byline": "Live with", "bylineSub": "Enterprise AI Transformation @ Microsoft"},
+      {"type": "tease", "start": 13.3, "label": "Straight from the inside", "chipAt": 15.22},
+      {"type": "reveal", "start": 18.2, "eyebrow": "Your speaker", "revealAt": 19.33},
+      {"type": "creds", "start": 20.5, "items": [
+        {"text": "Leads Enterprise AI Transformation", "at": 21.48},
+        {"text": "@ Microsoft", "at": 24.7, "red": true},
+        {"text": "MBA · UT Austin", "at": 25.82}
+      ]},
+      {"type": "list", "start": 27.58, "eyebrow": "In this session you'll learn", "items": [
+        {"text": "What top global companies look for", "at": 29.4},
+        {"text": "How to build a career they notice", "at": 31.9},
+        {"text": "What steps to take from today", "at": 35.33}
+      ]},
+      {"type": "checklist", "start": 37.5, "items": [
+        {"text": "Student", "at": 38.01},
+        {"text": "Fresh graduate", "at": 38.78},
+        {"text": "Already working", "at": 40.64}
+      ], "stamp": "For everyone", "stampAt": 43.12},
+      {"type": "contrast", "start": 43.8, "strike": "Textbook theory", "strikeAt": 44.62, "real": "Real experience.", "realAt": 46.24, "sub": "from one of the biggest tech companies in the world", "subAt": 47.53},
+      {"type": "date", "start": 51.3, "eyebrow": "Remember the date", "rows": [
+        {"text": "MON", "at": 52.94},
+        {"text": "7 DEC", "at": 53.59, "red": true},
+        {"text": "9:00 PM", "at": 55.06},
+        {"text": "PKT", "at": 55.95, "red": true}
+      ]},
+      {"type": "questions", "start": 57.12, "label": "Live Q&A", "text": "Bring your questions.", "at": 58.53},
+      {"type": "cta", "start": 60.2, "button": "Register now", "tapAt": 60.84, "sub": "Link in caption", "subAt": 61.88},
+      {"type": "tag", "start": 63.2, "eyebrow": "Tag that friend", "typing": "yourfriend who dreams of Microsoft", "highlight": "Microsoft", "from": 63.56, "to": 66.9, "word": "MICROSOFT"}
+    ]
+  }
+}

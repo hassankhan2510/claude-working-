@@ -14,7 +14,7 @@
   "confidence": 0.525913
  },
  {
-  "text": " have",
+  "text": " want",
   "startMs": 400,
   "endMs": 710,
   "timestampMs": 1160,
@@ -63,18 +63,11 @@
   "confidence": 0.95798
  },
  {
-  "text": " Microsoft",
+  "text": " Microsoft,",
   "startMs": 2160,
   "endMs": 3300,
   "timestampMs": 2520,
   "confidence": 0.987311
- },
- {
-  "text": ",",
-  "startMs": 3300,
-  "endMs": 3300,
-  "timestampMs": 2800,
-  "confidence": 0.733761
  },
  {
   "text": " then",
@@ -126,32 +119,18 @@
   "confidence": 0.743272
  },
  {
-  "text": " you",
+  "text": " you.",
   "startMs": 6600,
   "endMs": 6600,
   "timestampMs": 5940,
   "confidence": 0.997101
  },
  {
-  "text": ".",
+  "text": " Cohort",
   "startMs": 6600,
-  "endMs": 6600,
-  "timestampMs": 6540,
-  "confidence": 0.945292
- },
- {
-  "text": " Koh",
-  "startMs": 6600,
-  "endMs": 6780,
+  "endMs": 7090,
   "timestampMs": 6820,
   "confidence": 0.434467
- },
- {
-  "text": "ort",
-  "startMs": 6780,
-  "endMs": 7090,
-  "timestampMs": 6980,
-  "confidence": 0.646489
  },
  {
   "text": " Zero",
@@ -196,18 +175,11 @@
   "confidence": 0.972392
  },
  {
-  "text": " session",
+  "text": " session,",
   "startMs": 8560,
   "endMs": 9400,
   "timestampMs": 8900,
   "confidence": 0.993329
- },
- {
-  "text": ",",
-  "startMs": 9400,
-  "endMs": 9400,
-  "timestampMs": 9500,
-  "confidence": 0.365469
  },
  {
   "text": " How",
@@ -287,18 +259,11 @@
   "confidence": 0.910799
  },
  {
-  "text": " Microsoft",
+  "text": " Microsoft.",
   "startMs": 12200,
-  "endMs": 13000,
+  "endMs": 13300,
   "timestampMs": 12740,
   "confidence": 0.97343
- },
- {
-  "text": ".",
-  "startMs": 13000,
-  "endMs": 13300,
-  "timestampMs": 13340,
-  "confidence": 0.517383
  },
  {
   "text": " And",
@@ -385,18 +350,11 @@
   "confidence": 0.787724
  },
  {
-  "text": " there",
+  "text": " there.",
   "startMs": 17470,
   "endMs": 18200,
   "timestampMs": 17520,
   "confidence": 0.917722
- },
- {
-  "text": ".",
-  "startMs": 18200,
-  "endMs": 18200,
-  "timestampMs": 17980,
-  "confidence": 0.865519
  },
  {
   "text": " Our",
@@ -420,46 +378,18 @@
   "confidence": 0.886111
  },
  {
-  "text": " Sa",
+  "text": " Saad",
   "startMs": 19330,
-  "endMs": 19530,
+  "endMs": 19730,
   "timestampMs": 19580,
   "confidence": 0.906096
  },
  {
-  "text": "ad",
-  "startMs": 19530,
-  "endMs": 19730,
-  "timestampMs": 19700,
-  "confidence": 0.986391
- },
- {
-  "text": " S",
+  "text": " Siddique,",
   "startMs": 19730,
-  "endMs": 19820,
+  "endMs": 20500,
   "timestampMs": 19860,
   "confidence": 0.769687
- },
- {
-  "text": "idd",
-  "startMs": 19820,
-  "endMs": 20090,
-  "timestampMs": 19960,
-  "confidence": 0.999146
- },
- {
-  "text": "ique",
-  "startMs": 20090,
-  "endMs": 20500,
-  "timestampMs": 20180,
-  "confidence": 0.847469
- },
- {
-  "text": ",",
-  "startMs": 20500,
-  "endMs": 20500,
-  "timestampMs": 20680,
-  "confidence": 0.644619
  },
  {
   "text": " who",
@@ -553,18 +483,11 @@
   "confidence": 0.97516
  },
  {
-  "text": " Austin",
+  "text": " Austin.",
   "startMs": 26790,
   "endMs": 27500,
   "timestampMs": 25700,
   "confidence": 0.9502
- },
- {
-  "text": ".",
-  "startMs": 27500,
-  "endMs": 27500,
-  "timestampMs": 27280,
-  "confidence": 0.969344
  },
  {
   "text": " In",
@@ -581,18 +504,11 @@
   "confidence": 0.98417
  },
  {
-  "text": " session",
+  "text": " session,",
   "startMs": 27900,
-  "endMs": 28410,
+  "endMs": 28550,
   "timestampMs": 28040,
   "confidence": 0.989908
- },
- {
-  "text": ",",
-  "startMs": 28410,
-  "endMs": 28550,
-  "timestampMs": 28340,
-  "confidence": 0.729798
  },
  {
   "text": " you",
@@ -651,18 +567,11 @@
   "confidence": 0.477232
  },
  {
-  "text": " like",
+  "text": " for.",
   "startMs": 31900,
   "endMs": 31900,
   "timestampMs": 31580,
   "confidence": 0.805227
- },
- {
-  "text": ".",
-  "startMs": 31900,
-  "endMs": 31900,
-  "timestampMs": 31960,
-  "confidence": 0.552206
  },
  {
   "text": " How",
@@ -763,18 +672,11 @@
   "confidence": 0.824945
  },
  {
-  "text": " today",
+  "text": " today.",
   "startMs": 37020,
   "endMs": 37500,
   "timestampMs": 36980,
   "confidence": 0.760264
- },
- {
-  "text": ".",
-  "startMs": 37500,
-  "endMs": 37500,
-  "timestampMs": 37460,
-  "confidence": 0.813441
  },
  {
   "text": " Are",
@@ -798,18 +700,11 @@
   "confidence": 0.800243
  },
  {
-  "text": " student",
+  "text": " student,",
   "startMs": 38010,
-  "endMs": 38700,
+  "endMs": 38730,
   "timestampMs": 38020,
   "confidence": 0.986257
- },
- {
-  "text": ",",
-  "startMs": 38700,
-  "endMs": 38730,
-  "timestampMs": 38600,
-  "confidence": 0.633397
  },
  {
   "text": " a",
@@ -861,25 +756,18 @@
   "confidence": 0.939216
  },
  {
-  "text": " a",
+  "text": " in a",
   "startMs": 41300,
   "endMs": 41390,
   "timestampMs": 40600,
   "confidence": 0.216162
  },
  {
-  "text": " job",
+  "text": " job?",
   "startMs": 41390,
   "endMs": 41800,
   "timestampMs": 40800,
   "confidence": 0.908614
- },
- {
-  "text": "?",
-  "startMs": 41800,
-  "endMs": 41800,
-  "timestampMs": 41840,
-  "confidence": 0.630708
  },
  {
   "text": " This",
@@ -910,18 +798,11 @@
   "confidence": 0.953679
  },
  {
-  "text": " everyone",
+  "text": " everyone.",
   "startMs": 43120,
   "endMs": 43800,
   "timestampMs": 42920,
   "confidence": 0.771821
- },
- {
-  "text": ".",
-  "startMs": 43800,
-  "endMs": 43800,
-  "timestampMs": 43740,
-  "confidence": 0.963348
  },
  {
   "text": " This",
@@ -959,18 +840,11 @@
   "confidence": 0.89707
  },
  {
-  "text": " theory",
+  "text": " theory.",
   "startMs": 45190,
   "endMs": 45700,
   "timestampMs": 45080,
   "confidence": 0.992892
- },
- {
-  "text": ".",
-  "startMs": 45700,
-  "endMs": 45700,
-  "timestampMs": 45640,
-  "confidence": 0.573479
  },
  {
   "text": " This",
@@ -1064,18 +938,11 @@
   "confidence": 0.99639
  },
  {
-  "text": " world",
+  "text": " world.",
   "startMs": 50550,
   "endMs": 51300,
   "timestampMs": 50140,
   "confidence": 0.993519
- },
- {
-  "text": ".",
-  "startMs": 51300,
-  "endMs": 51300,
-  "timestampMs": 51120,
-  "confidence": 0.890265
  },
  {
   "text": " Remember",
@@ -1092,18 +959,11 @@
   "confidence": 0.525386
  },
  {
-  "text": " date",
+  "text": " date.",
   "startMs": 52250,
   "endMs": 52600,
   "timestampMs": 51680,
   "confidence": 0.986848
- },
- {
-  "text": ".",
-  "startMs": 52600,
-  "endMs": 52600,
-  "timestampMs": 52580,
-  "confidence": 0.730082
  },
  {
   "text": " This",
@@ -1113,46 +973,25 @@
   "confidence": 0.778793
  },
  {
-  "text": " Monday",
+  "text": " Monday,",
   "startMs": 52940,
-  "endMs": 53500,
+  "endMs": 53590,
   "timestampMs": 53220,
   "confidence": 0.898452
  },
  {
-  "text": ",",
-  "startMs": 53500,
-  "endMs": 53590,
-  "timestampMs": 53560,
-  "confidence": 0.840922
- },
- {
-  "text": " 7",
+  "text": " 7th",
   "startMs": 53590,
-  "endMs": 53770,
+  "endMs": 53950,
   "timestampMs": 53840,
   "confidence": 0.589069
  },
  {
-  "text": "th",
-  "startMs": 53770,
-  "endMs": 53950,
-  "timestampMs": 53980,
-  "confidence": 0.595717
- },
- {
-  "text": " December",
+  "text": " December,",
   "startMs": 53950,
-  "endMs": 54770,
+  "endMs": 54870,
   "timestampMs": 54360,
   "confidence": 0.948321
- },
- {
-  "text": ",",
-  "startMs": 54770,
-  "endMs": 54870,
-  "timestampMs": 54860,
-  "confidence": 0.799583
  },
  {
   "text": " at",
@@ -1169,32 +1008,11 @@
   "confidence": 0.953621
  },
  {
-  "text": " p",
+  "text": " PM",
   "startMs": 55290,
-  "endMs": 55370,
+  "endMs": 55950,
   "timestampMs": 55540,
   "confidence": 0.162271
- },
- {
-  "text": ".",
-  "startMs": 55370,
-  "endMs": 55620,
-  "timestampMs": 55740,
-  "confidence": 0.996865
- },
- {
-  "text": "m",
-  "startMs": 55620,
-  "endMs": 55700,
-  "timestampMs": 55740,
-  "confidence": 0.999182
- },
- {
-  "text": ".",
-  "startMs": 55700,
-  "endMs": 55950,
-  "timestampMs": 55980,
-  "confidence": 0.911577
  },
  {
   "text": " Pakistan",
@@ -1204,18 +1022,11 @@
   "confidence": 0.909251
  },
  {
-  "text": " time",
+  "text": " time.",
   "startMs": 56630,
   "endMs": 57000,
   "timestampMs": 56640,
   "confidence": 0.864347
- },
- {
-  "text": ".",
-  "startMs": 57000,
-  "endMs": 57000,
-  "timestampMs": 56980,
-  "confidence": 0.922932
  },
  {
   "text": " If",
@@ -1246,18 +1057,11 @@
   "confidence": 0.980615
  },
  {
-  "text": " live",
+  "text": " live,",
   "startMs": 57830,
-  "endMs": 58050,
+  "endMs": 58350,
   "timestampMs": 57820,
   "confidence": 0.961287
- },
- {
-  "text": ",",
-  "startMs": 58050,
-  "endMs": 58350,
-  "timestampMs": 58200,
-  "confidence": 0.861906
  },
  {
   "text": " then",
@@ -1288,18 +1092,11 @@
   "confidence": 0.944609
  },
  {
-  "text": " along",
+  "text": " along.",
   "startMs": 59640,
-  "endMs": 59970,
+  "endMs": 60200,
   "timestampMs": 59480,
   "confidence": 0.681756
- },
- {
-  "text": ".",
-  "startMs": 59970,
-  "endMs": 60200,
-  "timestampMs": 60280,
-  "confidence": 0.819888
  },
  {
   "text": " Register",
@@ -1316,18 +1113,11 @@
   "confidence": 0.298684
  },
  {
-  "text": " now",
+  "text": " now.",
   "startMs": 61220,
   "endMs": 61700,
   "timestampMs": 61420,
   "confidence": 0.82445
- },
- {
-  "text": ".",
-  "startMs": 61700,
-  "endMs": 61700,
-  "timestampMs": 61760,
-  "confidence": 0.746575
  },
  {
   "text": " The",
@@ -1365,18 +1155,11 @@
   "confidence": 0.953686
  },
  {
-  "text": " caption",
+  "text": " caption.",
   "startMs": 62550,
   "endMs": 63200,
   "timestampMs": 62500,
   "confidence": 0.645353
- },
- {
-  "text": ".",
-  "startMs": 63200,
-  "endMs": 63200,
-  "timestampMs": 63200,
-  "confidence": 0.876498
  },
  {
   "text": " Tag",
@@ -1442,17 +1225,10 @@
   "confidence": 0.657646
  },
  {
-  "text": " Microsoft",
+  "text": " Microsoft.",
   "startMs": 66610,
-  "endMs": 67220,
+  "endMs": 67500,
   "timestampMs": 66520,
   "confidence": 0.975156
- },
- {
-  "text": ".",
-  "startMs": 67220,
-  "endMs": 67500,
-  "timestampMs": 67240,
-  "confidence": 0.960259
  }
 ]

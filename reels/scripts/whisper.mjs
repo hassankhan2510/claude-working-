@@ -59,7 +59,7 @@ export const transcribeToFile = async (audio, {language = 'auto', model} = {}) =
 		tokenLevelTimestamps: true,
 		language: language === 'auto' ? null : language,
 	});
-	const {captions} = toCaptions({whisperCppOutput: output});
+	const captions = mergeIntoWords(toCaptions({whisperCppOutput: output}).captions);
 
 	mkdirSync(captionsDir, {recursive: true});
 	const file = captionsPathFor(audio);
@@ -70,4 +70,23 @@ export const transcribeToFile = async (audio, {language = 'auto', model} = {}) =
 	return captions;
 };
 
-export const hasCaptions = (audio) => existsSync(captionsPathFor(audio));
+/**
+ * Whisper splits some words into pieces (" Koh" + "ort") and gives punctuation
+ * its own token. Join every token without a leading space onto the word
+ * before it, so each caption entry is one whole word.
+ */
+export const mergeIntoWords = (captions) => {
+	const words = [];
+	for (const c of captions) {
+		const prev = words[words.length - 1];
+		if (prev && c.text.length > 0 && !/^\s/.test(c.text)) {
+			prev.text += c.text;
+			prev.endMs = Math.max(prev.endMs, c.endMs);
+		} else {
+			words.push({...c});
+		}
+	}
+	return words;
+};
+
+export const hasCaptions =(audio) => existsSync(captionsPathFor(audio));

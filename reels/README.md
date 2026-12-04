@@ -35,6 +35,19 @@ job name (or `all`).
 
 ## Templates
 
+### `SessionPromo`: cinematic session promo cut to a voice-over
+
+The main template for session reels (example: `jobs/saad-siddique-session-reel.json`).
+A list of **beats** cuts to a new scene at each moment of the voice-over; every animation
+lands on the exact word (times come from `public/captions/<voice-over>.json`).
+Native-style captions with the spoken word on a red box, handheld camera, punch-in cuts,
+film grain, light leaks and subtle sound effects. The audio is normalised to -14 LUFS.
+
+Scene types: `hook` (face and moving type), `calendar`, `live`, `title` (spoken word by
+word), `tease` (blurred photo), `reveal`, `creds` (chips), `list`, `checklist` (with
+stamp), `contrast` (struck-through → real), `date` (slamming date rows), `questions`,
+`cta` (button tap and arrow), `tag` (a comment typing itself; loops back to the start).
+
 ### `VoiceoverReel`: voice-over with animated captions
 
 The voice is transcribed by Whisper and shown as big captions, with the word being
