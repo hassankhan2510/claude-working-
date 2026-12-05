@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {REEL} from './brand';
+import {AmbassadorPoster, ambassadorPosterDefaults, POSTER_4x5} from './posters/AmbassadorPoster';
 import {
 	BrandIntro,
 	BRAND_INTRO_DURATION,
@@ -49,6 +50,7 @@ export const RemotionRoot: React.FC = () => (
 			} satisfies SessionPromoProps}
 			calculateMetadata={calculateSessionPromoMetadata}
 		/>
+		<Composition id="AmbassadorPoster" component={AmbassadorPoster} {...POSTER_4x5} defaultProps={ambassadorPosterDefaults} />
 		<Composition
 			id="LinkedInPromo"
 			component={LinkedInPromo}
