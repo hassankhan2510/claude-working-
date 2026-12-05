@@ -18,8 +18,7 @@ export type AmbassadorPosterProps = {
 	path: string[];
 	highlights: {title: string; sub: string}[];
 	apply: string;
-	applySub: string;
-	proof: string[];
+	tagline: string;
 };
 
 export const ambassadorPosterDefaults: AmbassadorPosterProps = {
@@ -31,8 +30,7 @@ export const ambassadorPosterDefaults: AmbassadorPosterProps = {
 		{title: 'Bring it home.', sub: 'Origin & AU BIC on your campus'},
 	],
 	apply: 'Apply now',
-	applySub: 'DM @cohort_zero · link in bio',
-	proof: ['100+ live participants', '6 free sessions', 'Ambassadors across Pakistan'],
+	tagline: 'The fastest-growing ecosystem of Pakistani founders & builders',
 };
 
 const PAD = 72;
@@ -146,7 +144,7 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 				Ambassadors<span style={{color: colors.redGlow}}>.</span>
 			</div>
 			<div style={{marginTop: 22, fontWeight: 500, fontSize: 27, lineHeight: 1.35, color: `${W}0.72)`, maxWidth: 560}}>
-				Be the face of Pakistan’s fastest-growing founder community on your campus.
+				Be the face of Cohort Zero on your campus, and build it from day one.
 			</div>
 		</div>
 
@@ -208,8 +206,7 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 		{/* CTA */}
 		<div style={{position: 'absolute', left: PAD, right: PAD, top: 1142, display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: colors.red, borderRadius: 26, padding: '22px 30px 24px 34px', boxShadow: '0 24px 60px rgba(200,16,46,0.45)'}}>
 			<div>
-				<div style={{fontWeight: 900, fontSize: 50, letterSpacing: '-0.02em', color: '#fff', lineHeight: 1}}>{p.apply}</div>
-				<div style={{fontWeight: 700, fontSize: 25, color: 'rgba(255,255,255,0.88)', marginTop: 8}}>{p.applySub}</div>
+				<div style={{fontWeight: 900, fontSize: 64, letterSpacing: '-0.03em', color: '#fff', lineHeight: 1}}>{p.apply}</div>
 			</div>
 			<div style={{width: 84, height: 84, borderRadius: 42, background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
 				<svg width={40} height={40} viewBox="0 0 24 24">
@@ -218,14 +215,11 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 			</div>
 		</div>
 
-		{/* proof strip */}
-		<div style={{position: 'absolute', left: PAD, right: PAD, bottom: 34, display: 'flex', justifyContent: 'center', gap: 14, fontWeight: 700, fontSize: 19, letterSpacing: '0.08em', color: `${W}0.5)`}}>
-			{p.proof.map((x, i) => (
-				<React.Fragment key={x}>
-					{i > 0 ? <span style={{color: colors.redGlow}}>●</span> : null}
-					<span>{x.toUpperCase()}</span>
-				</React.Fragment>
-			))}
+		{/* tagline */}
+		<div style={{position: 'absolute', left: PAD, right: PAD, bottom: 34, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 14, fontWeight: 700, fontSize: 19, letterSpacing: '0.12em', color: `${W}0.6)`, whiteSpace: 'nowrap'}}>
+			<span style={{color: colors.redGlow}}>●</span>
+			<span>{p.tagline.toUpperCase()}</span>
+			<span style={{color: colors.redGlow}}>●</span>
 		</div>
 	</AbsoluteFill>
 );
