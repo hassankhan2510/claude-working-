@@ -15,7 +15,8 @@ export const POSTER_4x5 = {width: 1080, height: 1350, fps: 30, durationInFrames:
 export type AmbassadorPosterProps = {
 	city: string;
 	region: string;
-	perks: string[];
+	path: string[];
+	highlights: {title: string; sub: string}[];
 	apply: string;
 	applySub: string;
 	proof: string[];
@@ -24,11 +25,10 @@ export type AmbassadorPosterProps = {
 export const ambassadorPosterDefaults: AmbassadorPosterProps = {
 	city: 'Peshawar',
 	region: 'Khyber Pakhtunkhwa',
-	perks: [
-		'Offer letter + certificate',
-		'Host events on your campus',
-		'Work with the core team',
-		'Meet founders & speakers',
+	path: ['Ambassador', 'Campus Director', 'Regional Lead'],
+	highlights: [
+		{title: 'Be the first.', sub: 'Peshawar’s founding team'},
+		{title: 'Bring it home.', sub: 'Origin & AU BIC on your campus'},
 	],
 	apply: 'Apply now',
 	applySub: 'DM @cohort_zero · link in bio',
@@ -37,13 +37,6 @@ export const ambassadorPosterDefaults: AmbassadorPosterProps = {
 
 const PAD = 72;
 const W = 'rgba(255,255,255,';
-
-const Check: React.FC<{size?: number}> = ({size = 40}) => (
-	<svg width={size} height={size} viewBox="0 0 40 40" style={{flexShrink: 0}}>
-		<circle cx={20} cy={20} r={20} fill={colors.red} />
-		<path d="M11 20.5 L17.5 27 L29.5 14" fill="none" stroke="#fff" strokeWidth={4.2} strokeLinecap="round" strokeLinejoin="round" />
-	</svg>
-);
 
 const Pin: React.FC<{size?: number}> = ({size = 64}) => (
 	<svg width={size} height={size * 1.25} viewBox="0 0 48 60">
@@ -158,9 +151,9 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 		</div>
 
 		{/* right: ID card */}
-		<div style={{position: 'absolute', top: 520, right: 70}}>
+		<div style={{position: 'absolute', top: 500, right: 70}}>
 			<IdCard city={p.city} />
-			<div style={{position: 'absolute', left: -96, top: -86, whiteSpace: 'nowrap', fontFamily: fonts.serif, fontStyle: 'italic', fontSize: 38, color: '#fff', transform: 'rotate(-5deg)'}}>
+			<div style={{position: 'absolute', left: -112, top: -70, whiteSpace: 'nowrap', fontFamily: fonts.serif, fontStyle: 'italic', fontSize: 38, color: '#fff', transform: 'rotate(-5deg)'}}>
 				this could be you
 				<svg width={70} height={70} viewBox="0 0 70 70" style={{position: 'absolute', left: 30, top: 40}}>
 					<path d="M6 4 C 4 30, 20 52, 52 60" fill="none" stroke={colors.redGlow} strokeWidth={4} strokeLinecap="round" />
@@ -169,21 +162,51 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 			</div>
 		</div>
 
-		{/* perks */}
-		<div style={{position: 'absolute', top: 902, left: PAD, right: PAD}}>
-			<div style={{fontWeight: 800, fontSize: 21, letterSpacing: '0.22em', color: colors.redGlow, marginBottom: 16}}>WHAT YOU GET</div>
-			<div style={{display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14}}>
-				{p.perks.map((perk) => (
-					<div key={perk} style={{display: 'flex', alignItems: 'center', gap: 16, background: colors.card, border: `1.5px solid ${W}0.09)`, borderRadius: 20, padding: '16px 18px'}}>
-						<Check size={38} />
-						<div style={{fontWeight: 700, fontSize: 25, lineHeight: 1.2, color: '#fff', whiteSpace: 'nowrap'}}>{perk}</div>
+		{/* growth path + highlights */}
+		<div style={{position: 'absolute', top: 900, left: PAD, right: PAD}}>
+			<div style={{fontWeight: 800, fontSize: 21, letterSpacing: '0.22em', color: colors.redGlow, marginBottom: 14}}>YOUR PATH</div>
+			<div style={{display: 'flex', alignItems: 'center', gap: 10}}>
+				{p.path.map((step, i) => {
+					const last = i === p.path.length - 1;
+					return (
+						<React.Fragment key={step}>
+							{i > 0 ? (
+								<svg width={26} height={26} viewBox="0 0 24 24" style={{flexShrink: 0}}>
+									<path d="M8 4l8 8-8 8" fill="none" stroke={colors.redGlow} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" />
+								</svg>
+							) : null}
+							<div
+								style={{
+									flex: 1,
+									background: last ? colors.red : colors.card,
+									border: last ? 'none' : `1.5px solid ${W}0.1)`,
+									borderRadius: 18,
+									padding: '12px 16px 14px',
+								}}
+							>
+								<div style={{fontWeight: 800, fontSize: 16, letterSpacing: '0.16em', color: last ? 'rgba(255,255,255,0.8)' : colors.redGlow}}>
+									STEP {String(i + 1).padStart(2, '0')}
+								</div>
+								<div style={{fontWeight: 800, fontSize: 25, color: '#fff', marginTop: 4, whiteSpace: 'nowrap'}}>{step}</div>
+							</div>
+						</React.Fragment>
+					);
+				})}
+			</div>
+			<div style={{display: 'flex', gap: 12, marginTop: 14}}>
+				{p.highlights.map((h) => (
+					<div key={h.title} style={{flex: 1, display: 'flex', alignItems: 'center', gap: 14, borderTop: `2px solid ${colors.redGlow}`, paddingTop: 12}}>
+						<div>
+							<div style={{fontFamily: fonts.serif, fontSize: 38, lineHeight: 1, color: '#fff'}}>{h.title}</div>
+							<div style={{fontWeight: 600, fontSize: 20, color: `${W}0.65)`, marginTop: 6, whiteSpace: 'nowrap'}}>{h.sub}</div>
+						</div>
 					</div>
 				))}
 			</div>
 		</div>
 
 		{/* CTA */}
-		<div style={{position: 'absolute', left: PAD, right: PAD, top: 1132, display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: colors.red, borderRadius: 26, padding: '22px 30px 24px 34px', boxShadow: '0 24px 60px rgba(200,16,46,0.45)'}}>
+		<div style={{position: 'absolute', left: PAD, right: PAD, top: 1142, display: 'flex', alignItems: 'center', justifyContent: 'space-between', background: colors.red, borderRadius: 26, padding: '22px 30px 24px 34px', boxShadow: '0 24px 60px rgba(200,16,46,0.45)'}}>
 			<div>
 				<div style={{fontWeight: 900, fontSize: 50, letterSpacing: '-0.02em', color: '#fff', lineHeight: 1}}>{p.apply}</div>
 				<div style={{fontWeight: 700, fontSize: 25, color: 'rgba(255,255,255,0.88)', marginTop: 8}}>{p.applySub}</div>
