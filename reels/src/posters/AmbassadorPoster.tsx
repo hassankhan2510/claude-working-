@@ -26,8 +26,7 @@ export const ambassadorPosterDefaults: AmbassadorPosterProps = {
 	region: 'Khyber Pakhtunkhwa',
 	path: ['Ambassador', 'Campus Director', 'Regional Lead'],
 	highlights: [
-		{title: 'Be the first.', sub: 'Peshawar’s founding team'},
-		{title: 'Bring it home.', sub: 'Origin & AU BIC on your campus'},
+		{title: 'Be the first.', sub: 'Join Peshawar’s founding team'},
 	],
 	apply: 'Apply now',
 	tagline: 'The fastest-growing ecosystem of Pakistani founders & builders',
@@ -132,7 +131,7 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 					<Pin size={50} />
 				</div>
 			</div>
-			<div style={{marginTop: 14, fontWeight: 700, fontSize: 24, letterSpacing: '0.2em', color: `${W}0.55)`}}>{p.region.toUpperCase()} · NEW CITY</div>
+			<div style={{marginTop: 14, fontWeight: 700, fontSize: 24, letterSpacing: '0.2em', color: `${W}0.55)`}}>{p.region.toUpperCase()}</div>
 		</div>
 
 		{/* left: the role */}
@@ -194,9 +193,9 @@ export const AmbassadorPoster: React.FC<AmbassadorPosterProps> = (p) => (
 			<div style={{display: 'flex', gap: 12, marginTop: 14}}>
 				{p.highlights.map((h) => (
 					<div key={h.title} style={{flex: 1, display: 'flex', alignItems: 'center', gap: 14, borderTop: `2px solid ${colors.redGlow}`, paddingTop: 12}}>
-						<div>
-							<div style={{fontFamily: fonts.serif, fontSize: 38, lineHeight: 1, color: '#fff'}}>{h.title}</div>
-							<div style={{fontWeight: 600, fontSize: 20, color: `${W}0.65)`, marginTop: 6, whiteSpace: 'nowrap'}}>{h.sub}</div>
+						<div style={{display: 'flex', alignItems: 'baseline', gap: 18}}>
+							<div style={{fontFamily: fonts.serif, fontSize: 46, lineHeight: 1, color: '#fff'}}>{h.title}</div>
+							<div style={{fontWeight: 600, fontSize: 24, color: `${W}0.65)`, whiteSpace: 'nowrap'}}>{h.sub}</div>
 						</div>
 					</div>
 				))}
