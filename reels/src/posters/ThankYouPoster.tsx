@@ -12,6 +12,8 @@ import {LogoMark} from '../components/LogoMark';
 
 export type ThankYouPosterProps = {
 	speaker: string;
+	role: string;
+	company: string;
 	eyebrow: string;
 	sub: string;
 	screenshot: string;
@@ -22,6 +24,8 @@ export type ThankYouPosterProps = {
 
 export const thankYouPosterDefaults: ThankYouPosterProps = {
 	speaker: 'Saad Siddique',
+	role: 'Enterprise AI Transformation',
+	company: 'Microsoft',
 	eyebrow: 'Live session · Thank you',
 	sub: 'for showing our builders how knowledge work is splitting in two, and where humans still win.',
 	screenshot: 'photos/session-saad-siddique-crop.jpg',
@@ -41,7 +45,7 @@ const Stars: React.FC = () => {
 		const y = random(`y${i}`) * 1350;
 		const big = random(`b${i}`) > 0.93;
 		const r = big ? 1.6 + random(`r${i}`) * 1.2 : 0.5 + random(`r${i}`) * 0.9;
-		const inText = (y > 160 && y < 520 && x < 960) || (y > 1080 && y < 1320);
+		const inText = (y > 150 && y < 580 && x < 980) || (y > 1080 && y < 1320);
 		const o = (0.25 + random(`o${i}`) * 0.65) * (inText ? 0.35 : 1);
 		return {x, y, r, o, big: big && !inText};
 	});
@@ -91,14 +95,15 @@ const Orbits: React.FC = () => (
 			<ellipse cx={540} cy={330} rx={780} ry={290} fill="none" stroke="url(#orbitB)" strokeWidth={1.2} />
 		</g>
 		{/* comet on the inner orbit, top right */}
-		<path d="M 820 548 Q 920 520 990 486" fill="none" stroke="url(#tail)" strokeWidth={2.4} strokeLinecap="round" />
-		<circle cx={994} cy={484} r={16} fill="url(#comet)" />
-		<circle cx={994} cy={484} r={4.5} fill="#fff" />
+		<path d="M 700 440 Q 860 430 990 392" fill="none" stroke="url(#tail)" strokeWidth={2.4} strokeLinecap="round" />
+		<circle cx={994} cy={390} r={16} fill="url(#comet)" />
+		<circle cx={994} cy={390} r={4.5} fill="#fff" />
 	</svg>
 );
 
 export const ThankYouPoster: React.FC<ThankYouPosterProps> = (p) => {
-	const shotW = 952;
+	const shotW = 920;
+	const shotTop = 606;
 	const shotH = Math.round((shotW * 714) / 1450);
 	return (
 		<AbsoluteFill style={{background: INK, fontFamily: fonts.sans, color: '#fff', overflow: 'hidden'}}>
@@ -141,13 +146,13 @@ export const ThankYouPoster: React.FC<ThankYouPosterProps> = (p) => {
 			</div>
 
 			{/* headline */}
-			<div style={{position: 'absolute', top: 170, left: 64, right: 64}}>
-				<div style={{fontFamily: fonts.serif, fontSize: 122, lineHeight: 0.92, letterSpacing: '-0.02em'}}>Thank you,</div>
+			<div style={{position: 'absolute', top: 160, left: 64, right: 64}}>
+				<div style={{fontFamily: fonts.serif, fontSize: 112, lineHeight: 0.92, letterSpacing: '-0.02em'}}>Thank you,</div>
 				<div
 					style={{
 						fontFamily: fonts.serif,
 						fontStyle: 'italic',
-						fontSize: 122,
+						fontSize: 112,
 						lineHeight: 1.02,
 						letterSpacing: '-0.02em',
 						background: `linear-gradient(90deg, ${GOLD} 0%, #FFE3A3 38%, ${TEAL} 100%)`,
@@ -159,11 +164,37 @@ export const ThankYouPoster: React.FC<ThankYouPosterProps> = (p) => {
 				>
 					{p.speaker}.
 				</div>
-				<div style={{marginTop: 16, fontSize: 28, lineHeight: 1.4, color: SOFT, maxWidth: 880}}>{p.sub}</div>
+				{/* role badge: company highlighted */}
+				<div
+					style={{
+						marginTop: 14,
+						display: 'inline-flex',
+						alignItems: 'center',
+						gap: 14,
+						padding: '11px 22px 11px 16px',
+						borderRadius: 999,
+						background: 'linear-gradient(90deg, rgba(255,255,255,0.10), rgba(255,255,255,0.04))',
+						border: '1px solid rgba(255,255,255,0.22)',
+						boxShadow: '0 8px 30px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.12)',
+						fontSize: 24,
+					}}
+				>
+					<span style={{display: 'grid', gridTemplateColumns: '12px 12px', gap: 2.5}}>
+						{['#F25022', '#7FBA00', '#00A4EF', '#FFB900'].map((c) => (
+							<span key={c} style={{width: 12, height: 12, background: c}} />
+						))}
+					</span>
+					<span style={{color: SOFT}}>{p.role}</span>
+					<span style={{color: '#fff', fontWeight: 800, letterSpacing: '-0.01em'}}>
+						<span style={{color: SOFT, fontWeight: 500}}>@ </span>
+						{p.company}
+					</span>
+				</div>
+				<div style={{marginTop: 20, fontSize: 27, lineHeight: 1.4, color: SOFT, maxWidth: 900}}>{p.sub}</div>
 			</div>
 
 			{/* screenshot in a glowing frame */}
-			<div style={{position: 'absolute', top: 572, left: (1080 - shotW) / 2, width: shotW, height: shotH}}>
+			<div style={{position: 'absolute', top: shotTop, left: (1080 - shotW) / 2, width: shotW, height: shotH}}>
 				<div
 					style={{
 						position: 'absolute',
@@ -208,7 +239,7 @@ export const ThankYouPoster: React.FC<ThankYouPosterProps> = (p) => {
 			</div>
 
 			{/* stat + takeaway */}
-			<div style={{position: 'absolute', top: 572 + shotH + 50, left: 64, right: 64, display: 'flex', alignItems: 'center', gap: 40}}>
+			<div style={{position: 'absolute', top: shotTop + shotH + 46, left: 64, right: 64, display: 'flex', alignItems: 'center', gap: 40}}>
 				<div style={{flexShrink: 0}}>
 					<div
 						style={{
