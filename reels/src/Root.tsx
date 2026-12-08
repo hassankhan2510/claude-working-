@@ -5,6 +5,7 @@ import {AmbassadorPoster, ambassadorPosterDefaults, POSTER_4x5} from './posters/
 import {Certificate, CERTIFICATE_A4, certificateDefaults} from './posters/Certificate';
 import {PartnershipPoster, partnershipPosterDefaults} from './posters/PartnershipPoster';
 import {ThankYouPoster, thankYouPosterDefaults} from './posters/ThankYouPoster';
+import {EcosystemHype, ECOSYSTEM_HYPE} from './compositions/linkedin/EcosystemHype';
 import {PartnershipEditorial, PartnershipGlass, PartnershipSplit, partnershipVariantDefaults} from './posters/PartnershipVariants';
 import {
 	BrandIntro,
@@ -57,6 +58,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="PartnershipSplit" component={PartnershipSplit} {...POSTER_4x5} defaultProps={partnershipVariantDefaults} />
 		<Composition id="PartnershipEditorial" component={PartnershipEditorial} {...POSTER_4x5} defaultProps={partnershipVariantDefaults} />
 		<Composition id="PartnershipGlass" component={PartnershipGlass} {...POSTER_4x5} defaultProps={partnershipVariantDefaults} />
+		<Composition id="EcosystemHype" component={EcosystemHype} {...ECOSYSTEM_HYPE} />
 		<Composition id="ThankYouPoster" component={ThankYouPoster} {...POSTER_4x5} defaultProps={thankYouPosterDefaults} />
 		<Composition id="PartnershipPoster" component={PartnershipPoster} {...POSTER_4x5} defaultProps={partnershipPosterDefaults} />
 		<Composition id="Certificate" component={Certificate} {...CERTIFICATE_A4} defaultProps={certificateDefaults} />
