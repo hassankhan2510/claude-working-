@@ -1,0 +1,24 @@
+Background photos for the LinkedIn hype reel. All from Unsplash (https://unsplash.com/license: free for commercial use, no attribution required).
+Source: https://unsplash.com/photos/<id> (image CDN id below).
+
+academia-campus 1562774053-701939374585
+academia-lecture 1524178232363-1fb2b075b655
+all-event 1591115765373-5207764f72e7
+cities-earth 1451187580459-43490279c0fa
+faces-audience 1540575467063-178a50c2df87
+finale-code 1555066931-4365d14bab8c
+finale-hall 1606761568499-6d2451b23c66
+finale-library 1498243691581-b145c3f54a5a
+hook-crowd 1531058020387-3be344556be6
+hook-desk 1519389950473-47ba0277781c
+hook-library 1427504494785-3a9ca7044f45
+hook-stage 1505373877841-8d25f7d46678
+industry-datacenter 1573164713988-8665fc963095
+industry-engineers 1551434678-e076c223a692
+industry-office 1504384308090-c894fdcc538d
+industry-servers 1558494949-ef010cbdcc31
+stats-mic 1475721027785-f74eccf877e2
+students-collab 1523240795612-9a054b0db644
+students-group 1531545514256-b1400bc00f31
+students-laptop 1522202176988-66273c2fd55f
+students-team 1522071820081-009f0129c71c
