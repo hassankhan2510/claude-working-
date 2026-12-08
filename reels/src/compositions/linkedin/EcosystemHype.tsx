@@ -2,7 +2,9 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {fonts} from '../../brand';
 import {LogoMark} from '../../components/LogoMark';
-import {BEATS, BT, CITIES, MUSIC_START_SEC, T} from './hypeTimeline';
+import {BEATS, BT, CITIES, CITY_LEAD, CITY_STEP, MUSIC_START_SEC, T} from './hypeTimeline';
+import {Collaborations, LiveSession, OnCampus, TayyabaFeature, TeamGrid} from './HypeDesigns';
+import {BeatFn, BrandBar, DIM, Eyebrow, FAINT, Glass, Grain, H, Punch, RED, Rise, SERIF, useBeat, usePop} from './hypeKit';
 
 // ---------------------------------------------------------------------------
 // LinkedIn hype reel (4:5, 1080x1350, 30 fps): Cohort Zero as Pakistan's
@@ -17,17 +19,6 @@ import {BEATS, BT, CITIES, MUSIC_START_SEC, T} from './hypeTimeline';
 // ---------------------------------------------------------------------------
 
 export const ECOSYSTEM_HYPE = {width: 1080, height: 1350, fps: 30, durationInFrames: BEATS[BT.last]} as const;
-
-const RED = '#FF3348';
-const DIM = 'rgba(255,255,255,0.62)';
-const FAINT = 'rgba(255,255,255,0.28)';
-
-/** Frame of beat k counted from a scene's first beat, relative to that scene. */
-const SceneBeat = React.createContext(0);
-const useBeat = () => {
-	const s0 = React.useContext(SceneBeat);
-	return (k: number) => BEATS[s0 + k] - BEATS[s0];
-};
 
 const SPEAKERS = [
 	'speakers/saad-siddique.png',
@@ -71,7 +62,6 @@ const SHOTS: Shot[] = [
 	{beat: BT.pillars + 3, src: 'bg/all-event.jpg', pos: '88% 50%', drift: [0, -1.5]},
 	// industry
 	{beat: BT.industry, src: 'bg/industry-engineers.jpg', pos: '62% 50%', drift: [-1.5, 0]},
-	{beat: BT.industry + 5, src: 'bg/industry-servers.jpg', drift: [0, -1.5]},
 	// academia
 	{beat: BT.academia, src: 'bg/academia-campus.jpg', pos: '50% 50%', drift: [1.2, 0]},
 	{beat: BT.academia + 5, src: 'photos/event-ibadat-talk-2.jpg', pos: '50% 35%', drift: [0, -1]},
@@ -81,10 +71,13 @@ const SHOTS: Shot[] = [
 	{beat: BT.students + 5, src: 'bg/students-collab.jpg', pos: '50% 45%', drift: [0, -1]},
 	// speakers
 	{beat: BT.faces, src: 'bg/faces-audience.jpg', dim: 0.5, blur: 4, drift: [0, -1]},
+	// designed scenes carry their own backdrop
+	{beat: BT.session, src: ''},
 	// cities
 	{beat: BT.cities, src: 'bg/cities-earth.jpg', pos: '60% 50%', dim: 0.15, drift: [-2, 0]},
 	// stats
 	{beat: BT.stats, src: 'bg/stats-mic.jpg', pos: '40% 50%', dim: 0.4, drift: [1, 0]},
+	{beat: BT.partners, src: ''},
 	// finale: one photo per word, then the room
 	{beat: BT.finale, src: 'bg/finale-code.jpg', drift: [1.5, 0]},
 	{beat: BT.finale + 1, src: 'bg/finale-library.jpg', drift: [-1.5, 0]},
@@ -112,6 +105,7 @@ const Photo: React.FC = () => {
 	const punch = interpolate(f - start, [0, 9], [0.07, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
 	const scale = 1.06 + t * 0.07 + punch;
 	const [dx, dy] = s.drift ?? [0, 0];
+	if (!s.src) return <AbsoluteFill style={{background: '#050507'}} />;
 	return (
 		<AbsoluteFill style={{background: '#050507', overflow: 'hidden'}}>
 			<Img
@@ -146,61 +140,10 @@ const Grade: React.FC = () => (
 	</>
 );
 
-// ---------------------------------------------------------------- type helpers
-
-const usePop = (at: number, damping = 13, stiffness = 210) => {
-	const f = useCurrentFrame();
-	const {fps} = useVideoConfig();
-	return spring({frame: f - at, fps, config: {damping, stiffness}});
-};
-
-/** A line that lands on its beat: settles from slightly larger, with a quick fade. */
-const Punch: React.FC<{at: number; children: React.ReactNode; style?: React.CSSProperties}> = ({at, children, style}) => {
-	const f = useCurrentFrame();
-	const p = usePop(at, 14, 260);
-	if (f < at) return null;
-	return (
-		<div style={{transform: `scale(${interpolate(p, [0, 1], [1.12, 1])})`, transformOrigin: 'left center', opacity: interpolate(p, [0, 0.35], [0, 1], {extrapolateRight: 'clamp'}), ...style}}>
-			{children}
-		</div>
-	);
-};
-
-/** Slides up out of a mask. */
-const Rise: React.FC<{at: number; children: React.ReactNode; style?: React.CSSProperties}> = ({at, children, style}) => {
-	const f = useCurrentFrame();
-	const t = interpolate(f - at, [0, 11], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-	return (
-		<div style={{overflow: 'hidden', paddingBottom: 8, ...style}}>
-			<div style={{transform: `translateY(${(1 - t) * 110}%)`, opacity: t > 0.001 ? 1 : 0}}>{children}</div>
-		</div>
-	);
-};
-
-const Eyebrow: React.FC<{n?: string; label: string; at?: number}> = ({n, label, at = 0}) => (
-	<Rise at={at}>
-		<div style={{display: 'flex', alignItems: 'center', gap: 18, fontSize: 24, fontWeight: 700, letterSpacing: '0.26em', textTransform: 'uppercase', color: '#fff'}}>
-			{n ? <span style={{color: RED, letterSpacing: '0.1em'}}>{n}</span> : null}
-			<span style={{width: 48, height: 2, background: RED}} />
-			<span>{label}</span>
-		</div>
-	</Rise>
-);
-
-const H: React.CSSProperties = {fontWeight: 800, letterSpacing: '-0.045em', lineHeight: 0.98, color: '#fff'};
-const SERIF: React.CSSProperties = {fontFamily: fonts.serif, fontStyle: 'italic', fontWeight: 400, letterSpacing: '-0.02em'};
-
 /** Type sits in the lower part of the frame so the photo reads above it. */
 const Stage: React.FC<{children: React.ReactNode; style?: React.CSSProperties}> = ({children, style}) => (
 	<AbsoluteFill style={{justifyContent: 'flex-end', padding: '170px 80px 150px', ...style}}>{children}</AbsoluteFill>
 );
-
-const Glass: React.CSSProperties = {
-	background: 'rgba(12,12,18,0.55)',
-	border: '1px solid rgba(255,255,255,0.16)',
-	backdropFilter: 'blur(18px)',
-	WebkitBackdropFilter: 'blur(18px)',
-};
 
 // ---------------------------------------------------------------- chrome
 
@@ -210,15 +153,7 @@ const Header: React.FC = () => {
 	const hide = f >= T.end;
 	return (
 		<>
-			<div style={{position: 'absolute', top: 64, left: 80, right: 80, display: 'flex', justifyContent: 'space-between', alignItems: 'center', opacity: hide ? 0 : 1}}>
-				<div style={{display: 'flex', alignItems: 'center', gap: 14}}>
-					<LogoMark size={38} animate={false} glow={false} />
-					<span style={{fontWeight: 800, fontSize: 25, color: '#fff', letterSpacing: '-0.02em'}}>Cohort Zero</span>
-				</div>
-				<span style={{fontSize: 17, fontWeight: 700, letterSpacing: '0.22em', textTransform: 'uppercase', color: DIM}}>
-					Industry <span style={{color: RED}}>·</span> Academia <span style={{color: RED}}>·</span> Students
-				</span>
-			</div>
+			<BrandBar style={{opacity: hide ? 0 : 1}} />
 			<div style={{position: 'absolute', left: 80, right: 80, bottom: 70, height: 2, background: 'rgba(255,255,255,0.16)', opacity: hide ? 0 : 1}}>
 				<div style={{width: `${(f / durationInFrames) * 100}%`, height: '100%', background: RED}} />
 			</div>
@@ -226,24 +161,10 @@ const Header: React.FC = () => {
 	);
 };
 
-const Grain: React.FC = () => {
-	const f = useCurrentFrame();
-	return (
-		<AbsoluteFill style={{pointerEvents: 'none', opacity: 0.09, mixBlendMode: 'overlay'}}>
-			<svg width="100%" height="100%">
-				<filter id="n">
-					<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed={f % 10} />
-				</filter>
-				<rect width="100%" height="100%" filter="url(#n)" />
-			</svg>
-		</AbsoluteFill>
-	);
-};
-
 /** A short white flash on the big section cuts. */
 const Flash: React.FC = () => {
 	const f = useCurrentFrame();
-	const cuts = [T.pillars, T.industry, T.academia, T.students, T.faces, T.cities, T.stats, T.finale, T.end];
+	const cuts = [T.pillars, T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.tayyaba, T.team, T.finale, T.end];
 	const d = Math.min(...cuts.map((c) => (f >= c ? f - c : 99)));
 	const o = interpolate(d, [0, 4], [0.28, 0], {extrapolateRight: 'clamp'});
 	return o > 0 ? <AbsoluteFill style={{background: '#fff', opacity: o, pointerEvents: 'none'}} /> : null;
@@ -312,41 +233,28 @@ const Pillars: React.FC = () => {
 };
 
 const Industry: React.FC = () => {
-	const f = useCurrentFrame();
 	const b = useBeat();
-	const swap = b(5);
 	const p = usePop(0, 16, 170);
-	const q = usePop(swap, 16, 170);
 	return (
 		<Stage>
 			<Eyebrow n="01" label="Industry" />
-			{f < swap ? (
-				<div style={{marginTop: 36, display: 'flex', alignItems: 'center', gap: 40}}>
-					<div style={{transform: `scale(${interpolate(p, [0, 1], [0.85, 1])})`, opacity: p, borderRadius: '50%', padding: 5, background: 'rgba(255,255,255,0.9)', boxShadow: '0 30px 80px rgba(0,0,0,0.5)'}}>
-						<Img src={staticFile('speakers/saad-siddique.png')} style={{width: 250, height: 250, borderRadius: '50%', objectFit: 'cover', display: 'block'}} />
-					</div>
-					<div>
-						<Punch at={b(1)}>
-							<div style={{...H, fontSize: 112}}>Microsoft</div>
-						</Punch>
-						<Rise at={b(2)} style={{marginTop: 14}}>
-							<div style={{fontSize: 30, color: '#fff', lineHeight: 1.3}}>
-								Enterprise AI Transformation
-								<br />
-								<span style={{color: DIM}}>live with our builders</span>
-							</div>
-						</Rise>
-					</div>
+			<div style={{marginTop: 36, display: 'flex', alignItems: 'center', gap: 40}}>
+				<div style={{transform: `scale(${interpolate(p, [0, 1], [0.85, 1])})`, opacity: p, borderRadius: '50%', padding: 5, background: 'rgba(255,255,255,0.9)', boxShadow: '0 30px 80px rgba(0,0,0,0.5)'}}>
+					<Img src={staticFile('speakers/saad-siddique.png')} style={{width: 250, height: 250, borderRadius: '50%', objectFit: 'cover', display: 'block'}} />
 				</div>
-			) : (
-				<div style={{marginTop: 36, transform: `translateY(${(1 - q) * 50}px)`, opacity: q}}>
-					<div style={{...Glass, borderRadius: 28, padding: '42px 48px'}}>
-						<div style={{fontSize: 22, fontWeight: 700, letterSpacing: '0.24em', color: RED, textTransform: 'uppercase'}}>Strategic AI partner</div>
-						<Img src={staticFile('photos/partner-nexaura-logo-white.png')} style={{width: 440, marginTop: 26, display: 'block'}} />
-						<div style={{marginTop: 24, fontSize: 31, color: '#fff', lineHeight: 1.3}}>Enterprise AI across the UK, Europe, the Gulf and Pakistan.</div>
-					</div>
+				<div>
+					<Punch at={b(1)}>
+						<div style={{...H, fontSize: 112}}>Microsoft</div>
+					</Punch>
+					<Rise at={b(2)} style={{marginTop: 14}}>
+						<div style={{fontSize: 30, color: '#fff', lineHeight: 1.3}}>
+							Enterprise AI Transformation
+							<br />
+							<span style={{color: DIM}}>live with our builders</span>
+						</div>
+					</Rise>
 				</div>
-			)}
+			</div>
 		</Stage>
 	);
 };
@@ -453,14 +361,13 @@ const Faces: React.FC = () => {
 
 const Cities: React.FC = () => {
 	const f = useCurrentFrame();
-	const step = 4;
-	const idx = Math.min(CITIES.length - 1, Math.max(0, Math.floor((f - 10) / step)));
-	const finished = f >= 10 + CITIES.length * step;
+	const idx = Math.min(CITIES.length - 1, Math.max(0, Math.floor((f - CITY_LEAD) / CITY_STEP)));
+	const finished = f >= CITY_LEAD + CITIES.length * CITY_STEP;
 	return (
 		<Stage>
 			<Eyebrow label="Campus presence across Pakistan" />
 			<div style={{height: 180, marginTop: 26, display: 'flex', alignItems: 'center'}}>
-				{f >= 10 ? (
+				{f >= CITY_LEAD ? (
 					<div key={finished ? 'end' : idx} style={{...H, fontSize: finished ? 140 : 140, whiteSpace: 'nowrap'}}>
 						{finished ? (
 							<>
@@ -474,7 +381,7 @@ const Cities: React.FC = () => {
 			</div>
 			<div style={{display: 'flex', flexWrap: 'wrap', gap: '8px 18px', marginTop: 24, maxWidth: 920}}>
 				{CITIES.map((c, i) => (
-					<span key={c} style={{fontSize: 25, fontWeight: 600, color: i <= idx && f >= 10 ? '#fff' : FAINT}}>
+					<span key={c} style={{fontSize: 25, fontWeight: 600, color: i <= idx && f >= CITY_LEAD ? '#fff' : FAINT}}>
 						{c}
 					</span>
 				))}
@@ -566,15 +473,20 @@ const SCENES: {from: number; to: number; S: React.FC}[] = [
 	{from: T.industry, to: T.academia, S: Industry},
 	{from: T.academia, to: T.students, S: Academia},
 	{from: T.students, to: T.faces, S: Students},
-	{from: T.faces, to: T.cities, S: Faces},
+	{from: T.faces, to: T.session, S: Faces},
+	{from: T.session, to: T.campus, S: LiveSession},
+	{from: T.campus, to: T.cities, S: OnCampus},
 	{from: T.cities, to: T.stats, S: Cities},
-	{from: T.stats, to: T.finale, S: Stats},
+	{from: T.stats, to: T.partners, S: Stats},
+	{from: T.partners, to: T.tayyaba, S: Collaborations},
+	{from: T.tayyaba, to: T.team, S: TayyabaFeature},
+	{from: T.team, to: T.finale, S: TeamGrid},
 	{from: T.finale, to: T.end, S: Finale},
 	{from: T.end, to: ECOSYSTEM_HYPE.durationInFrames, S: End},
 ];
 
-const HITS = [0, 2, 4, BT.pillars, BT.pillars + 1, BT.pillars + 2, BT.students + 5, BT.stats, BT.stats + 2, BT.stats + 4, BT.finale, BT.finale + 1, BT.finale + 2, BT.finale + 3].map((k) => BEATS[k]);
-const WHOOSHES = [T.industry, T.academia, T.students, T.faces, T.cities, T.stats, T.end];
+const HITS = [0, 2, 4, BT.pillars, BT.pillars + 1, BT.pillars + 2, BT.students + 5, BT.stats, BT.stats + 2, BT.stats + 4, BT.tayyaba + 1, BT.finale, BT.finale + 1, BT.finale + 2, BT.finale + 3].map((k) => BEATS[k]);
+const WHOOSHES = [T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.tayyaba, T.team, T.end];
 
 export const EcosystemHype: React.FC = () => {
 	const {durationInFrames} = useVideoConfig();
@@ -584,11 +496,11 @@ export const EcosystemHype: React.FC = () => {
 			<Grade />
 			{SCENES.map(({from, to, S}) => (
 				<Sequence key={from} from={from} durationInFrames={to - from} layout="none">
-					<SceneBeat.Provider value={BEATS.indexOf(from)}>
+					<BeatFn.Provider value={(k) => BEATS[BEATS.indexOf(from) + k] - from}>
 						<AbsoluteFill>
 							<S />
 						</AbsoluteFill>
-					</SceneBeat.Provider>
+					</BeatFn.Provider>
 				</Sequence>
 			))}
 			<Header />

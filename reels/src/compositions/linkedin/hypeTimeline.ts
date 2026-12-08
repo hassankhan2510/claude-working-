@@ -3,7 +3,7 @@ import {BEATS} from './volatileBeats';
 export {BEATS, MUSIC_START_SEC} from './volatileBeats';
 
 /** Scene starts, in beats (BEATS index). Beat 8 is the drop. */
-export const BT = {hook: 0, pillars: 8, industry: 14, academia: 24, students: 34, faces: 42, cities: 50, stats: 60, finale: 67, end: 75, last: 85};
+export const BT = {hook: 0, pillars: 8, industry: 14, academia: 20, students: 30, faces: 38, session: 46, campus: 54, cities: 60, stats: 68, partners: 75, tayyaba: 83, team: 89, finale: 95, end: 103, last: 113};
 
 /** Scene starts, in frames. */
 export const T = Object.fromEntries(Object.entries(BT).map(([k, v]) => [k, BEATS[v]])) as Record<keyof typeof BT, number>;
@@ -48,4 +48,4 @@ export const CITIES = Object.keys(CITY_COORDS);
 
 /** Cities scene: first city shows at this local frame, then one every CITY_STEP frames. */
 export const CITY_LEAD = 10;
-export const CITY_STEP = 4;
+export const CITY_STEP = 3;
