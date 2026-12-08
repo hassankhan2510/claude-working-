@@ -7,6 +7,7 @@ import {PartnershipPoster, partnershipPosterDefaults} from './posters/Partnershi
 import {ThankYouPoster, thankYouPosterDefaults} from './posters/ThankYouPoster';
 import {EcosystemHype, ECOSYSTEM_HYPE} from './compositions/linkedin/EcosystemHype';
 import {HypeDesignPost} from './compositions/linkedin/HypeDesigns';
+import {IndustryCollab, INDUSTRY_COLLAB} from './compositions/linkedin/IndustryCollab';
 import {PartnershipEditorial, PartnershipGlass, PartnershipSplit, partnershipVariantDefaults} from './posters/PartnershipVariants';
 import {
 	BrandIntro,
@@ -60,6 +61,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="PartnershipEditorial" component={PartnershipEditorial} {...POSTER_4x5} defaultProps={partnershipVariantDefaults} />
 		<Composition id="PartnershipGlass" component={PartnershipGlass} {...POSTER_4x5} defaultProps={partnershipVariantDefaults} />
 		<Composition id="EcosystemHype" component={EcosystemHype} {...ECOSYSTEM_HYPE} />
+		<Composition id="IndustryCollab" component={IndustryCollab} {...INDUSTRY_COLLAB} />
 		<Composition id="HypeDesignPost" component={HypeDesignPost} width={1080} height={1350} fps={30} durationInFrames={150} defaultProps={{design: 'tayyaba' as const}} />
 		<Composition id="ThankYouPoster" component={ThankYouPoster} {...POSTER_4x5} defaultProps={thankYouPosterDefaults} />
 		<Composition id="PartnershipPoster" component={PartnershipPoster} {...POSTER_4x5} defaultProps={partnershipPosterDefaults} />
