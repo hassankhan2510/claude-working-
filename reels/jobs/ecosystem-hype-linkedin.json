@@ -1,5 +1,6 @@
 {
   "composition": "EcosystemHype",
   "coverFrame": 60,
+  "gl": "swangle",
   "props": {}
 }

@@ -2,7 +2,8 @@ import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {colors, fonts} from '../../brand';
 import {LogoMark} from '../../components/LogoMark';
-import {BEATS, MUSIC_START_SEC} from './volatileBeats';
+import {BEATS, BT, C, CITIES, CITY_LEAD, CITY_STEP, MUSIC_START_SEC, T} from './hypeTimeline';
+import {World} from './three/World';
 
 // ---------------------------------------------------------------------------
 // LinkedIn hype reel (4:5, 1080x1350, 30 fps): Cohort Zero as Pakistan's
@@ -16,24 +17,11 @@ import {BEATS, MUSIC_START_SEC} from './volatileBeats';
 // is hidden under a coloured wipe in the next scene's colours.
 // ---------------------------------------------------------------------------
 
-// Scene starts, in beats (BEATS index). Beat 8 is the drop.
-const BT = {hook: 0, pillars: 8, industry: 14, academia: 24, students: 34, faces: 42, cities: 50, stats: 60, finale: 67, end: 75, last: 85};
-
 export const ECOSYSTEM_HYPE = {width: 1080, height: 1350, fps: 30, durationInFrames: BEATS[BT.last]} as const;
 
 const INK = '#07070C';
 const SOFT = '#B4B4C2';
 
-const C = {
-	red: '#FF2D55',
-	orange: '#FF8A00',
-	blue: '#2F6BFF',
-	cyan: '#22E1FF',
-	violet: '#8B5CF6',
-	pink: '#FF4FD8',
-	lime: '#C6FF3D',
-	yellow: '#FFE14D',
-};
 type Pair = [string, string];
 const HERO: Pair = [C.red, C.orange];
 const INDUSTRY: Pair = [C.blue, C.cyan];
@@ -41,7 +29,6 @@ const ACADEMIA: Pair = [C.violet, C.pink];
 const STUDENTS: Pair = [C.lime, C.yellow];
 
 // Scene starts, in frames
-const T = Object.fromEntries(Object.entries(BT).map(([k, v]) => [k, BEATS[v]])) as Record<keyof typeof BT, number>;
 
 /** Frame of beat k counted from a scene's first beat, relative to that scene. */
 const SceneBeat = React.createContext(0);
@@ -65,7 +52,6 @@ const TILE_RING = [C.blue, C.violet, C.orange, C.pink, C.red, C.lime, C.cyan, C.
 
 const CAMPUSES = ['NUST', 'COMSATS', 'NUML', 'Air University', 'Punjab University', 'Sukkur IBA', 'Ibadat International University', 'NUTECH'];
 
-const CITIES = ['Islamabad', 'Rawalpindi', 'Lahore', 'Karachi', 'Peshawar', 'Faisalabad', 'Multan', 'Bahawalpur', 'Sukkur', 'Jamshoro', 'Gujrat', 'Mardan', 'Gujranwala', 'Mianwali', 'D.I. Khan', 'Wah Cantt', 'Nawabshah', 'Dadu', 'Ghotki'];
 
 // ---------------------------------------------------------------- helpers
 
@@ -170,7 +156,7 @@ const Header: React.FC = () => {
 	const f = useCurrentFrame();
 	const {durationInFrames} = useVideoConfig();
 	// the header sits on the coloured pillar slams too, so it goes dark there
-	const onColour = f >= T.pillars && f < BEATS[BT.pillars + 3];
+	const onColour = false;
 	const ink = onColour ? INK : '#fff';
 	const hide = f >= T.end || f >= BEATS[BT.finale + 3];
 	return (
@@ -235,18 +221,21 @@ const Wipes: React.FC = () => {
 				if (f < at - 6 || f > at + 6) return null;
 				const x = interpolate(f, [at - 6, at + 6], [-160, 160], {easing: Easing.inOut(Easing.cubic)});
 				return (
-					<AbsoluteFill key={at} style={{pointerEvents: 'none'}}>
+					<AbsoluteFill key={at} style={{pointerEvents: 'none', mixBlendMode: 'screen'}}>
 						<div
 							style={{
 								position: 'absolute',
-								top: -200,
-								bottom: -200,
-								left: '-20%',
-								width: '140%',
-								transform: `translateX(${x}%) skewX(-14deg)`,
-								background: `linear-gradient(90deg, ${pair[0]}, ${pair[1]})`,
+								top: -300,
+								bottom: -300,
+								left: '10%',
+								width: '80%',
+								transform: `translateX(${x}%) skewX(-18deg)`,
+								background: `linear-gradient(90deg, transparent, ${pair[0]} 25%, #ffffff 50%, ${pair[1]} 75%, transparent)`,
+								filter: 'blur(28px)',
+								opacity: 0.9,
 							}}
 						/>
+						<AbsoluteFill style={{background: '#ffffff', opacity: interpolate(Math.abs(f - at), [0, 3], [0.35, 0], {extrapolateRight: 'clamp'})}} />
 					</AbsoluteFill>
 				);
 			})}
@@ -287,10 +276,8 @@ const Pillars: React.FC = () => {
 	const b = useBeat();
 	const i = [1, 2, 3].filter((k) => f >= b(k)).length;
 	const all = i >= 3;
-	const bg = all ? null : words[i].pair;
 	return (
 		<AbsoluteFill>
-			{bg ? <AbsoluteFill style={{background: `linear-gradient(135deg, ${bg[0]}, ${bg[1]})`}} /> : null}
 			<Stage>
 				{words.map((w, k) => {
 					if (f < b(k)) return null;
@@ -298,8 +285,8 @@ const Pillars: React.FC = () => {
 					const style: React.CSSProperties = all
 						? grad(w.pair, 90)
 						: current
-							? {color: INK}
-							: {color: 'transparent', WebkitTextStroke: `2.5px ${INK}55`};
+							? {color: '#fff', textShadow: `0 0 50px ${w.pair[0]}, 0 0 18px ${w.pair[1]}`}
+							: {color: 'transparent', WebkitTextStroke: '2.5px rgba(255,255,255,0.45)'};
 					return (
 						<Punch key={w.w} at={b(k)}>
 							<div style={{fontSize: 156, fontWeight: 900, letterSpacing: '-0.04em', lineHeight: 1.02, ...style}}>{w.w}.</div>
@@ -428,8 +415,6 @@ const Students: React.FC = () => {
 	const bump = usePop(b(5), 8, 300);
 	return (
 		<AbsoluteFill>
-			<Img src={staticFile('photos/event-ibadat-talk-1.jpg')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.22, filter: 'grayscale(1) contrast(1.15)', transform: `scale(${1.08 + f * 0.0006})`}} />
-			<AbsoluteFill style={{background: `linear-gradient(160deg, ${C.lime}22, transparent 45%), linear-gradient(180deg, ${INK} 0%, rgba(7,7,12,0.5) 40%, ${INK} 100%)`}} />
 			<Stage>
 				<Eyebrow n="03" label="Students" pair={STUDENTS} />
 				<div style={{marginTop: 40, display: 'flex', alignItems: 'baseline', transform: done ? `scale(${1 + (1 - bump) * 0.08})` : undefined, transformOrigin: 'left bottom'}}>
@@ -547,12 +532,12 @@ const Finale: React.FC = () => {
 	return (
 		<AbsoluteFill>
 			{slam ? (
-				<AbsoluteFill style={{background: `linear-gradient(135deg, ${C.red} 0%, ${C.orange} 100%)`, opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'})}} />
+				<AbsoluteFill style={{mixBlendMode: 'screen', background: 'radial-gradient(900px 700px at 25% 55%, rgba(255,160,60,0.35), transparent 65%)', opacity: interpolate(s, [0, 0.3], [0, 1], {extrapolateRight: 'clamp'})}} />
 			) : null}
 			<Stage>
 				{words.map((w, i) => (
 					<Punch key={w.w} at={b(i)}>
-						<div style={{fontSize: 140, fontWeight: 900, letterSpacing: '-0.045em', lineHeight: 1.04, ...(slam ? {color: 'rgba(7,7,12,0.32)'} : grad(w.pair, 90))}}>{w.w}</div>
+						<div style={{fontSize: 140, fontWeight: 900, letterSpacing: '-0.045em', lineHeight: 1.04, ...(slam ? {color: 'rgba(255,255,255,0.38)'} : grad(w.pair, 90))}}>{w.w}</div>
 					</Punch>
 				))}
 				<Punch at={b(3)} style={{marginTop: 18}}>
@@ -572,7 +557,7 @@ const End: React.FC = () => {
 	];
 	return (
 		<AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', padding: '170px 80px'}}>
-			<LogoMark size={210} drawStart={0} />
+			<div style={{width: 210, height: 210}} />
 			<Rise at={22} style={{marginTop: 40}}>
 				<div style={{fontSize: 100, fontWeight: 900, letterSpacing: '-0.045em', color: '#fff', textAlign: 'center'}}>Cohort Zero</div>
 			</Rise>
@@ -622,7 +607,9 @@ export const EcosystemHype: React.FC = () => {
 	const {durationInFrames} = useVideoConfig();
 	return (
 		<AbsoluteFill style={{fontFamily: fonts.sans, color: '#fff', overflow: 'hidden'}}>
-			<Background />
+			<World />
+			{/* keeps type readable over the 3D sets */}
+			<AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(4,4,10,0.55) 0%, rgba(4,4,10,0.15) 55%, rgba(4,4,10,0) 100%), radial-gradient(1300px 1000px at 50% 50%, transparent 45%, rgba(0,0,0,0.6) 100%)'}} />
 			{SCENES.map(({from, to, S}) => (
 				<Sequence key={from} from={from} durationInFrames={to - from} layout="none">
 					<SceneBeat.Provider value={BEATS.indexOf(from)}>

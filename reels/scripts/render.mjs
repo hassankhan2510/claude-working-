@@ -82,7 +82,8 @@ for (const name of names) {
 
 	const propsFile = join(tmpdir(), `${name}.props.json`);
 	writeFileSync(propsFile, JSON.stringify(props));
-	const common = ['src/index.ts', job.composition, `--props=${propsFile}`, ...browser];
+	const gl = job.gl ? [`--gl=${job.gl}`] : []; // e.g. "swangle" for jobs with 3D (WebGL) scenes
+	const common = ['src/index.ts', job.composition, `--props=${propsFile}`, ...browser, ...gl];
 	const video = join(outDir, `${name}.mp4`);
 	run(['render', ...common, `--output=${video}`]);
 	if (job.loudness !== false) finishAudio(video, job.loudness ?? -14);
