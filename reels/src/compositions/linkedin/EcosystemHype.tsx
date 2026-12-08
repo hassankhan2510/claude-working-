@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, spring, staticF
 import {fonts} from '../../brand';
 import {LogoMark} from '../../components/LogoMark';
 import {BEATS, BT, CITIES, CITY_LEAD, CITY_STEP, MUSIC_START_SEC, T} from './hypeTimeline';
-import {Collaborations, LiveSession, OnCampus, TayyabaFeature, TeamGrid} from './HypeDesigns';
+import {Collaborations, LiveSession, OnCampus} from './HypeDesigns';
 import {BeatFn, BrandBar, DIM, Eyebrow, FAINT, Glass, Grain, H, Punch, RED, Rise, SERIF, useBeat, usePop} from './hypeKit';
 
 // ---------------------------------------------------------------------------
@@ -164,7 +164,7 @@ const Header: React.FC = () => {
 /** A short white flash on the big section cuts. */
 const Flash: React.FC = () => {
 	const f = useCurrentFrame();
-	const cuts = [T.pillars, T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.tayyaba, T.team, T.finale, T.end];
+	const cuts = [T.pillars, T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.finale, T.end];
 	const d = Math.min(...cuts.map((c) => (f >= c ? f - c : 99)));
 	const o = interpolate(d, [0, 4], [0.28, 0], {extrapolateRight: 'clamp'});
 	return o > 0 ? <AbsoluteFill style={{background: '#fff', opacity: o, pointerEvents: 'none'}} /> : null;
@@ -478,15 +478,13 @@ const SCENES: {from: number; to: number; S: React.FC}[] = [
 	{from: T.campus, to: T.cities, S: OnCampus},
 	{from: T.cities, to: T.stats, S: Cities},
 	{from: T.stats, to: T.partners, S: Stats},
-	{from: T.partners, to: T.tayyaba, S: Collaborations},
-	{from: T.tayyaba, to: T.team, S: TayyabaFeature},
-	{from: T.team, to: T.finale, S: TeamGrid},
+	{from: T.partners, to: T.finale, S: Collaborations},
 	{from: T.finale, to: T.end, S: Finale},
 	{from: T.end, to: ECOSYSTEM_HYPE.durationInFrames, S: End},
 ];
 
-const HITS = [0, 2, 4, BT.pillars, BT.pillars + 1, BT.pillars + 2, BT.students + 5, BT.stats, BT.stats + 2, BT.stats + 4, BT.tayyaba + 1, BT.finale, BT.finale + 1, BT.finale + 2, BT.finale + 3].map((k) => BEATS[k]);
-const WHOOSHES = [T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.tayyaba, T.team, T.end];
+const HITS = [0, 2, 4, BT.pillars, BT.pillars + 1, BT.pillars + 2, BT.students + 5, BT.stats, BT.stats + 2, BT.stats + 4, BT.finale, BT.finale + 1, BT.finale + 2, BT.finale + 3].map((k) => BEATS[k]);
+const WHOOSHES = [T.industry, T.academia, T.students, T.faces, T.session, T.campus, T.cities, T.stats, T.partners, T.end];
 
 export const EcosystemHype: React.FC = () => {
 	const {durationInFrames} = useVideoConfig();

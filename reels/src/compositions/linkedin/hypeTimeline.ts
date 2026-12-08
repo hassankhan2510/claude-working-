@@ -3,7 +3,7 @@ import {BEATS} from './volatileBeats';
 export {BEATS, MUSIC_START_SEC} from './volatileBeats';
 
 /** Scene starts, in beats (BEATS index). Beat 8 is the drop. */
-export const BT = {hook: 0, pillars: 8, industry: 14, academia: 20, students: 30, faces: 38, session: 46, campus: 54, cities: 60, stats: 68, partners: 75, tayyaba: 83, team: 89, finale: 95, end: 103, last: 113};
+export const BT = {hook: 0, pillars: 8, industry: 14, academia: 20, students: 30, faces: 38, session: 46, campus: 54, cities: 60, stats: 68, partners: 75, finale: 83, end: 91, last: 101};
 
 /** Scene starts, in frames. */
 export const T = Object.fromEntries(Object.entries(BT).map(([k, v]) => [k, BEATS[v]])) as Record<keyof typeof BT, number>;
