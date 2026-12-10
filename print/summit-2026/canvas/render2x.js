@@ -1,0 +1,21 @@
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path');
+const A='/home/user/claude-working-/print/nutech-impact-cup-2026/source/assets/';
+const map={'/_blob/124fb0777e05ddd9f4b56e36fe3e31e3':A+'nutech-seal.png','/_blob/3acccda777179a077b41727c5eb80976':A+'nutech-ais-seal.jpg','/_blob/bf84cc89e0d361882531acddceb33358':A+'nexaura-white.svg'};
+(async()=>{
+  const [src,out,W,H,mode,pw,ph,scale]=process.argv.slice(2);
+  let h=fs.readFileSync(src,'utf8');
+  for(const [k,v] of Object.entries(map)) h=h.split(k).join('file://'+v);
+  h=h.replace('<script src="./support.js"></script>',`<style>html,body{margin:0;width:${W}px;height:${H}px;overflow:hidden}</style>`);
+  const tmp=path.join(__dirname,'tmp_'+path.basename(src)); fs.writeFileSync(tmp,h);
+  const b=await chromium.launch(); const p=await b.newPage({viewport:{width:+W,height:+H},deviceScaleFactor:+(process.env.DSF||1)});
+  await p.goto('file://'+tmp); await p.evaluate(()=>document.fonts.ready); await p.waitForTimeout(800);
+  const info=await p.evaluate(()=>{const col=[...document.querySelectorAll('div')].find(d=>d.style.bottom&&d.style.display==='flex');
+    const kids=[...col.children].map(c=>{const r=c.getBoundingClientRect();return [Math.round(r.top),Math.round(r.bottom),Math.round(r.width)]});
+    const wide=[...document.querySelectorAll('div,span')].filter(e=>e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).overflow!=='hidden').length;
+    return {colH:col.clientHeight,colScroll:col.scrollHeight,kids,wide}});
+  console.log(JSON.stringify(info));
+  if(mode==='pdf') await p.pdf({path:out,width:pw,height:ph,printBackground:true,pageRanges:'1',scale:+(scale||1)});
+  else await p.screenshot({path:out});
+  await b.close();
+})();
