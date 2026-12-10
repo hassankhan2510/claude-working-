@@ -117,8 +117,8 @@ def a11y_icons(sz, gap, color='rgba(140,255,190,.75)'):
 def credits(fs, lab, logo, vdh, osa='Office of Student<br>Affairs, NUTECH'):
     L=f'font-size: {lab}px; font-weight: 600; color: #DDEFE3; white-space: nowrap'
     col='display: flex; flex-direction: column; align-items: center; gap: 22px'
-    T=f'font-size: {fs}px; font-weight: 600; line-height: 1.25'
-    return f'''<div style="display: flex; align-items: center; justify-content: space-between; gap: 50px">
+    T=f'font-size: {fs}px; font-weight: 600; line-height: 1.25; white-space: nowrap'
+    return f'''<div style="display: flex; align-items: center; justify-content: space-between; gap: 36px">
       <div style="{col}"><div style="{L}">Organised by</div><div style="display: flex; align-items: center; gap: 22px">{seal(U['SEAL2'],logo,'NUTECH Accessibility and Inclusion Society seal')}<div style="{T}">NUTECH Accessibility &amp;<br>Inclusion Society</div></div></div>
       {VD(vdh,.45)}
       <div style="{col}"><div style="{L}">Supported by</div><div style="display: flex; align-items: center; gap: 22px">{seal(U['SEAL1'],logo,'NUTECH seal',True)}<div style="{T}">{osa}</div></div></div>
@@ -226,7 +226,7 @@ standee=f'''
       <div style="margin-top: 50px; display: flex; justify-content: space-around; align-items: center">{outdoor}</div>
     </div>
     <div style="text-align: center; font-size: 124px; font-weight: 800; font-style: italic; line-height: 1.1"><span style="{SILVER}; display: inline-block">Experience it. Learn it.</span> <span style="display: inline-block; {GREEN}">Celebrate it.</span></div>
-    <div>{credits(44, 40, 110, 190, 'Office of Student Affairs<br>(OSA), NUTECH')}</div>
+    <div>{credits(40, 38, 100, 190, 'Office of Student Affairs<br>(OSA), NUTECH')}</div>
   </div>
 '''
 if __name__=='__main__':
