@@ -75,7 +75,7 @@ def build(v):
 
     IC=v['icon']
     def icon(paths,size):
-        return f'<svg aria-hidden="true" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{IC}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none">{paths}</svg>'
+        return f'<svg aria-hidden="true" width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{v.get('icon_stroke',IC)}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none">{paths}</svg>'
     I_ACC='<circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/>'
     I_HEART='<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/>'
     I_CAL='<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/>'
@@ -148,44 +148,44 @@ a{{color:{IC}}}a:hover{{color:#fff}}
   <!-- everything below the trophy flows in one column, so nothing can overlap -->
   <div style="position: absolute; left: 150px; right: 150px; top: 1980px; bottom: 380px; display: flex; flex-direction: column; justify-content: space-between; align-items: stretch">
 
-    <div style="text-align: center; font-weight: 900; font-size: 280px; line-height: 1.02; letter-spacing: -0.005em; text-transform: uppercase">
+    <div style="text-align: center; font-weight: 900; font-size: 300px; line-height: 1.02; letter-spacing: -0.005em; text-transform: uppercase">
       <div style="{SILVER}">Impact</div>
       <div style="{SILVER}">Innovators</div>
       <div><span style="display: inline-block; {SILVER}">Cup</span>&#160;<span style="display: inline-block; {YEAR}">2026</span></div>
     </div>
 
     <div style="display: flex; justify-content: center">
-      <div style="padding: 40px 110px; border-radius: 999px; border: 5px solid {G}; background: {v['pill_bg']}; box-shadow: 0 0 22px {v['glow_soft']}; font-size: 116px; font-weight: 700; font-style: italic; line-height: 1.1; white-space: nowrap">Build tech that <span style="color: {ACC}">changes lives.</span></div>
+      <div style="padding: 44px 120px; border-radius: 999px; border: 6px solid {G}; background: {v['pill_bg']}; box-shadow: 0 0 22px {v['glow_soft']}; font-size: 124px; font-weight: 700; font-style: italic; line-height: 1.1; white-space: nowrap">Build tech that <span style="color: {ACC}">changes lives.</span></div>
     </div>
 
     <div style="text-align: center">
       <div style="display: flex; align-items: center; gap: 50px">{RL}<div style="font-size: 72px; font-weight: 600; letter-spacing: .55em; padding-left: .55em">THEME</div>{RR}</div>
-      <div style="margin-top: 30px; font-size: 100px; font-weight: 600; line-height: 1.15">Technology for Accessibility &amp; Health</div>
+      <div style="margin-top: 30px; font-size: 108px; font-weight: 700; line-height: 1.15">Technology for <span style="color: {ACC}">Accessibility</span> &amp; <span style="color: {ACC}">Health</span></div>
     </div>
 
-    <div style="display: flex; align-items: stretch; gap: 80px">
-      <div style="{CARD}">
-        {icon(I_ACC,160)}
-        <div style="margin-top: 26px; font-size: 56px; font-weight: 700; letter-spacing: .14em; color: {LABEL}">TRACK 01</div>
-        <div style="margin-top: 8px; font-size: 86px; font-weight: 800; line-height: 1.1">Accessibility Tech</div>
-        <div style="margin-top: 18px; font-size: 48px; font-weight: 500; line-height: 1.35; color: {MUTED}">Tools that remove barriers for persons with special abilities</div>
+    <div style="display: flex; align-items: stretch; gap: 60px">
+      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center">
+        <div style="width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, {v['disc_light']} 0%, {v['disc_dark']} 75%); box-shadow: 0 0 0 8px rgba(255,255,255,.10), 0 0 50px {v['glow_soft']}; display: flex; align-items: center; justify-content: center">{icon(I_ACC,160)}</div>
+        <div style="margin-top: 40px; font-size: 54px; font-weight: 700; letter-spacing: .2em; color: {LABEL}">TRACK 01</div>
+        <div style="margin-top: 6px; font-size: 104px; font-weight: 800; line-height: 1.08">Accessibility Tech</div>
+        <div style="margin-top: 16px; font-size: 50px; font-weight: 500; line-height: 1.35; color: {MUTED}; max-width: 1050px">Tools that remove barriers for persons with special abilities</div>
       </div>
-      <div style="width: 3px; background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.45), rgba(255,255,255,0)); flex: none"></div>
-      <div style="{CARD}">
-        {icon(I_HEART,160)}
-        <div style="margin-top: 26px; font-size: 56px; font-weight: 700; letter-spacing: .14em; color: {LABEL}">TRACK 02</div>
-        <div style="margin-top: 8px; font-size: 86px; font-weight: 800; line-height: 1.1">HealthTech</div>
-        <div style="margin-top: 18px; font-size: 48px; font-weight: 500; line-height: 1.35; color: {MUTED}">Ideas that improve health, care and wellbeing</div>
+      <div style="width: 4px; background: linear-gradient(180deg, rgba(255,255,255,0), {G}, rgba(255,255,255,0)); flex: none; opacity: .8"></div>
+      <div style="flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center">
+        <div style="width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, {v['disc_light']} 0%, {v['disc_dark']} 75%); box-shadow: 0 0 0 8px rgba(255,255,255,.10), 0 0 50px {v['glow_soft']}; display: flex; align-items: center; justify-content: center">{icon(I_HEART,160)}</div>
+        <div style="margin-top: 40px; font-size: 54px; font-weight: 700; letter-spacing: .2em; color: {LABEL}">TRACK 02</div>
+        <div style="margin-top: 6px; font-size: 104px; font-weight: 800; line-height: 1.08">HealthTech</div>
+        <div style="margin-top: 16px; font-size: 50px; font-weight: 500; line-height: 1.35; color: {MUTED}; max-width: 1050px">Ideas that improve health, care and wellbeing</div>
       </div>
     </div>
 
     <div>
       <div style="display: flex; align-items: center">
-        <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 46px">{icon(I_CAL,170)}<div style="font-size: 92px; font-weight: 700; line-height: 1.12">16–17<br>Dec 2026</div></div>
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 46px">{icon(I_CAL,180)}<div style="font-size: 100px; font-weight: 800; line-height: 1.12">16–17<br>Dec 2026</div></div>
         <div style="width: 3px; height: 220px; background: rgba(255,255,255,.5); flex: none"></div>
-        <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 46px">{icon(I_PIN,170)}<div style="font-size: 92px; font-weight: 700; line-height: 1.12">NUTECH<br>Islamabad</div></div>
+        <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 46px">{icon(I_PIN,180)}<div style="font-size: 100px; font-weight: 800; line-height: 1.12">NUTECH<br>Islamabad</div></div>
       </div>
-      <div style="margin-top: 40px; display: flex; justify-content: center; gap: 70px; font-size: 46px; font-weight: 600; color: {MUTED}">
+      <div style="margin-top: 40px; display: flex; justify-content: center; gap: 70px; font-size: 50px; font-weight: 600; color: {MUTED}">
         <span>Day 1 · Wed 16 Dec · <span style="color: #fff">Project Display</span></span>
         <span>Day 2 · Thu 17 Dec · <span style="color: #fff">Grand Finale &amp; Awards</span></span>
       </div>
@@ -206,7 +206,6 @@ a{{color:{IC}}}a:hover{{color:#fff}}
 
     <div style="text-align: center">
       <div style="display: flex; align-items: center; gap: 50px">{RL}<div style="font-size: 66px; font-weight: 600; white-space: nowrap">+ Certificates for All Presenters</div>{RR}</div>
-      <div style="margin-top: 26px; font-size: 48px; font-weight: 600; color: {MUTED}">Judged on <span style="color: #fff">Impact · Innovation · Usability · Feasibility</span></div>
     </div>
 
     <div style="text-align: center">
@@ -215,7 +214,6 @@ a{{color:{IC}}}a:hover{{color:#fff}}
       <div style="margin-top: 44px; font-style: italic; font-weight: 600; font-size: 80px">Access for All, <span style="color: {ACC}">Inclusion Always.</span></div>
     </div>
 
-    <div style="padding: 0 60px; text-align: center; font-size: 38px; font-weight: 500; line-height: 1.4; color: {MUTED}">Organised by NUTECH Accessibility &amp; Inclusion Society · Supported by Office of Student Affairs (OSA), NUTECH<br>Industry Sponsor NexAura · Media Partner &amp; Collaborator Cohort Zero</div>
   </div>
 </div>
 </x-dc>
@@ -236,7 +234,7 @@ CYAN_YEAR='background: linear-gradient(180deg, #E0FF7A 0%, #6CF04A 55%, #20B45A 
 green=dict(glow='#3BFF74',glow_wide='#18E35A',core='#DFFFE8',glow_soft='rgba(77,255,126,.45)',accent_txt='#6BFF4A',icon='#5DFF86',
   label='#8DFFA8',muted='#BFE3CB',card_bg='rgba(10,60,32,.55)',card_border='rgba(120,255,160,.35)',pill_bg='rgba(2,30,14,.8)',
   bg='radial-gradient(1600px 1200px at 50% 1400px, #0C5029 0%, rgba(12,80,41,0) 70%), linear-gradient(180deg, #021B0E 0%, #03140B 50%, #021A0D 100%)',
-  bg_end='#03160C', bg_top='rgba(0,0,0,0)', ray='rgba(77,255,126,.10)', year_txt=GREEN_YEAR)
+  bg_end='#03160C', bg_top='rgba(0,0,0,0)', ray='rgba(77,255,126,.10)', year_txt=GREEN_YEAR, disc_light='#3FE57A', disc_dark='#0A5A2B', icon_stroke='#FFFFFF')
 VARIANTS={
  'Main.dc.html':dict(green, title='Impact Innovators Cup 2026 · Emerald Neon', hero='photo'),
  'Spotlight-Ring.dc.html':dict(green, title='Impact Innovators Cup 2026 · Spotlight Ring', hero='ring', year_txt=GOLD_YEAR),
@@ -244,7 +242,7 @@ VARIANTS={
    glow='#3BE3FF',glow_wide='#12C8F0',core='#E2FBFF',glow_soft='rgba(59,227,255,.45)',icon='#5FE9FF',label='#8CEEFF',muted='#BCDDEB',
    card_bg='rgba(10,50,72,.55)',card_border='rgba(110,225,255,.35)',pill_bg='rgba(2,16,30,.8)',
    bg='radial-gradient(1600px 1200px at 50% 1400px, #0A3A57 0%, rgba(10,58,87,0) 70%), linear-gradient(180deg, #020F1C 0%, #030A14 50%, #020E1A 100%)',
-   bg_end='#020C17', year_txt=CYAN_YEAR),
+   bg_end='#020C17', year_txt=CYAN_YEAR, disc_light='#3FD2FF', disc_dark='#08496B'),
 }
 if __name__=='__main__':
     root=sys.argv[1]
