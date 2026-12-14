@@ -28,12 +28,11 @@ body{{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:P
 <svg class="abs" style="left:580px;top:-150px;width:820px;height:820px" viewBox="0 0 820 820"><circle cx="410" cy="410" r="380" fill="none" stroke="{c['ring']}" stroke-opacity=".9" stroke-width="3"/><circle cx="410" cy="410" r="300" fill="none" stroke="{c['ring']}" stroke-opacity=".14" stroke-width="2"/><circle cx="410" cy="410" r="220" fill="none" stroke="{c['ring']}" stroke-opacity=".07" stroke-width="2"/><circle cx="679" cy="141" r="16" fill="{c['ring']}"/></svg>
 <img class="abs" src="file://{D}/{c['logo']}" style="left:72px;top:66px;height:54px">
 <p class="abs" style="right:72px;top:72px;background:{c['pillbg']};color:{c['pillink']};font-size:18px;font-weight:700;letter-spacing:.18em;padding:10px 22px;border-radius:999px">APPLICATIONS OPEN</p>
-<p class="abs" style="left:72px;top:170px;font-size:30px;font-weight:500;color:{c['soft']};line-height:1.3">Everyone is hiring ambassadors.<br><span style="color:{c['ink']};font-weight:700">We are looking for founders.</span></p>
-<p class="abs" style="left:66px;top:272px;font-size:150px;font-weight:900;line-height:1;letter-spacing:-4px">CAMPUS</p>
-<p class="abs" style="left:74px;top:434px;font-size:62px;font-weight:700;line-height:1;color:{c['muted']};letter-spacing:-1px;text-decoration:line-through;text-decoration-color:{c['strike']};text-decoration-thickness:9px">AMBASSADOR</p>
-<p class="abs" style="left:62px;top:500px;font-size:178px;font-weight:900;line-height:1;letter-spacing:-6px;color:{c['accent']}">FOUNDER</p>
-<p class="abs" style="left:72px;top:698px;width:900px;font-size:28px;font-weight:500;line-height:1.4;color:{c['soft']}">Don’t just promote Cohort Zero. <span style="color:{c['ink']};font-weight:700">Launch it, build a team and lead it on your campus.</span></p>
-<div class="abs" style="left:72px;top:800px;width:936px;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;border-top:1px solid {c['rule']};padding-top:30px">{perks}</div>
+<p class="abs" style="left:74px;top:196px;font-size:30px;font-weight:600;letter-spacing:.32em;color:{c['soft']}">INTRODUCING</p>
+<p class="abs" style="left:66px;top:250px;font-size:168px;font-weight:900;line-height:1;letter-spacing:-5px">CAMPUS</p>
+<p class="abs" style="left:62px;top:420px;font-size:172px;font-weight:900;line-height:1;letter-spacing:-6px;color:{c['accent']}">FOUNDERS</p>
+<p class="abs" style="left:72px;top:650px;width:900px;font-size:28px;font-weight:500;line-height:1.4;color:{c['soft']}">Don’t just promote Cohort Zero. <span style="color:{c['ink']};font-weight:700">Launch it, build a team and lead it on your campus.</span></p>
+<div class="abs" style="left:72px;top:770px;width:936px;display:grid;grid-template-columns:1fr 1fr;gap:22px 40px;border-top:1px solid {c['rule']};padding-top:30px">{perks}</div>
 <div class="abs" style="left:72px;top:1110px;width:936px">
 <div style="position:relative;height:30px"><div style="position:absolute;left:6px;right:6px;top:14px;height:2px;background:{c['rule']}"></div>
 <div style="position:absolute;left:0;top:8px;width:14px;height:14px;border-radius:50%;background:{c['dot']}"></div><div style="position:absolute;left:461px;top:8px;width:14px;height:14px;border-radius:50%;background:{c['dot']}"></div><div style="position:absolute;right:0;top:8px;width:14px;height:14px;border-radius:50%;background:{c['dot']}"></div></div>
