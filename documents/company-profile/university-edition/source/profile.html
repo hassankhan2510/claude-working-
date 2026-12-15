@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Cohort Zero · Company Profile</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+body{font-family:Inter,Arial,sans-serif;color:#1E1B22}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;break-after:page;padding:58px 56px 70px}
+.page:last-child{page-break-after:auto;break-after:auto}
+.dark{background:#0B0B0F;color:#F5F1EA}
+.light{background:#FBFAF8}
+.red{background:#C8102E;color:#fff}
+h1,h2,h3,.pop{font-family:Poppins,Arial,sans-serif}
+.eyebrow{font-family:Poppins;font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#C8102E;margin-bottom:10px}
+.dark .eyebrow{color:#FF3B52}
+.red .eyebrow{color:#FFE1E5}
+h2{font-size:40px;font-weight:800;line-height:1.08;letter-spacing:-.01em;color:#141218}
+.dark h2,.red h2{color:#fff}
+h2 .hl{color:#C8102E}
+.dark h2 .hl{color:#FF3B52}
+.lead{font-size:15.5px;line-height:1.6;color:#4A4550;margin-top:14px}
+.dark .lead{color:#BDB5AD}
+.foot{position:absolute;left:56px;right:56px;bottom:30px;display:flex;justify-content:space-between;font-family:Poppins;font-size:9.5px;font-weight:600;letter-spacing:.16em;color:#9A929C}
+.dark .foot{color:#77707A}
+.red .foot{color:#FFD0D6}
+.rule{height:2px;background:#C8102E;margin:22px 0 0}
+.dark .rule{background:#FF3B52}
+/* cover */
+.cover{padding:64px 56px}
+.cover .glow{position:absolute;inset:0;background:radial-gradient(circle at 85% 30%,rgba(200,16,46,.55),rgba(200,16,46,0) 48%),radial-gradient(circle at 0% 100%,rgba(200,16,46,.25),rgba(200,16,46,0) 42%)}
+.ring{position:absolute}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:24px;border-top:2px solid #C8102E}
+.stat{padding:24px 14px 24px 0;border-bottom:1px solid #E7DFE1}
+.stat .n{font-family:Poppins;font-weight:800;font-size:44px;line-height:1;color:#141218}
+.stat .n span{color:#C8102E}
+.stat .l{font-size:12.5px;line-height:1.45;color:#5A5560;margin-top:6px}
+/* cards without boxes */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:30px 38px}
+.item{border-top:2px solid #C8102E;padding-top:12px}
+.dark .item{border-top-color:#FF3B52}
+.item .k{font-family:Poppins;font-size:11px;font-weight:700;color:#C8102E;letter-spacing:.12em}
+.dark .item .k{color:#FF3B52}
+.item h3{font-size:18.5px;font-weight:700;margin-top:4px;line-height:1.25}
+.item p{font-size:13.5px;line-height:1.55;color:#4A4550;margin-top:5px}
+.dark .item p{color:#BDB5AD}
+/* speakers */
+.sp{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 26px;margin-top:34px}
+.spk{display:flex;flex-direction:column}
+.spk .ph{display:flex;gap:-10px}
+.spk img{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;box-shadow:0 0 0 2px #FF3B52}
+.spk img+img{margin-left:-16px}
+.spk .tag{font-family:Poppins;font-size:9px;font-weight:700;letter-spacing:.14em;color:#FF3B52;margin-top:12px;text-transform:uppercase}
+.spk h3{font-size:16px;font-weight:700;line-height:1.3;margin-top:4px;color:#fff}
+.spk .who{font-size:12.5px;color:#F5F1EA;margin-top:5px;font-weight:600}
+.spk .role{font-size:11.5px;color:#A39C95;line-height:1.45;margin-top:2px}
+.ini{width:92px;height:92px;border-radius:50%;background:#C8102E;display:flex;align-items:center;justify-content:center;font-family:Poppins;font-weight:800;font-size:24px;color:#fff;border:3px solid #0B0B0F;box-shadow:0 0 0 2px #FF3B52}
+/* MOUs */
+.mou{display:grid;grid-template-columns:170px 1fr;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid #E7DFE1}
+.mou .lg{height:104px;border-radius:14px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(20,18,24,.08)}
+.mou .badge{display:inline-block;font-family:Poppins;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:#fff;background:#C8102E;padding:4px 10px;border-radius:99px}
+.mou h3{font-size:22px;font-weight:800;margin-top:6px;color:#141218}
+.mou p{font-size:13.5px;line-height:1.55;color:#4A4550;margin-top:4px}
+.mou .word{margin:0;font-family:Poppins;font-weight:800;font-size:22px;text-align:center;line-height:1.1;color:#141218;letter-spacing:-.01em}
+.word span{color:#C8102E}
+.partners{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:16px}
+.partner img{width:100%;height:150px;object-fit:cover;border-radius:12px}
+.partner h3{font-size:15px;font-weight:700;margin-top:8px}
+.partner p{font-size:12px;line-height:1.5;color:#5A5560;margin-top:3px}
+/* leadership */
+.lead-row{display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:center;padding:18px 0;border-bottom:1px solid #E7DFE1}
+.lead-row img{width:110px;height:110px;border-radius:50%;object-fit:cover}
+.lead-row h3{font-size:20px;font-weight:800;color:#141218}
+.lead-row .t{font-family:Poppins;font-size:12.5px;font-weight:600;color:#C8102E;margin-top:2px}
+.lead-row p{font-size:13px;line-height:1.55;color:#4A4550;margin-top:5px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+.chips span{font-family:Poppins;font-size:12px;font-weight:600;padding:7px 15px;border-radius:99px;background:#fff;border:1px solid #E7C9CE;color:#3E3A44}
+.chips span.on{background:#C8102E;border-color:#C8102E;color:#fff}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page dark cover">
+<div class="glow"></div>
+<svg class="ring" style="left:380px;top:40px;width:520px;height:520px" viewBox="0 0 520 520"><circle cx="260" cy="260" r="240" fill="none" stroke="#E8193A" stroke-width="2.5"/><circle cx="260" cy="260" r="185" fill="none" stroke="#F5F1EA" stroke-opacity=".1" stroke-width="1.5"/><circle cx="260" cy="260" r="130" fill="none" stroke="#F5F1EA" stroke-opacity=".06" stroke-width="1.5"/><circle cx="430" cy="90" r="10" fill="#FF3B52"/></svg>
+<img src="img/lockup-t.png" style="position:relative;height:40px">
+<div style="position:absolute;left:56px;top:430px;width:680px">
+<p class="eyebrow">Company Profile</p>
+<h1 style="font-size:52px;font-weight:800;line-height:1.04;letter-spacing:-.02em;color:#fff">Building Pakistan’s next generation of <span style="color:#FF3B52">founders.</span></h1>
+<p style="font-size:15px;line-height:1.6;color:#BDB5AD;margin-top:18px;width:560px">The fastest-growing ecosystem of founders, builders and entrepreneurs in Pakistan, connecting young people with the industry, mentors, training and opportunities that take them from zero to one.</p>
+</div>
+<div style="position:absolute;left:56px;bottom:96px;right:56px">
+<p class="eyebrow" style="color:#A39C95">Featured voices</p>
+<div style="display:flex">
+<img src="img/dania.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F"><img src="img/sukhmani.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/khayyam.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/zaydan.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/rivar.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/fareha.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/shahzaib.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px"><img src="img/umar.jpg" style="width:58px;height:58px;border-radius:50%;object-fit:cover;border:3px solid #0B0B0F;margin-left:-12px">
+</div>
+<p style="font-size:11.5px;color:#A39C95;margin-top:10px">Harvard Ed.M. speakers · an AI Architect at Microsoft · a former Ambassador of Pakistan · founders, engineers and leaders from Pakistan and abroad</p>
+</div>
+<div class="foot"><span>COHORTZERO.CO@GMAIL.COM · @COHORT_ZERO</span><span>ZERO TO ONE</span></div>
+</section>
+
+<!-- 2 WHO WE ARE -->
+<section class="page light">
+<p class="eyebrow">01 · Who we are</p>
+<h2>From raw ambition to a <span class="hl">first real step.</span></h2>
+<p class="lead">Cohort Zero is an incorporated Pakistani company based in Islamabad. We take ambitious young people from zero to one: from raw ambition to their first company, product, job or opportunity. We bring together live sessions with leaders, practical training, mentorship, industry partnerships and a campus network, so that founders are built rather than born.</p>
+<div style="margin-top:22px;padding:20px 24px;background:#0B0B0F;border-radius:16px;color:#F5F1EA">
+<p class="pop" style="font-size:17px;font-weight:600;line-height:1.45">“You don’t need an idea. You don’t need a product. You don’t need a degree. You just need the drive.”</p>
+<p style="font-size:12px;color:#A39C95;margin-top:8px">Zero is where every founder starts. We meet people there, and take them forward.</p>
+</div>
+<p class="eyebrow" style="margin-top:30px">At a glance</p>
+<div class="stats" style="margin-top:6px">
+<div class="stat"><div class="n">700<span>+</span></div><div class="l">builders, founders and students in our network</div></div>
+<div class="stat"><div class="n">100<span>+</span></div><div class="l">live participants in flagship sessions, close to full platform capacity</div></div>
+<div class="stat"><div class="n">4.4<span>/5</span></div><div class="l">average attendee rating for our national session</div></div>
+<div class="stat"><div class="n">3</div><div class="l">MOUs signed, with industry and development partners</div></div>
+<div class="stat"><div class="n">59</div><div class="l">team members from our first recruitment round</div></div>
+<div class="stat"><div class="n">60<span>+</span></div><div class="l">applications for campus leadership roles</div></div>
+</div>
+<p class="lead" style="margin-top:20px"><b style="color:#141218">Builders of Pakistan.</b> Our network is a growing pool of young builders, from engineers and designers to researchers and early founders, at universities nationwide and abroad. Sessions are delivered online and streamed live on LinkedIn, so access never depends on background, network or capital.</p>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>02</span></div>
+</section>
+
+<!-- 3 MISSION & WHAT WE DO -->
+<section class="page light">
+<p class="eyebrow">02 · Mission &amp; vision</p>
+<h2>Why we <span class="hl">exist.</span></h2>
+<div class="grid2" style="margin-top:22px">
+<div class="item"><p class="k">MISSION</p><h3>Make the mechanics of building successful companies accessible to every ambitious person.</h3><p>Regardless of where they were born, who they know or how much capital they have. We teach how things actually work, from people who have done them.</p></div>
+<div class="item"><p class="k">VISION</p><h3>Become Pakistan’s most trusted ecosystem for turning ambition into companies and careers.</h3><p>Where young people find mentors, industry, co-founders and global networks, and take their first real steps.</p></div>
+</div>
+<p class="eyebrow" style="margin-top:36px">What we do</p>
+<div class="grid2" style="margin-top:8px">
+<div class="item"><p class="k">01</p><h3>Sessions &amp; events</h3><p>Founder stories, expert panels and webinars with leaders from Pakistan and abroad, from Harvard to Microsoft.</p></div>
+<div class="item"><p class="k">02</p><h3>Practical training</h3><p>Hands-on workshops and project-based courses in AI and technology, where learners build with real tools.</p></div>
+<div class="item"><p class="k">03</p><h3>Industry projects &amp; partnerships</h3><p>Connecting young builders to national and international industry partners for real projects, internships and jobs.</p></div>
+<div class="item"><p class="k">04</p><h3>Mentorship</h3><p>Guidance from mentors and advisors with experience in industry, academia, startups and placements.</p></div>
+<div class="item"><p class="k">05</p><h3>Entrepreneurship promotion</h3><p>Startup showcases, incubator pathways and pitch preparation that turn student ideas into ventures.</p></div>
+<div class="item"><p class="k">06</p><h3>Campus Founders</h3><p>Student leaders who launch and lead Cohort Zero on their own campus, growing to Campus Directors and Regional Leads.</p></div>
+</div>
+<p class="eyebrow" style="margin-top:34px">Who we serve</p>
+<div class="chips"><span class="on">Students</span><span>Graduates</span><span>Builders &amp; engineers</span><span>Early founders</span><span>Universities</span><span>Industry partners</span></div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>03</span></div>
+</section>
+
+<!-- 4 SPEAKERS -->
+<section class="page dark">
+<p class="eyebrow">03 · Sessions delivered</p>
+<h2>Learning from people who have <span class="hl">done it.</span></h2>
+<p class="lead">Every session teaches something most students are never shown, from the people who have done it.</p>
+<div class="sp">
+<div class="spk"><div class="ph"><img src="img/dania.jpg"><img src="img/sukhmani.jpg"></div><p class="tag">Flagship panel</p><h3>What It Takes to Reach Harvard</h3><p class="who">Dania Hassan &amp; Sukhmani Singh</p><p class="role">Harvard Graduate School of Education · 100+ live, streamed on LinkedIn</p></div>
+<div class="spk"><div class="ph"><div class="ini">SS</div></div><p class="tag">Big tech · AI</p><h3>AI Careers and Building at Global Tech</h3><p class="who">Saad Siddiq</p><p class="role">AI Architect, Microsoft</p></div>
+<div class="spk"><div class="ph"><img src="img/zaydan.jpg"></div><p class="tag">National session</p><h3>What They Don’t Teach You at School</h3><p class="who">Zaydan Khan</p><p class="role">Corporate trainer and speaker · 100+ live · rated 4.4/5</p></div>
+<div class="spk"><div class="ph"><img src="img/rivar.jpg"></div><p class="tag">Founder story</p><h3>From Idea to Investment</h3><p class="who">Rivar Maharaj</p><p class="role">Founder, Tennsa · raised a $60,000+ pre-seed round as a student</p></div>
+<div class="spk"><div class="ph"><img src="img/fareha.jpg"></div><p class="tag">Exclusive webinar</p><h3>Building Products That Include Everyone</h3><p class="who">Fareha Ali</p><p class="role">Founder, somar360 · live from the USA</p></div>
+<div class="spk"><div class="ph"><img src="img/shahzaib.jpg"></div><p class="tag">Career session</p><h3>Your Career in the Age of Technology</h3><p class="who">Muhammad Shahzaib Atif</p><p class="role">Software Developer, Divmac Portugal · 12 years in industry</p></div>
+<div class="spk"><div class="ph"><img src="img/umar.jpg"></div><p class="tag">Guest session</p><h3>Personal Branding That Opens Doors</h3><p class="who">Umar Bhatti</p><p class="role">Social Media Strategist · Founder, Romic Media</p></div>
+<div class="spk"><div class="ph"><img src="img/ramsha.jpg"><img src="img/samie.jpg"></div><p class="tag">Training workshop</p><h3>Go Global: Studying Abroad</h3><p class="who">Ramsha Amjad &amp; Abdul Samie Khan</p><p class="role">Effec Global Education Consultants</p></div>
+<div class="spk"><div class="ph"><img src="img/khayyam.jpg"></div><p class="tag">Diplomacy &amp; leadership</p><h3>The Art of Communication</h3><p class="who">Ambassador (Retd.) Khayyam Akbar</p><p class="role">30 years in diplomacy · CEO, Multronica Solutions</p></div>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>04</span></div>
+</section>
+
+<!-- 5 MOUs & PARTNERS -->
+<section class="page light">
+<p class="eyebrow">04 · MOUs &amp; partners</p>
+<h2>Partners who open <span class="hl">real doors.</span></h2>
+<p class="lead">Formal agreements with industry and development partners give our builders access to real projects, practical experience and opportunities beyond the classroom.</p>
+<div style="margin-top:14px">
+<div class="mou"><div class="lg"><p class="word">Nex<span>Aura</span></p></div><div><span class="badge">MOU SIGNED</span><h3>NexAura</h3><p>Industry partner. Collaboration on industry projects, giving builders hands-on experience with real products and real clients.</p></div></div>
+<div class="mou"><div class="lg"><p class="word">Qawex<br><span>Solutions</span></p></div><div><span class="badge">MOU SIGNED</span><h3>Qawex Solutions</h3><p>Industry partner. Collaboration on projects, practical training and opportunities for young builders.</p></div></div>
+<div class="mou"><div class="lg" style="gap:8px;padding:0 12px"><img src="img/mashal.png" style="height:56px;max-width:68px;object-fit:contain"><img src="img/hrc.png" style="height:56px;max-width:68px;object-fit:contain"></div><div><span class="badge">MOU SIGNED · DECEMBER 2026</span><h3>Mashal, Human Rights Council of Pakistan</h3><p>Signed at the Human Rights Conference 2026. Collaboration on awareness, advocacy and youth engagement.</p></div></div>
+</div>
+<p class="eyebrow" style="margin-top:26px">Collaborations</p>
+<div class="partners">
+<div class="partner"><img src="img/origin.jpg"><h3>Origin</h3><p>Where student and academic projects meet industry. Our top 10 projects will be featured on Origin.</p></div>
+<div class="partner"><img src="img/aubic.jpg"><h3>AU Business Incubation Center</h3><p>Co-organised the AUBIC Cohort 5 information session, opening the incubator’s call to every university.</p></div>
+<div class="partner"><img src="img/goglobal.jpg"><h3>Effec Global Education</h3><p>Partnered on our Go Global study-abroad training workshop, led by its Managing Director.</p></div>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>05</span></div>
+</section>
+
+<!-- 6 WHAT WE BRING -->
+<section class="page dark">
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 100% 0%,rgba(200,16,46,.4),rgba(200,16,46,0) 45%)"></div>
+<div style="position:relative">
+<p class="eyebrow">05 · Partnering with universities</p>
+<h2>What we bring to <span class="hl">your students.</span></h2>
+<p class="lead">We work with universities to close the gap between the classroom and the real world, with industry, mentors and practical skills.</p>
+<div class="grid2" style="margin-top:26px;gap:22px 34px">
+<div class="item"><p class="k">01</p><h3>Industry projects</h3><p>Students work on real projects with our national and international industry partners, such as NexAura, building experience and portfolios.</p></div>
+<div class="item"><p class="k">02</p><h3>Industry partnerships</h3><p>Direct links to companies for internships, placements and jobs, through our growing network of industry partners.</p></div>
+<div class="item"><p class="k">03</p><h3>Practical training workshops</h3><p>Hands-on workshops in AI, technology and career skills, where students build, not just listen.</p></div>
+<div class="item"><p class="k">04</p><h3>Entrepreneurship promotion</h3><p>Startup showcases, pitch preparation and incubator pathways, with partners such as Origin and AU BIC.</p></div>
+<div class="item"><p class="k">05</p><h3>Mentors &amp; advisors</h3><p>Access to mentors and advisors from industry, academia, startups and career placement.</p></div>
+<div class="item"><p class="k">06</p><h3>Expert sessions</h3><p>Talks and panels with leaders from Harvard, Microsoft, diplomacy and global startups.</p></div>
+<div class="item"><p class="k">07</p><h3>Campus Founders</h3><p>Student leaders who run Cohort Zero on campus, bringing sessions and opportunities to every student.</p></div>
+<div class="item"><p class="k">08</p><h3>Joint flagship events</h3><p>Co-hosted events, hackathons and competitions that put the university at the centre of Pakistan’s builder ecosystem.</p></div>
+</div>
+<div style="margin-top:40px;padding:24px 28px;border-radius:18px;background:linear-gradient(120deg,#C8102E,#8E0A20)"><p class="pop" style="font-size:20px;font-weight:700;line-height:1.4;color:#fff">One partnership. A direct route from the classroom to industry, mentors and a first real step for every student.</p></div>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>06</span></div>
+</section>
+
+<!-- 7 COMING NEXT -->
+<section class="page light">
+<p class="eyebrow">06 · Coming next</p>
+<h2>What we are <span class="hl">building next.</span></h2>
+<p class="lead">The builders are already here. Our next chapter connects them with the industry, training and opportunities that need them.</p>
+<div style="margin-top:26px;display:flex;flex-direction:column;gap:0">
+<div class="lead-row" style="grid-template-columns:70px 1fr;padding:36px 0"><p class="pop" style="font-size:46px;font-weight:800;color:#C8102E;line-height:1">01</p><div><h3>Flagship events</h3><p>Larger national events bringing together students, founders, industry leaders and universities, online and on campus.</p></div></div>
+<div class="lead-row" style="grid-template-columns:70px 1fr;padding:36px 0"><p class="pop" style="font-size:46px;font-weight:800;color:#C8102E;line-height:1">02</p><div><h3>Practical training programmes</h3><p>Project-based courses in AI and technology, where learners build with real tools and APIs and finish with work they can show.</p></div></div>
+<div class="lead-row" style="grid-template-columns:70px 1fr;padding:36px 0"><p class="pop" style="font-size:46px;font-weight:800;color:#C8102E;line-height:1">03</p><div><h3>Industry projects programme</h3><p>Teams of young builders delivering real projects for national and international companies, with mentoring from our partners.</p></div></div>
+<div class="lead-row" style="grid-template-columns:70px 1fr;padding:36px 0"><p class="pop" style="font-size:46px;font-weight:800;color:#C8102E;line-height:1">04</p><div><h3>Campus Founders, nationwide</h3><p>Taking Cohort Zero onto every major campus in Pakistan, led by students who build it themselves.</p></div></div>
+<div class="lead-row" style="grid-template-columns:70px 1fr;padding:20px 0;border-bottom:none"><p class="pop" style="font-size:40px;font-weight:800;color:#C8102E;line-height:1">05</p><div><h3>University partnerships</h3><p>Formal partnerships with universities to bring industry, training and entrepreneurship directly to their students.</p></div></div>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>07</span></div>
+</section>
+
+<!-- 8 CAMPUS FOUNDERS & REACH -->
+<section class="page light">
+<p class="eyebrow">07 · Campus Founders</p>
+<h2>A campus network <span class="hl">across Pakistan.</span></h2>
+<p class="lead">Cohort Zero grows through students who launch it on their own campuses. Campus Founders build a team on every campus; Regional Leads grow the network city by city.</p>
+<div class="stats" style="margin-top:22px">
+<div class="stat"><div class="n">14</div><div class="l">campus leads appointed in our first cohort</div></div>
+<div class="stat"><div class="n">60<span>+</span></div><div class="l">applications for campus leadership roles</div></div>
+<div class="stat"><div class="n">2–3</div><div class="l">campus leads per university is our target on every campus</div></div>
+</div>
+<div class="grid2" style="margin-top:24px">
+<div class="item"><p class="k">HOW THE NETWORK GROWS</p><h3>Campus Founder, Campus Director, Regional Lead</h3><p>The strongest Campus Founders become Campus Directors, and Regional Leads coordinate each region, so the network grows campus by campus and city by city.</p></div>
+<div class="item"><p class="k">WHERE OUR APPLICANTS STUDY</p><h3>NUST, COMSATS, NUML, Air University, Punjab University, Sukkur IBA and more</h3><p>Plus international applicants from Egypt and Ghana.</p></div>
+</div>
+<p class="eyebrow" style="margin-top:30px">Our reach</p>
+<div class="chips">
+<span class="on">Islamabad</span><span class="on">Rawalpindi</span><span class="on">Lahore</span><span class="on">Karachi</span><span class="on">Peshawar</span><span>Faisalabad</span><span>Multan</span><span>Bahawalpur</span><span>Sukkur</span><span>Jamshoro</span><span>Gujrat</span><span>Mardan</span><span>Gujranwala</span><span>Mianwali</span><span>D.I. Khan</span><span>Wah Cantt</span><span>Nawabshah</span><span>Dadu</span><span>Ghotki</span><span>+ many more cities</span><span>+ students joining from abroad</span>
+</div>
+<div style="margin-top:26px;padding:18px 22px;border-left:5px solid #C8102E;background:#FCEFF1;border-radius:0 12px 12px 0">
+<p style="font-size:12.5px;line-height:1.6;color:#3E3A44"><b style="color:#141218">One student, a whole campus.</b> A single Campus Founder brings sessions, training and partner opportunities, such as Origin and AU BIC, to hundreds of students who would otherwise never hear about them.</p>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>08</span></div>
+</section>
+
+<!-- 9 LEADERSHIP -->
+<section class="page light">
+<p class="eyebrow">08 · Leadership, mentors &amp; advisors</p>
+<h2>Led by builders. <span class="hl">Backed by industry.</span></h2>
+<div style="margin-top:14px">
+<div class="lead-row"><img src="img/hassan.jpg"><div><h3>Hassan Khan</h3><p class="t">Founder &amp; CEO</p><p>Built Cohort Zero from zero into a national founder ecosystem. Leads its vision, partnerships and speaker line-up, and trains students in AI agents and building in the AI era.</p></div></div>
+<div class="lead-row"><img src="img/tayyiba.jpg"><div><h3>Tayyiba Khalid</h3><p class="t">Director, Strategy &amp; Partnerships</p><p>Business Support Manager B2B at JazzWorld, with 17+ years of telecom leadership across enterprise sales, business strategy and digital transformation. Mentors young entrepreneurs and champions AI-led innovation.</p></div></div>
+<div class="lead-row"><img src="img/haris.jpg"><div><h3>Haris Aziz</h3><p class="t">Advisor</p><p>Gold medalist. Head of Placements and Assistant Director ORIC at NUTECH. Previously with the Prime Minister’s Kamyab Jawan Program (NAVTTC), NUST and the National Institute of Electronics.</p></div></div>
+<div class="lead-row"><img src="img/maha.jpg"><div><h3>Maha Talat</h3><p class="t">Director, Engagement</p><p>Works at Innovista Rawal, with experience in ecosystem building, corporate relations and youth development.</p></div></div>
+<div class="lead-row" style="border-bottom:none"><img src="img/laraib.jpg"><div><h3>Laraib Fatima</h3><p class="t">Director, Cohort Hero</p><p>Startup &amp; Industrial Liaison Lead at Air University Innovation Hub, connecting ideas, startups and industry.</p></div></div>
+</div>
+<div style="margin-top:10px;display:flex;gap:16px;align-items:center;padding:14px 18px;background:#0B0B0F;border-radius:14px;color:#F5F1EA">
+<p class="pop" style="font-size:30px;font-weight:800;color:#FF3B52">59</p>
+<p style="font-size:12px;line-height:1.5;color:#D8D1C9">Team members across research, content, design, events, marketing and partnerships, plus Campus Founders and a Peshawar regional lead.</p>
+</div>
+<div class="foot"><span>COHORT ZERO · COMPANY PROFILE</span><span>09</span></div>
+</section>
+
+<!-- 10 BACK COVER -->
+<section class="page red" style="padding:64px 56px">
+<div style="position:absolute;inset:0;background:radial-gradient(circle at 90% 10%,rgba(255,90,110,.6),rgba(255,90,110,0) 45%),radial-gradient(circle at 0% 100%,rgba(60,0,10,.55),rgba(60,0,10,0) 50%)"></div>
+<svg class="ring" style="left:430px;top:-170px;width:520px;height:520px" viewBox="0 0 520 520"><circle cx="260" cy="260" r="240" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/><circle cx="260" cy="260" r="185" fill="none" stroke="#fff" stroke-opacity=".15" stroke-width="1.5"/></svg>
+<img src="img/lockup-t.png" style="position:relative;height:40px;filter:brightness(0) invert(1)">
+<div style="position:absolute;left:56px;top:330px;width:620px">
+<h1 style="font-size:64px;font-weight:800;line-height:1;letter-spacing:-.02em;color:#fff">Let’s build<br>together.</h1>
+<p style="font-size:15px;line-height:1.6;color:#FFE1E5;margin-top:20px;width:520px">University partnerships, industry projects, training, speaking invitations and collaborations: we would love to hear from you.</p>
+</div>
+<div style="position:absolute;left:56px;right:56px;bottom:90px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-top:1px solid rgba(255,255,255,.35);padding-top:18px">
+<div><p class="pop" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#FFD0D6">EMAIL</p><p class="pop" style="font-size:14px;font-weight:600;margin-top:4px">cohortzero.co@gmail.com</p></div>
+<div><p class="pop" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#FFD0D6">INSTAGRAM</p><p class="pop" style="font-size:14px;font-weight:600;margin-top:4px">@cohort_zero</p></div>
+<div><p class="pop" style="font-size:10px;font-weight:700;letter-spacing:.2em;color:#FFD0D6">LINKEDIN</p><p class="pop" style="font-size:14px;font-weight:600;margin-top:4px">Cohort Zero</p></div>
+</div>
+<div class="foot"><span>COHORT ZERO</span><span>ZERO TO ONE</span></div>
+</section>
+
+</body></html>
