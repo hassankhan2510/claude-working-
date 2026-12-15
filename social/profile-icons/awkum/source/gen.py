@@ -3,6 +3,8 @@ V={
    tag='<p class="uni" style="color:#A39C95">ABDUL WALI KHAN UNIVERSITY MARDAN</p>'),
  'awkum-core-team':dict(bg='radial-gradient(circle at 50% 30%,#FF2E45 0%,#C8102E 45%,#8E0A20 100%)',mark='filter:brightness(0) invert(1);',word='#FFFFFF',cz='#FFE1E5',
    tag='<p class="pill" style="background:#0B0B0F;color:#fff">CORE TEAM</p>'),
+ 'awkum-volunteers':dict(bg='linear-gradient(150deg,#E0182F 0%,#8E0A20 45%,#0B0B0F 100%)',mark='filter:brightness(0) invert(1);',word='#FFFFFF',cz='#FFD0D6',
+   tag='<p class="pill" style="background:#FFFFFF;color:#C8102E">VOLUNTEERS</p>'),
  'awkum-media-team':dict(bg='radial-gradient(circle at 50% 30%,#FFFFFF 0%,#F6F2EE 60%,#EDE4E0 100%)',mark='',word='#0B0B0F',cz='#5A5560',
    tag='<p class="pill" style="background:#C8102E;color:#fff">MEDIA TEAM</p>'),
 }
