@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Inter:wght@500;600&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;position:relative;
+background:radial-gradient(circle at 88% 6%,rgba(200,16,46,.5),rgba(200,16,46,0) 42%),radial-gradient(circle at 0% 72%,rgba(200,16,46,.22),rgba(200,16,46,0) 40%),#0B0B0F}
+.logo{position:absolute;top:70px;left:80px;height:46px}
+.pill{position:absolute;top:66px;right:80px;font-size:20px;font-weight:700;letter-spacing:.24em;padding:13px 26px 13px 31px;border-radius:99px;border:2px solid #FF2E45;color:#FF2E45;display:flex;align-items:center;gap:12px}
+.pill i{width:12px;height:12px;border-radius:50%;background:#FF2E45;box-shadow:0 0 14px #FF2E45}
+h1{position:absolute;top:200px;left:80px;right:80px;font-size:118px;font-weight:900;line-height:.98;letter-spacing:-.035em}
+h1 .r{color:#FF2E45}
+h1 .dim{color:#5E5862}
+.card{position:absolute;left:80px;right:80px;top:640px;height:390px;border-radius:36px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1.5px solid rgba(255,255,255,.12);padding:40px 46px;box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.ch{display:flex;justify-content:space-between;align-items:center;font-family:Inter;font-size:24px;font-weight:600;color:#A39C95}
+.ch b{font-family:Poppins;font-size:18px;letter-spacing:.18em;color:#FF2E45;background:rgba(255,46,69,.12);padding:8px 16px;border-radius:99px}
+.big{display:flex;align-items:baseline;gap:22px;margin-top:6px}
+.big .n{font-size:150px;font-weight:900;line-height:1;letter-spacing:-.04em}
+.big .s{font-family:Inter;font-size:26px;font-weight:600;color:#7C757E}
+svg.chart{position:absolute;left:46px;right:46px;bottom:38px;width:calc(100% - 92px);height:120px}
+.bottom{position:absolute;left:80px;right:80px;bottom:90px;display:flex;justify-content:space-between;align-items:flex-end}
+.bottom p{font-size:44px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.bottom p span{color:#FF2E45}
+.bottom img{width:110px;height:110px}
+</style></head><body>
+<img class="logo" src="lockup-t.png">
+<div class="pill"><i></i>COMING SOON</div>
+<h1>You built it.<br><span class="dim">Now,</span> where are<br>the <span class="r">customers?</span></h1>
+<div class="card">
+  <div class="ch"><span>Total customers · last 30 days</span><b>0%</b></div>
+  <div class="big"><span class="n">0</span><span class="s">Sound familiar?</span></div>
+  <svg class="chart" viewBox="0 0 828 120" preserveAspectRatio="none">
+    <line x1="0" y1="30" x2="828" y2="30" stroke="rgba(255,255,255,.06)" stroke-width="2"/>
+    <line x1="0" y1="70" x2="828" y2="70" stroke="rgba(255,255,255,.06)" stroke-width="2"/>
+    <line x1="0" y1="108" x2="828" y2="108" stroke="#FF2E45" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="824" cy="108" r="9" fill="#FF2E45"/>
+  </svg>
+</div>
+<div class="bottom"><p>Something big is coming.<br><span>Stay close.</span></p></div>
+</body></html>
