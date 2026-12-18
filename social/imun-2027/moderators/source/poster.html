@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#0B1E4A;position:relative;background:#FBF9F8}
+.dots{position:absolute;background-image:radial-gradient(var(--dc,rgba(27,79,168,.35)) 2.2px,transparent 2.6px);background-size:26px 26px}
+.circ{position:absolute;border-radius:50%}
+.logos{position:absolute;top:50px;left:70px;display:flex;align-items:center;gap:24px}
+.cz{display:flex;align-items:center;gap:14px}
+.cz img{width:92px;height:92px}
+.cz p{font-size:26px;font-weight:800;letter-spacing:.24em;white-space:nowrap;color:#0B0B0F}
+.logos .x{font-size:40px;font-weight:300;color:#16955A;line-height:1}
+.logos .imun{height:126px}
+.tagr{position:absolute;top:84px;right:70px;display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;letter-spacing:.2em;padding:10px 20px;border-radius:99px;border:2.5px solid #0B1E4A}
+.tagr i{width:11px;height:11px;border-radius:50%;background:#16955A;box-shadow:0 0 0 4px rgba(22,149,90,.22)}
+.hl{position:absolute;top:200px;left:66px}
+.hl .a{font-size:70px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.hl .b{font-size:132px;font-weight:900;letter-spacing:-.05em;line-height:.92;background:linear-gradient(90deg,#FF2E45,#C8102E 60%,#8E0A20);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ev{position:absolute;top:226px;right:70px;text-align:right}
+.ev .tag{display:inline-block;font-size:18px;font-weight:800;letter-spacing:.24em;color:#fff;background:linear-gradient(90deg,#16955A,#0B6B3A);padding:7px 16px 7px 18px;border-radius:9px}
+.ev h2{font-size:34px;font-weight:900;letter-spacing:-.02em;line-height:1.05;margin-top:10px}
+.ev h2 b{color:#C8102E}
+.cards{position:absolute;left:70px;right:70px;top:450px;display:flex;gap:22px;align-items:flex-start}
+.card{position:relative;flex:none}
+.card .bk{position:absolute;left:18px;top:18px;right:-14px;bottom:110px;border-radius:32px;background:linear-gradient(150deg,#16955A,#0B6B3A 45%,#0B1E4A);overflow:hidden}
+.card .bk:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 3px,transparent 3px 20px)}
+.card .ph{position:relative;border-radius:32px;overflow:hidden;box-shadow:0 0 0 2px rgba(11,30,74,.10),0 22px 44px rgba(11,30,74,.22)}
+.main .ph:after{content:"";position:absolute;inset:0;border-radius:32px;background:linear-gradient(180deg,rgba(200,16,46,.10),rgba(200,16,46,0) 30%)}
+.card .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.card .pl{position:relative;margin:-34px 12px 0;padding:16px 18px 16px;border-radius:22px;background:linear-gradient(120deg,#0B1E4A,#132C66);color:#fff;box-shadow:0 16px 34px rgba(11,30,74,.30);height:138px;display:flex;flex-direction:column;justify-content:center}
+.card .pl:after{content:"";position:absolute;left:18px;top:-4px;width:54px;height:8px;border-radius:4px;background:#FF2E45}
+.card .pl h3{font-size:23px;font-weight:800;letter-spacing:-.015em;line-height:1.12}
+.card .pl p{font-size:15px;font-weight:600;color:#7FE0A8;margin-top:5px;line-height:1.3}
+.card .pl small{display:block;font-size:12.5px;font-weight:500;color:rgba(255,255,255,.72);margin-top:3px;line-height:1.3}
+.card.main .pl{background:linear-gradient(120deg,#E0182F,#C8102E 55%,#8E0A20);box-shadow:0 16px 34px rgba(200,16,46,.32)}
+.card.main .pl:after{background:#fff}
+.card.main .pl p{color:#fff}
+.card.main .bk{background:linear-gradient(150deg,#FF2E45,#C8102E 50%,#8E0A20)}
+.side{width:290px;margin-top:36px}.side .ph{height:366px}
+.main{width:316px}.main .ph{height:400px}
+.info{position:absolute;left:70px;right:70px;top:1035px;display:flex;gap:14px}
+.info div{flex:1;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:18px;background:#fff;box-shadow:0 10px 24px rgba(120,20,35,.08),0 0 0 1.5px #F1E6E4}
+.info .ic{width:46px;height:46px;flex:none;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#F6F1F0}
+.info .ic svg{width:24px;height:24px}
+.info small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.2em;color:#9A929C}
+.info b{display:block;font-size:20px;font-weight:800;white-space:nowrap;line-height:1.2;color:#0B0B0F}
+.bandr{position:absolute;left:0;right:0;bottom:0;height:206px;background:linear-gradient(90deg,#FF2E45,#C8102E);clip-path:polygon(0 56px,100% 0,100% 100%,0 100%)}
+.bandg{position:absolute;left:0;right:0;bottom:0;height:198px;background:#16955A;clip-path:polygon(0 56px,100% 0,100% 100%,0 100%)}
+.band{position:absolute;left:0;right:0;bottom:0;height:190px;background:linear-gradient(110deg,#0B1E4A,#0F3460 50%,#0B6B3A);clip-path:polygon(0 56px,100% 0,100% 100%,0 100%);overflow:hidden;color:#fff}
+.band:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 3px,transparent 3px 26px)}
+.band .c{position:absolute;right:-110px;top:-90px;width:360px;height:360px;border-radius:50%;border:50px solid rgba(255,255,255,.08)}
+.band h4{position:absolute;left:70px;top:84px;font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.band p{position:absolute;left:72px;top:138px;font-size:17px;font-weight:700;letter-spacing:.22em;color:rgba(255,255,255,.8)}
+.band .w{position:absolute;right:70px;top:96px;text-align:right}
+.band .w small{display:block;font-size:13px;font-weight:700;letter-spacing:.24em;color:rgba(255,255,255,.75)}
+.band .w b{display:block;font-size:27px;font-weight:800;margin-top:2px}
+</style></head><body>
+<div class="dots" style="right:60px;top:205px;width:250px;height:110px;-webkit-mask:linear-gradient(90deg,transparent,#000);mask:linear-gradient(90deg,transparent,#000)"></div>
+<div class="circ" style="width:640px;height:640px;left:-260px;top:300px;border:2px solid rgba(22,149,90,.18)"></div>
+<div class="circ" style="width:520px;height:520px;right:-200px;top:380px;border:2px dashed rgba(27,79,168,.15)"></div>
+<div class="circ" style="width:260px;height:260px;left:400px;top:380px;background:radial-gradient(circle,rgba(255,46,69,.16),rgba(255,46,69,0) 70%)"></div>
+<div class="dots" style="--dc:rgba(22,149,90,.40);left:30px;top:930px;width:200px;height:90px;-webkit-mask:linear-gradient(90deg,#000,transparent);mask:linear-gradient(90deg,#000,transparent)"></div>
+
+<div class="logos">
+  <div class="cz"><img src="mark-t.png"><p>COHORT ZERO</p></div>
+  <span class="x">×</span>
+  <img class="imun" src="imun-logo.png">
+</div>
+<div class="tagr"><i></i>ONLINE SESSION</div>
+
+<div class="hl"><p class="a">Meet the</p><p class="b">Moderators</p></div>
+
+<div class="cards">
+  <div class="card side"><div class="bk"></div><div class="ph"><img src="sandeep.jpg"></div>
+    <div class="pl"><h3>Sandeep Kumar Kataria</h3><p>Deputy Secretary-General, IMUN ’27</p></div></div>
+  <div class="card main"><div class="bk"></div><div class="ph"><img src="mohsin.jpg"></div>
+    <div class="pl"><h3>Mohsin Ejaz Chaudhary</h3><p>Secretary-General, IMUN ’27</p><small>Chairman &amp; Founder, Pakistan Youth Parliamentary Council</small></div></div>
+  <div class="card side"><div class="bk"></div><div class="ph"><img src="parya.jpg"></div>
+    <div class="pl"><h3>Parya Aieman</h3><p>Chief of Staff</p></div></div>
+</div>
+
+<div class="info">
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#1B4FA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></svg></span><span><small>PLATFORM</small><b>Google Meet</b></span></div>
+  <div style="flex:1.25"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#16955A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><small>DATE</small><b>19 December 2026</b></span></div>
+  <div style="flex:.85"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg></span><span><small>TIME</small><b>7:00 PM</b></span></div>
+</div>
+
+<div class="bandr"></div><div class="bandg"></div>
+<div class="band"><div class="c"></div>
+  <h4>IMUN ’27 Committees Reveal</h4>
+  <p>FROM PAKISTAN. FOR THE WORLD.</p>
+  <div class="w"><small>REGISTER AT</small><b>imunpak.com</b></div>
+</div>
+</body></html>
