@@ -1,0 +1,97 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#0B0B0F;position:relative;background:#FBF9F8}
+.dots{position:absolute;background-image:radial-gradient(rgba(200,16,46,.28) 2.2px,transparent 2.6px);background-size:26px 26px}
+.circ{position:absolute;border-radius:50%}
+/* logos */
+.logos{position:absolute;top:54px;left:70px;display:flex;align-items:center;gap:26px}
+.cz{display:flex;align-items:center;gap:14px}
+.cz img{width:96px;height:96px}
+.cz p{font-size:27px;font-weight:800;letter-spacing:.24em;white-space:nowrap}
+.logos .x{font-size:40px;font-weight:300;color:#C8102E;line-height:1}
+.logos .imun{height:132px}
+/* headline */
+.hl{position:absolute;top:206px;left:64px;font-size:126px;font-weight:900;letter-spacing:-.045em;line-height:1;white-space:nowrap}
+.hl span{background:linear-gradient(90deg,#FF2E45,#C8102E 60%,#8E0A20);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl i{display:inline-block;width:26px;height:26px;border-radius:50%;background:#C8102E;margin-left:8px;vertical-align:baseline}
+/* photo */
+.pb{position:absolute;left:556px;top:400px;width:458px;height:560px;border-radius:44px;background:linear-gradient(150deg,#FF2E45,#C8102E 50%,#8E0A20);overflow:hidden}
+.pb:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.14) 0 3px,transparent 3px 22px)}
+.ph{position:absolute;left:526px;top:372px;width:458px;height:560px;border-radius:44px;overflow:hidden;background:linear-gradient(160deg,#EEE7E8,#E2D8DA);box-shadow:0 30px 60px rgba(90,10,25,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#A99EA3;font-size:20px;font-weight:700;letter-spacing:.16em}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph svg{width:96px;height:96px}
+/* name card */
+.nc{position:absolute;left:470px;right:70px;top:872px;padding:24px 34px;border-radius:28px;background:#0B0B0F;color:#fff;box-shadow:0 24px 50px rgba(11,11,15,.30)}
+.nc h3{font-size:42px;font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.nc p{font-size:20px;font-weight:600;color:#FF8090;margin-top:4px;white-space:nowrap}
+.nc:after{content:"";position:absolute;left:34px;top:-5px;width:70px;height:10px;border-radius:5px;background:#FF2E45}
+/* left column */
+.ev{position:absolute;left:70px;top:392px;width:430px}
+.ev .tag{display:inline-block;font-size:20px;font-weight:800;letter-spacing:.24em;color:#fff;background:#C8102E;padding:8px 18px 8px 20px;border-radius:10px}
+.ev h1{font-size:68px;font-weight:900;letter-spacing:-.035em;line-height:1.02;margin-top:20px}
+.ev h1 b{color:#C8102E}
+.ev .on{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-size:19px;font-weight:800;letter-spacing:.2em;padding:9px 20px;border-radius:99px;border:2.5px solid #0B0B0F}
+.ev .on i{width:11px;height:11px;border-radius:50%;background:#FF2E45;box-shadow:0 0 0 4px rgba(255,46,69,.22)}
+.list{position:absolute;left:70px;top:690px;width:380px;display:flex;flex-direction:column;gap:18px}
+.list div{display:flex;align-items:center;gap:16px}
+.list .ic{width:58px;height:58px;flex:none;border-radius:18px;background:#fff;box-shadow:0 10px 24px rgba(120,20,35,.10),0 0 0 1.5px #F1E6E4;display:flex;align-items:center;justify-content:center}
+.list .ic svg{width:28px;height:28px}
+.list small{display:block;font-size:13px;font-weight:700;letter-spacing:.2em;color:#9A929C}
+.list b{display:block;font-size:24px;font-weight:800;line-height:1.15}
+/* bottom band */
+.band{position:absolute;left:0;right:0;bottom:0;height:290px;background:linear-gradient(110deg,#E0182F,#C8102E 50%,#8E0A20);clip-path:polygon(0 70px,100% 0,100% 100%,0 100%);overflow:hidden}
+.band:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 3px,transparent 3px 26px)}
+.band .c{position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.08)}
+.band h2{position:absolute;left:70px;top:118px;font-size:72px;font-weight:900;letter-spacing:-.04em;color:#fff;line-height:1}
+.band p{position:absolute;left:72px;top:206px;font-size:21px;font-weight:700;letter-spacing:.22em;color:rgba(255,255,255,.8)}
+.band .w{position:absolute;right:70px;top:150px;text-align:right;color:#fff}
+.band .w small{display:block;font-size:15px;font-weight:700;letter-spacing:.24em;color:rgba(255,255,255,.75)}
+.band .w b{display:block;font-size:30px;font-weight:800;margin-top:2px}
+</style></head><body>
+<div class="dots" style="right:40px;top:60px;width:300px;height:140px;-webkit-mask:linear-gradient(90deg,transparent,#000);mask:linear-gradient(90deg,transparent,#000)"></div>
+<div class="circ" style="width:520px;height:520px;right:-170px;top:250px;border:2px solid rgba(200,16,46,.18)"></div>
+<div class="circ" style="width:150px;height:150px;left:420px;top:330px;background:radial-gradient(circle,rgba(255,46,69,.18),rgba(255,46,69,0) 70%)"></div>
+<div class="dots" style="left:40px;top:960px;width:220px;height:110px;opacity:.7;-webkit-mask:linear-gradient(90deg,#000,transparent);mask:linear-gradient(90deg,#000,transparent)"></div>
+
+<div class="logos">
+  <div class="cz"><img src="mark-t.png"><p>COHORT ZERO</p></div>
+  <span class="x">×</span>
+  <img class="imun" src="imun-logo.png">
+</div>
+
+<p class="hl">I’M <span>ATTENDING</span></p>
+
+<div class="pb"></div>
+<div class="ph" id="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>YOUR PHOTO</div>
+
+<div class="ev">
+  <span class="tag">IMUN ’27</span>
+  <h1>Committees<br><b>Reveal</b></h1>
+  <span class="on"><i></i>ONLINE SESSION</span>
+</div>
+
+<div class="list">
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></svg></span><span><small>PLATFORM</small><b>Google Meet</b></span></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><small>DATE</small><b>19 December 2026</b></span></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg></span><span><small>TIME</small><b>7:00 PM</b></span></div>
+</div>
+
+<div class="nc"><h3 id="nm">Your Name</h3><p id="rl">Designation / Institution</p></div>
+
+<div class="band">
+  <div class="c"></div>
+  <h2>See you there.</h2>
+  <p>FROM PAKISTAN. FOR THE WORLD.</p>
+  <div class="w"><small>REGISTER AT</small><b>imunpak.com</b></div>
+</div>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.get('name'))document.getElementById('nm').textContent=q.get('name');
+if(q.has('role'))document.getElementById('rl').textContent=q.get('role');
+if(q.get('photo')){const p=document.getElementById('ph');p.innerHTML='<img src="'+q.get('photo')+'">'}
+// shrink long names to fit
+for(const id of ['nm','rl']){const e=document.getElementById(id),max=540-68;let fs=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>max&&fs>14){fs-=1;e.style.fontSize=fs+'px'}}
+</script>
+</body></html>
