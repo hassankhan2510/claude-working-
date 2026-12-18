@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;position:relative;background:#08080B}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:54px 54px;-webkit-mask:radial-gradient(ellipse at 70% 20%,#000 0,transparent 60%);mask:radial-gradient(ellipse at 70% 20%,#000 0,transparent 60%)}
+.glow1{position:absolute;width:900px;height:900px;right:-380px;top:-420px;border-radius:50%;background:radial-gradient(circle,rgba(255,46,69,.55),rgba(200,16,46,.18) 40%,rgba(200,16,46,0) 68%)}
+.glow2{position:absolute;width:700px;height:700px;left:-360px;bottom:-260px;border-radius:50%;background:radial-gradient(circle,rgba(200,16,46,.30),rgba(200,16,46,0) 65%)}
+.orb{position:absolute;width:330px;height:330px;right:-120px;top:100px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#FF8A98 0,#FF2E45 22%,#C8102E 50%,#5E0614 80%,#2A0209 100%);box-shadow:0 40px 120px rgba(255,46,69,.45),inset -20px -30px 60px rgba(0,0,0,.45)}
+.ring{position:absolute;border-radius:50%;border:2px solid rgba(255,90,110,.35)}
+.logo{position:absolute;top:54px;left:72px;height:62px}
+.pill{position:absolute;top:56px;right:72px;display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;letter-spacing:.22em;padding:13px 26px 13px 28px;border-radius:99px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);backdrop-filter:blur(8px)}
+.pill i{width:11px;height:11px;border-radius:50%;background:#FF2E45;box-shadow:0 0 0 4px rgba(255,46,69,.3),0 0 16px #FF2E45}
+.hl{position:absolute;top:158px;left:68px}
+.hl .a{font-size:66px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#F3EEEA}
+.hl .b{font-size:136px;font-weight:900;letter-spacing:-.05em;line-height:.95;background:linear-gradient(95deg,#FF6A7C 0%,#FF2E45 35%,#E0182F 70%,#B30D27 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 10px 40px rgba(255,46,69,.35))}
+.hl .c{font-size:66px;font-weight:800;letter-spacing:-.03em;line-height:1.05;color:#F3EEEA}
+.hl .c span{display:inline-block;width:16px;height:16px;border-radius:50%;background:#FF2E45;margin-left:4px;box-shadow:0 0 18px #FF2E45}
+.sub{position:absolute;top:452px;left:72px;width:700px;font-size:23px;font-weight:500;line-height:1.4;color:rgba(255,255,255,.72)}
+.sub b{color:#fff;font-weight:700}
+.facts{position:absolute;top:530px;left:72px;display:flex;gap:12px}
+.facts span{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:700;padding:10px 20px;border-radius:14px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12)}
+.facts svg{width:22px;height:22px}
+.lab{position:absolute;left:72px;font-size:18px;font-weight:800;letter-spacing:.26em;color:#FF5A6E;display:flex;align-items:center;gap:14px}
+.lab:after{content:"";width:120px;height:2px;background:linear-gradient(90deg,#FF2E45,transparent)}
+.roles{position:absolute;top:640px;left:72px;right:72px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.r{position:relative;display:flex;align-items:center;gap:16px;height:92px;padding:0 18px;border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025));border:1.5px solid rgba(255,255,255,.11);overflow:hidden}
+.r:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 4px 4px 0;background:#FF2E45}
+.r .ic{flex:none;width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,#FF2E45,#B30D27);box-shadow:0 10px 24px rgba(255,46,69,.35)}
+.r .ic svg{width:28px;height:28px}
+.r p{padding-right:16px;font-size:24px;font-weight:800;letter-spacing:-.015em;line-height:1.12}
+.r em{position:absolute;right:16px;top:10px;font-style:normal;font-size:15px;font-weight:800;color:rgba(255,255,255,.28);letter-spacing:.08em}
+.perks{position:absolute;top:1003px;left:72px;right:72px;display:flex;flex-wrap:wrap;gap:10px}
+.perks span{display:flex;align-items:center;gap:9px;font-size:19px;font-weight:700;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12)}
+.perks svg{width:20px;height:20px}
+.perm{position:absolute;top:1130px;left:72px;right:72px;padding:2px;border-radius:20px;background:linear-gradient(90deg,#FF2E45,#FF8A98,#C8102E)}
+.perm div{display:flex;align-items:center;gap:14px;padding:15px 22px;border-radius:18px;background:#14090C}
+.perm svg{flex:none;width:32px;height:32px}
+.perm p{font-size:24px;font-weight:700;line-height:1.2}
+.perm b{color:#FF5A6E;font-weight:900}
+.cta{position:absolute;left:72px;right:72px;bottom:48px;display:flex;align-items:center;justify-content:space-between}
+.btn{display:flex;align-items:center;gap:14px;font-size:34px;font-weight:900;letter-spacing:.06em;padding:18px 40px;border-radius:99px;background:linear-gradient(90deg,#FF2E45,#C8102E);box-shadow:0 0 0 6px rgba(255,46,69,.16),0 18px 50px rgba(255,46,69,.45)}
+.btn svg{width:32px;height:32px}
+.cta p{font-size:22px;font-weight:600;color:rgba(255,255,255,.72);text-align:right;line-height:1.4}
+.cta p b{color:#fff;font-weight:800}
+</style></head><body>
+<div class="glow1"></div><div class="glow2"></div><div class="grid"></div>
+<div class="ring" style="width:470px;height:470px;right:-190px;top:30px"></div>
+<div class="ring" style="width:620px;height:620px;right:-265px;top:-45px;border-style:dashed;border-color:rgba(255,255,255,.10)"></div>
+<div class="orb"></div>
+
+<img class="logo" src="lockup-t.png">
+<div class="pill"><i></i>WE’RE HIRING</div>
+
+<div class="hl">
+  <p class="a">Cohort Zero</p>
+  <p class="b">Internships</p>
+  <p class="c">are open<span></span></p>
+</div>
+<p class="sub">Join one of Pakistan’s fastest-growing ecosystems connecting <b>founders, builders, students &amp; industry.</b></p>
+
+<div class="facts">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5z"/></svg>Remote</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg>Flexible hours</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>2-month internship</span>
+</div>
+
+<p class="lab" style="top:604px">OPEN ROLES</p>
+<div class="roles">
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.6.2 4.5 2.3 4.5 5"/></svg></span><p>Human Resource Manager</p><em>01</em></div>
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 3h6v3H9zM8.5 11l2 2 4-4M8.5 17h7"/></svg></span><p>Project Coordinator</p><em>02</em></div>
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><p>Growth Associate</p><em>03</em></div>
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.6 1.6 0 0 0-1-1.5 1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.6 1.6 0 0 0 1.5-1 1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1z"/></svg></span><p>Operations Head</p><em>04</em></div>
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><p>Business Developer</p><em>05</em></div>
+  <div class="r"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><p>Executive Assistant to the Founder</p><em>06</em></div>
+</div>
+
+<p class="lab" style="top:964px">WHAT YOU GET</p>
+<div class="perks">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Mentorship</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Recommendation letter</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Top founders network</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Learn from experts</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Work with industry</span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="#FF5A6E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Build your network</span>
+</div>
+
+<div class="perm"><div><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" fill="#FF2E45"/></svg><p>Top performers can grow into a <b>permanent role</b> with us</p></div></div>
+
+<div class="cta">
+  <div class="btn">APPLY NOW <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <p><b>Link in bio</b><br>Open to students &amp; graduates</p>
+</div>
+</body></html>
