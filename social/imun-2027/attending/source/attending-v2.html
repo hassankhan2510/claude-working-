@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#0B0B0F;position:relative;
+background:radial-gradient(circle at 50% 33%,rgba(255,46,69,.14),rgba(255,46,69,0) 38%),radial-gradient(circle at 50% 100%,rgba(201,162,74,.12),rgba(201,162,74,0) 40%),#FCFAF6}
+svg.bg{position:absolute;inset:0}
+.logos{position:absolute;top:44px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:30px;padding:14px 38px;border-radius:28px;background:#fff;box-shadow:0 16px 40px rgba(120,20,35,.12),0 0 0 1.5px rgba(201,162,74,.35)}
+.cz{display:flex;align-items:center;gap:14px}
+.cz img{width:78px;height:78px}
+.cz p{font-size:22px;font-weight:800;letter-spacing:.26em;white-space:nowrap}
+.logos .x{font-size:34px;font-weight:300;color:#C9A24A}
+.logos .imun{height:104px}
+.wreath{position:absolute;left:50%;top:468px;width:0;height:0}
+.wreath svg{position:absolute;left:-290px;top:-290px;width:580px;height:580px;overflow:visible}
+.ph{position:absolute;left:50%;top:468px;width:344px;height:344px;margin:-172px 0 0 -172px;border-radius:50%;padding:9px;background:conic-gradient(from 210deg,#FF2E45,#C8102E,#8E0A20,#C8102E,#FF2E45);box-shadow:0 26px 60px rgba(160,10,30,.28)}
+.ph .in{width:100%;height:100%;border-radius:50%;border:7px solid #fff;overflow:hidden;background:linear-gradient(160deg,#F4EEEE,#E9E1E2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#AFA4A8;font-size:20px;font-weight:700;letter-spacing:.16em}
+.ph .in img{width:100%;height:100%;object-fit:cover}
+.ph .in svg{width:84px;height:84px}
+.rib{position:absolute;left:50%;top:640px;transform:translateX(-50%);height:72px;display:flex;align-items:center;z-index:3}
+.rib .t{position:relative;height:72px;display:flex;align-items:center;gap:14px;padding:0 44px;background:linear-gradient(180deg,#F0233B,#C8102E 60%,#A50C25);color:#fff;font-size:30px;font-weight:900;letter-spacing:.22em;box-shadow:0 16px 30px rgba(140,10,30,.32);border-top:2px solid rgba(255,255,255,.25)}
+.rib .t svg{width:30px;height:30px}
+.rib .e{width:54px;height:58px;background:#8E0A20;margin-top:26px;position:relative;z-index:-1}
+.rib .e.l{margin-right:-22px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,22px 50%)}
+.rib .e.r{margin-left:-22px;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 50%,100% 100%,0 100%)}
+.nm{position:absolute;top:748px;left:60px;right:60px;text-align:center}
+.nm h3{font-size:52px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.nm p{font-size:23px;font-weight:600;color:#6A6470;margin-top:4px}
+.ev{position:absolute;top:868px;left:40px;right:40px;text-align:center}
+.ev .k{display:flex;align-items:center;justify-content:center;gap:18px;font-size:21px;font-weight:800;letter-spacing:.34em;color:#B8892E}
+.ev .k i{width:70px;height:2px;background:linear-gradient(90deg,rgba(201,162,74,0),#C9A24A)}
+.ev .k i+span+i{transform:scaleX(-1)}
+.ev h1{font-family:'Playfair Display',serif;font-size:100px;font-weight:900;line-height:1;letter-spacing:-.01em;margin-top:8px}
+.ev h1 em{font-style:italic;background:linear-gradient(180deg,#FF2E45,#C8102E 55%,#8E0A20);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:6px}
+.ev .on{display:inline-block;margin-top:14px;font-size:19px;font-weight:800;letter-spacing:.28em;padding:8px 22px 8px 26px;border-radius:99px;background:#0B0B0F;color:#fff}
+.info{position:absolute;left:60px;right:60px;bottom:112px;display:flex;gap:16px}
+.info div{flex:1;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;background:#fff;box-shadow:0 12px 30px rgba(120,20,35,.09),0 0 0 1.5px #F1E7E5}
+.info .ic{width:52px;height:52px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(140deg,#FF2E45,#C8102E)}
+.info .ic svg{width:26px;height:26px}
+.info small{display:block;font-size:13px;font-weight:700;letter-spacing:.2em;color:#9A929C}
+.info b{display:block;font-size:22px;font-weight:800;white-space:nowrap;line-height:1.2}
+.foot{position:absolute;bottom:46px;left:0;right:0;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:27px;color:#3A3540}
+.foot span{color:#C8102E}
+</style></head><body>
+<svg class="bg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+<linearGradient id="r1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2E45"/><stop offset=".55" stop-color="#C8102E"/><stop offset="1" stop-color="#8E0A20"/></linearGradient>
+<linearGradient id="r2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5A6E" stop-opacity=".9"/><stop offset="1" stop-color="#C8102E" stop-opacity=".9"/></linearGradient>
+<linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1D58A"/><stop offset=".5" stop-color="#C9A24A"/><stop offset="1" stop-color="#9C7424"/></linearGradient>
+<radialGradient id="gm" gradientUnits="userSpaceOnUse" cx="540" cy="468" r="460"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="gmask"><rect width="1080" height="1350" fill="url(#gm)"/></mask>
+</defs>
+<!-- globe grid behind the wreath -->
+<g mask="url(#gmask)"><g transform="translate(540 468)" fill="none" stroke="rgba(200,16,46,.12)" stroke-width="1.4" id="globe"></g></g>
+<!-- top-left ribbons -->
+<path d="M-40 250 C 80 230 170 140 210 -40 L 290 -40 C 250 170 130 300 -40 330 Z" fill="url(#r1)"/>
+<path d="M-40 360 C 140 330 280 200 330 -40 L 352 -40 C 300 215 150 350 -40 382 Z" fill="url(#gd)" opacity=".9"/>
+<!-- bottom-right ribbons --><g transform="translate(170 150)">
+<path d="M1120 1000 C 1000 1030 900 1120 860 1390 L 780 1390 C 820 1080 960 960 1120 925 Z" fill="url(#r1)"/>
+<path d="M1120 885 C 930 920 780 1060 735 1390 L 712 1390 C 755 1040 915 895 1120 862 Z" fill="url(#gd)" opacity=".9"/></g>
+<!-- soft side ribbons -->
+<path d="M1120 120 C 1040 160 1000 240 1010 330 C 1030 250 1070 200 1120 180 Z" fill="url(#r2)" opacity=".55"/>
+<path transform="translate(-20 130)" d="M-40 1060 C 40 1040 80 980 78 900 C 64 970 20 1010 -40 1020 Z" fill="url(#r2)" opacity=".55"/>
+<!-- sparkles -->
+<g fill="url(#gd)">
+<path transform="translate(150 470) scale(1.4)" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/>
+<path transform="translate(905 560) scale(1.1)" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/>
+<path transform="translate(880 255) scale(.8)" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/>
+</g>
+<g fill="#C8102E"><path transform="translate(200 690) scale(.75)" d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></g>
+</svg>
+
+<div class="logos">
+  <div class="cz"><img src="mark-t.png"><p>COHORT ZERO</p></div>
+  <span class="x">×</span>
+  <img class="imun" src="imun-logo.png">
+</div>
+
+<div class="wreath"><svg viewBox="-290 -290 580 580"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DA92"/><stop offset=".5" stop-color="#C9A24A"/><stop offset="1" stop-color="#93691F"/></linearGradient></defs><g id="wl"></g><g id="wr" transform="scale(-1 1)"></g></svg></div>
+
+<div class="ph"><div class="in" id="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>YOUR PHOTO</div></div>
+
+<div class="rib"><span class="e l"></span><span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>I’M ATTENDING</span><span class="e r"></span></div>
+
+<div class="nm"><h3 id="nm">Your Name</h3><p id="rl">Designation / Institution</p></div>
+
+<div class="ev">
+  <p class="k"><i></i><span>IMUN ’27</span><i></i></p>
+  <h1>Committees <em>Reveal</em></h1>
+  <span class="on">ONLINE SESSION</span>
+</div>
+
+<div class="info">
+  <div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2.5"/><path d="M16 10.5l6-3.5v10l-6-3.5"/></svg></span><span><small>PLATFORM</small><b>Google Meet</b></span></div>
+  <div style="flex:1.2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span><small>DATE</small><b>19 December 2026</b></span></div>
+  <div style="flex:.85"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></svg></span><span><small>TIME</small><b>7:00 PM</b></span></div>
+</div>
+<p class="foot">From Pakistan. <span>For the World.</span></p>
+
+<script>
+// globe grid
+const G=document.getElementById('globe'),R=330;let s='';
+s+=`<circle r="${R}"/>`;
+for(let k=1;k<6;k++){const rx=R*Math.cos(k*Math.PI/12);s+=`<ellipse rx="${rx.toFixed(1)}" ry="${R}"/>`}
+for(let k=-5;k<=5;k++){const y=R*Math.sin(k*Math.PI/12),rx=Math.sqrt(R*R-y*y);s+=`<ellipse cy="${y.toFixed(1)}" rx="${rx.toFixed(1)}" ry="${(rx*.18).toFixed(1)}"/>`}
+s+=`<circle r="${R+70}" stroke-dasharray="2 10"/>`;
+G.innerHTML=s;
+// laurel wreath
+const W=document.getElementById('wl'),WR=document.getElementById('wr'),RR=226;let w='';
+const a0=100,a1=246,n=15;
+w+=`<path d="M${(RR*Math.cos(a0*Math.PI/180)).toFixed(1)} ${(RR*Math.sin(a0*Math.PI/180)).toFixed(1)} A ${RR} ${RR} 0 0 1 ${(RR*Math.cos(a1*Math.PI/180)).toFixed(1)} ${(RR*Math.sin(a1*Math.PI/180)).toFixed(1)}" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round"/>`;
+const leaf=(x,y,rot,sc)=>`<path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${sc.toFixed(2)})" d="M0 0 C 12 -15 38 -16 56 0 C 38 16 12 15 0 0 Z" fill="url(#lg)"/><path transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)}) scale(${sc.toFixed(2)})" d="M4 0 L 46 0" stroke="rgba(120,80,20,.35)" stroke-width="1.6"/>`;
+for(let i=0;i<n;i++){
+  const t=i/(n-1),a=(a0+(a1-a0)*t)*Math.PI/180;
+  const x=RR*Math.cos(a),y=RR*Math.sin(a);
+  const tang=Math.atan2(Math.cos(a),-Math.sin(a))*180/Math.PI;
+  const sc=1.12-0.42*t;
+  w+=leaf(x,y,tang-42,sc);   // outward
+  w+=leaf(x,y,tang+42,sc*.92); // inward
+}
+// tip leaf
+{const a=a1*Math.PI/180,x=RR*Math.cos(a),y=RR*Math.sin(a),tang=Math.atan2(Math.cos(a),-Math.sin(a))*180/Math.PI;w+=leaf(x,y,tang,.7)}
+// berries
+for(let i=1;i<n;i+=3){const t=i/(n-1)+.03,a=(a0+(a1-a0)*t)*Math.PI/180;w+=`<circle cx="${((RR+30)*Math.cos(a)).toFixed(1)}" cy="${((RR+30)*Math.sin(a)).toFixed(1)}" r="6" fill="#C8102E"/>`}
+W.innerHTML=w;WR.innerHTML=w;
+// params
+const q=new URLSearchParams(location.search);
+if(q.get('name'))document.getElementById('nm').textContent=q.get('name');
+if(q.has('role'))document.getElementById('rl').textContent=q.get('role');
+if(q.get('photo'))document.getElementById('ph').innerHTML='<img src="'+q.get('photo')+'">';
+</script>
+</body></html>
