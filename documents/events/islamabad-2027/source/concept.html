@@ -1,0 +1,126 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;overflow:hidden;font-family:Poppins,sans-serif;color:#14121A;position:relative;
+background:radial-gradient(circle at 100% 0%,rgba(255,46,69,.13),rgba(255,46,69,0) 32%),radial-gradient(circle at 0% 100%,rgba(200,16,46,.07),rgba(200,16,46,0) 30%),#FBF9F8}
+.dots{position:absolute;right:70px;top:120px;width:300px;height:110px;background-image:radial-gradient(rgba(200,16,46,.28) 2.2px,transparent 2.6px);background-size:24px 24px;-webkit-mask:linear-gradient(90deg,transparent,#000);mask:linear-gradient(90deg,transparent,#000)}
+.bar{position:absolute;top:0;left:0;right:0;height:8px;background:linear-gradient(90deg,#FF2E45,#C8102E,#8E0A20)}
+.top{position:absolute;top:50px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:54px}
+.top .pill{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:800;letter-spacing:.2em;padding:10px 22px;border-radius:99px;background:#fff;border:2px solid #C8102E;color:#C8102E}
+.top .pill i{width:10px;height:10px;border-radius:50%;background:#FF2E45}
+.k{font-size:16px;font-weight:800;letter-spacing:.24em;color:#C8102E}
+.intro{position:absolute;left:80px;top:150px;width:620px}
+.intro h1{font-size:64px;font-weight:900;letter-spacing:-.035em;line-height:1.02;margin-top:12px}
+.intro h1 span{color:#C8102E}
+.intro .k{font-size:16px;font-weight:800;letter-spacing:.24em;color:#C8102E;margin:0}
+.intro p.s{font-size:20px;font-weight:500;color:#5A5560;line-height:1.5;margin-top:16px}
+.nl{font-size:13px;font-weight:800;letter-spacing:.2em;color:#9A929C;margin-top:18px}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.names span{font-size:16px;font-weight:700;padding:7px 14px;border-radius:99px;background:#fff;border:1.5px solid #EADFDF}
+.names b{color:#C8102E}
+.opts{position:absolute;left:750px;right:80px;top:150px;display:flex;gap:18px}
+.o{flex:1;position:relative;border-radius:26px;padding:24px 24px 22px;background:#fff;border:1.5px solid #EFE4E3;box-shadow:0 14px 34px rgba(90,10,25,.07)}
+.o .tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.18em;color:#9A929C}
+.o h3{font-size:28px;font-weight:900;letter-spacing:-.02em;line-height:1.1;margin-top:6px}
+.o .len{font-size:15px;font-weight:700;color:#C8102E;margin-top:4px}
+.o ul{list-style:none;margin-top:12px}
+.o li{font-size:16.5px;font-weight:500;color:#4A4550;line-height:1.45;padding-left:20px;position:relative;margin-top:4px}
+.o li:before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;border-radius:50%;background:#FF2E45}
+.o.rec{background:linear-gradient(145deg,#E0182F,#C8102E 55%,#8E0A20);color:#fff;border:0;box-shadow:0 22px 50px rgba(200,16,46,.32)}
+.o.rec .tag{color:rgba(255,255,255,.8)}
+.o.rec .len{color:#FFD3D9}
+.o.rec li{color:rgba(255,255,255,.92)}
+.o.rec li:before{background:#fff}
+.o.rec .badge{position:absolute;top:-14px;right:20px;font-size:13px;font-weight:900;letter-spacing:.18em;padding:7px 14px;border-radius:99px;background:#14121A;color:#fff}
+.row{position:absolute;left:80px;right:80px;top:560px;bottom:90px;display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr;gap:18px}
+.c{border-radius:26px;padding:24px 26px;background:#fff;border:1.5px solid #EFE4E3;box-shadow:0 14px 34px rgba(90,10,25,.06)}
+.c h4{font-size:24px;font-weight:900;letter-spacing:-.015em;margin-top:6px}
+.day{display:flex;gap:14px;margin-top:14px}
+.day .d{flex:none;width:62px;height:62px;border-radius:16px;background:#FFF0F2;color:#C8102E;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;font-weight:800;letter-spacing:.12em;line-height:1.1}
+.day .d b{font-size:24px;letter-spacing:0}
+.day p{font-size:16px;color:#4A4550;line-height:1.45;font-weight:500}
+.day p b{color:#14121A;font-weight:800}
+.why{margin-top:18px;padding:14px 18px;border-radius:16px;background:#FFF0F2;border-left:4px solid #C8102E;font-size:15.5px;font-weight:500;color:#4A4550;line-height:1.45}
+.why b{color:#C8102E;font-weight:800}
+.who{display:flex;flex-direction:column;gap:9px;margin-top:14px}
+.who div{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:700}
+.who i{flex:none;width:34px;height:34px;border-radius:10px;background:#FFF0F2;display:flex;align-items:center;justify-content:center}
+.who svg{width:18px;height:18px}
+.who span{font-weight:500;color:#6A6470;font-size:14.5px;display:block;line-height:1.2}
+.tl{margin-top:14px;position:relative}
+.tl:before{content:"";position:absolute;left:7px;top:8px;bottom:10px;width:2px;background:#F1D6DA}
+.tl div{position:relative;padding-left:30px;margin-bottom:11px}
+.tl div:before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid #C8102E}
+.tl small{display:block;font-size:13px;font-weight:800;letter-spacing:.14em;color:#C8102E}
+.tl p{font-size:15.5px;font-weight:600;color:#3A3540;line-height:1.3}
+.c.dec{background:#14121A;color:#fff;border:0}
+.c.dec .k{color:#FF5A6E}
+.dq{margin-top:14px;display:flex;flex-direction:column;gap:11px}
+.dq div{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;font-weight:600;line-height:1.35}
+.dq b{flex:none;width:30px;height:30px;border-radius:9px;background:#C8102E;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900}
+.dq span{color:rgba(255,255,255,.65);font-weight:500;font-size:14.5px;display:block}
+.foot{position:absolute;left:80px;right:80px;bottom:34px;display:flex;justify-content:space-between;font-size:15px;font-weight:600;color:#9A929C}
+.foot b{color:#C8102E}
+</style></head><body>
+<div class="bar"></div>
+<div class="top"><img src="lockup-dark.png"><span class="pill"><i></i>DIRECTORS’ DISCUSSION · DRAFT</span></div>
+
+<div class="intro">
+  <p class="k">FLAGSHIP EVENT · ISLAMABAD 2027</p>
+  <h1>What should we <span>build</span> in Islamabad?</h1>
+  <p class="s">One flagship event that brings together everyone we connect: <b style="color:#14121A">founders, builders, students &amp; industry.</b></p>
+  <p class="nl">NAME IDEAS</p><div class="names"><span>Zero to One Summit</span><span>Build Islamabad</span><span>ZeroHack ’27</span></div>
+</div>
+
+<div class="opts">
+  <div class="o"><span class="tag">OPTION A</span><h3>Hackathon</h3><p class="len">24–36 hours</p>
+    <ul><li>Teams build solutions to real problems</li><li>Challenges set by partner companies</li><li>Prizes, mentors, judges</li></ul></div>
+  <div class="o"><span class="tag">OPTION B</span><h3>Startup Summit</h3><p class="len">1 day</p>
+    <ul><li>Keynotes and founder panels</li><li>Startup showcase and booths</li><li>Networking with industry and investors</li></ul></div>
+  <div class="o rec"><span class="badge">RECOMMENDED</span><span class="tag">OPTION C</span><h3>Summit + Hackathon</h3><p class="len">2 days, one brand</p>
+    <ul><li>Hackathon builds up to the summit</li><li>Finalists pitch on the main stage</li><li>Sponsors get both audiences</li></ul></div>
+</div>
+
+<div class="row">
+  <div class="c">
+    <p class="k">PROPOSED FLOW</p><h4>Option C in 2 days</h4>
+    <div class="day"><span class="d">DAY<b>1</b></span><p><b>Hackathon.</b> Opening, problem statements from partner companies, team building, mentor rounds, overnight build.</p></div>
+    <div class="day"><span class="d">DAY<b>2</b></span><p><b>Summit.</b> Keynotes, founder panels, startup showcase, hackathon finals on stage, awards and networking.</p></div>
+    <div class="why"><b>Why C?</b> The hackathon fills the room with builders, the summit brings founders and industry, and sponsors get both audiences under one brand.</div>
+  </div>
+  <div class="c">
+    <p class="k">WHO IT BRINGS</p><h4>Every side of the ecosystem</h4>
+    <div class="who">
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></i><p>Students &amp; builders<span>Hackathon teams, attendees</span></p></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1zM12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22 22 0 0 1-4 2z"/></svg></i><p>Founders<span>Speakers, showcase, mentors</span></p></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></i><p>Partner companies<span>Challenges, sponsors, hiring</span></p></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><p>Universities<span>Teams, venue, outreach</span></p></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#C8102E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></i><p>Investors &amp; mentors<span>Judges, office hours</span></p></div>
+    </div>
+  </div>
+  <div class="c">
+    <p class="k">PREP PLAN</p><h4>About 8 weeks</h4>
+    <div class="tl">
+      <div><small>WEEKS 1–2</small><p>Format, date, venue, budget, core team</p></div>
+      <div><small>WEEKS 3–4</small><p>Sponsors, partner challenges, speakers</p></div>
+      <div><small>WEEKS 5–6</small><p>Launch, registrations, campus outreach</p></div>
+      <div><small>WEEKS 7–8</small><p>Judges, logistics, rehearsals</p></div>
+      <div><small>EVENT</small><p>Day 1 hackathon, Day 2 summit</p></div>
+    </div>
+  </div>
+  <div class="c dec">
+    <p class="k">DECIDE TODAY</p><h4>Questions for this meeting</h4>
+    <div class="dq">
+      <div><b>1</b><p>Which format: A, B or C?</p></div>
+      <div><b>2</b><p>Target date<span>Avoid clashing with IMUN ’27 (6–8 Feb)</span></p></div>
+      <div><b>3</b><p>Venue and expected size<span>University, incubator or hotel hall</span></p></div>
+      <div><b>4</b><p>Budget and sponsors<span>Who we approach first</span></p></div>
+      <div><b>5</b><p>Owners for each area<span>Lead, sponsors, speakers, marketing, logistics</span></p></div>
+    </div>
+  </div>
+</div>
+
+<div class="foot"><span><b>Cohort Zero</b> · connecting founders, builders, students &amp; industry</span><span>Draft for internal discussion</span></div>
+</body></html>
