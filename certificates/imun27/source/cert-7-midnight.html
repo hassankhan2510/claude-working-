@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<style>
+@page{size:1754px 1240px;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:1754px;height:1240px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;position:relative;background:#0B0B0F}
+.bg{position:absolute;inset:0;background:
+  radial-gradient(40% 55% at 8% 0%,rgba(200,16,46,.55),transparent 70%),
+  radial-gradient(40% 50% at 100% 100%,rgba(22,149,90,.32),transparent 70%),
+  radial-gradient(45% 50% at 85% 10%,rgba(11,30,74,.9),transparent 70%)}
+.grid{position:absolute;inset:0;opacity:.07;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:62px 62px;
+  -webkit-mask:radial-gradient(70% 70% at 50% 45%,#000,transparent);mask:radial-gradient(70% 70% at 50% 45%,#000,transparent)}
+.frame{position:absolute;inset:34px;border:1.5px solid rgba(255,255,255,.14);border-radius:28px}
+
+.strip{position:absolute;left:140px;right:140px;top:74px;height:156px;border-radius:26px;background:#fff;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.6);padding:0 70px;display:flex;align-items:center}
+.lbar{flex:1;height:110px;justify-content:center;--sep:#E2DEE4}
+
+.kind{position:absolute;left:0;right:0;top:300px;text-align:center;font-size:22px;font-weight:800;letter-spacing:.44em;padding-left:.44em;color:#FF4D60}
+.pres{position:absolute;left:0;right:0;top:352px;text-align:center;font-size:23px;font-weight:500;color:rgba(255,255,255,.6)}
+.nm{position:absolute;left:150px;right:150px;top:388px;text-align:center}
+.nm h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:156px;line-height:1.08;white-space:nowrap;
+  background:linear-gradient(180deg,#fff 40%,#E6DCE0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rule{position:absolute;left:50%;top:582px;width:120px;margin-left:-60px;height:4px;border-radius:2px;background:#FF2E45;box-shadow:0 0 24px rgba(255,46,69,.8)}
+.body{position:absolute;left:300px;right:300px;top:620px;text-align:center;font-size:25px;line-height:1.62;color:rgba(255,255,255,.72)}
+.body b{color:#fff;font-weight:700}
+.chip{position:absolute;left:0;right:0;top:742px;display:flex;justify-content:center;gap:14px}
+.chip i{font-style:normal;font-size:18px;font-weight:700;padding:11px 24px;border-radius:40px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.chip i.g{border-color:#16955A;background:rgba(22,149,90,.22);color:#7BE3AE}
+
+.sigs{position:absolute;left:170px;right:170px;bottom:100px;display:flex;justify-content:space-between;align-items:flex-end}
+.sig{width:430px;text-align:center}
+.sig .s{height:84px;display:flex;align-items:flex-end;justify-content:center;font-family:'Instrument Serif',serif;font-style:italic;font-size:52px;line-height:1;white-space:nowrap;color:#fff}
+.sig .s.img img{max-height:84px;max-width:330px;filter:invert(1) brightness(2)}
+.sig hr{border:0;height:1.5px;background:rgba(255,255,255,.5);margin-top:10px}
+.sig b{display:block;font-size:21px;font-weight:800;margin-top:13px}
+.sig small{display:block;font-size:16px;font-weight:500;color:rgba(255,255,255,.6);margin-top:2px}
+.mid{position:absolute;left:50%;bottom:92px;transform:translateX(-50%);text-align:center}
+.seal{position:relative;display:inline-block;filter:drop-shadow(0 0 40px rgba(255,46,69,.55))}
+.seal .sm{position:absolute;left:50%;top:50%;width:34%;transform:translate(-50%,-50%)}
+.mid p{font-size:14px;font-weight:600;letter-spacing:.08em;color:rgba(255,255,255,.5);margin-top:12px}
+.mid p b{color:#fff}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div><div class="frame"></div>
+<div class="strip"><div class="lbar" data-logos="cz,imun,p,p,p" data-h="96" data-area="1.4" data-gap="60"></div></div>
+<p class="kind">CERTIFICATE OF <span data-f="kind">PARTICIPATION</span></p>
+<p class="pres">Proudly presented to</p>
+<div class="nm"><h1 data-f="name">Participant Name</h1></div>
+<div class="rule"></div>
+<p class="body">for participating in the online session organised by <b>International Model United Nations Pakistan</b> in partnership with <b>Cohort Zero</b>.</p>
+<div class="chip"><i class="g">IMUN ’27</i><i>Committees Reveal</i><i>19 December 2026</i></div>
+<div class="sigs">
+  <div class="sig"><div class="s" data-sig="sigA">Hassan Khan</div><hr><b>Hassan Khan</b><small>Founder &amp; CEO, Cohort Zero</small></div>
+  <div class="sig"><div class="s" data-sig="sigB">Mohsin Ejaz Chaudhary</div><hr><b>Mohsin Ejaz Chaudhary</b><small>Secretary-General, IMUN ’27</small></div>
+</div>
+<div class="mid"><div class="seal" data-size="180"></div><p>No. <b data-f="no">IMUN27-CR-0000</b></p></div>
+<script src="common.js"></script>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<style>
+@page{size:1754px 1240px;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{width:1754px;height:1240px;overflow:hidden;font-family:Poppins,sans-serif;color:#0B1E4A;position:relative;background:#fff}
+.bg{position:absolute;inset:0;background:
+  radial-gradient(45% 55% at 92% 58%,rgba(11,30,74,.07),transparent 70%),
+  radial-gradient(35% 40% at 0% 100%,rgba(22,149,90,.06),transparent 70%),#fff}
+.globe{position:absolute;right:-250px;top:250px;width:860px;height:860px}
+.top{position:absolute;left:0;right:0;top:0;height:230px;border-bottom:1.5px solid #E7E9F0;background:rgba(255,255,255,.85)}
+.lbar{position:absolute;left:130px;right:130px;top:58px;height:116px;justify-content:center;--sep:#DADDE6}
+.flag{position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(90deg,#C8102E 0 33.3%,#16955A 33.3% 66.6%,#0B1E4A 66.6%)}
+
+.c{position:absolute;left:130px;top:290px;width:1060px}
+.eyb{font-size:17px;font-weight:700;letter-spacing:.3em;color:#16955A}
+.t{font-size:86px;font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:16px;color:#0B1E4A}
+.t span{color:#C8102E}
+.pres{font-size:23px;font-weight:500;color:#6A6F80;margin-top:46px}
+.nm{width:1060px}
+.nm h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:132px;line-height:1.08;white-space:nowrap;color:#0B0B0F}
+.body{font-size:24px;line-height:1.62;color:#3C4256;margin-top:14px;max-width:980px}
+.body b{color:#0B1E4A;font-weight:700}
+
+.sigs{position:absolute;left:130px;bottom:96px;display:flex;gap:80px}
+.sig{width:400px}
+.sig .s{height:80px;display:flex;align-items:flex-end;font-family:'Instrument Serif',serif;font-style:italic;font-size:52px;line-height:1;color:#0B0B0F;white-space:nowrap}
+.sig .s.img img{max-height:80px;max-width:320px}
+.sig hr{border:0;height:1.5px;background:#0B1E4A;margin-top:10px}
+.sig b{display:block;font-size:21px;font-weight:800;margin-top:13px}
+.sig small{display:block;font-size:16px;font-weight:500;color:#6A6F80;margin-top:2px}
+.sealbox{position:absolute;right:250px;bottom:110px;text-align:center}
+.seal{position:relative;display:inline-block;filter:drop-shadow(0 14px 26px rgba(11,30,74,.3))}
+.seal .sm{position:absolute;left:50%;top:50%;width:34%;transform:translate(-50%,-50%)}
+.sealbox p{font-size:14px;font-weight:600;letter-spacing:.08em;color:#8A8FA0;margin-top:12px}
+.sealbox p b{color:#0B1E4A}
+</style></head><body>
+<div class="bg"></div>
+<svg class="globe" viewBox="0 0 860 860" aria-hidden="true">
+  <g transform="rotate(-20 430 430)" fill="none" stroke="#0B1E4A" stroke-opacity=".13" stroke-width="2">
+    <circle cx="430" cy="430" r="380"/>
+    <ellipse cx="430" cy="430" rx="329" ry="380"/><ellipse cx="430" cy="430" rx="190" ry="380"/><line x1="430" y1="50" x2="430" y2="810"/>
+    <line x1="50" y1="430" x2="810" y2="430"/>
+    <line x1="101" y1="240" x2="759" y2="240"/><line x1="101" y1="620" x2="759" y2="620"/>
+    <line x1="240" y1="101" x2="620" y2="101"/><line x1="240" y1="759" x2="620" y2="759"/>
+  </g>
+  <g transform="rotate(-24 430 430)" fill="none">
+    <ellipse cx="430" cy="430" rx="470" ry="130" stroke="#C8102E" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M 430 300 A 470 130 0 0 1 900 430" stroke="#16955A" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="430" cy="300" r="13" fill="#C8102E"/>
+  </g>
+</svg>
+<div class="top"><div class="lbar" data-logos="cz,imun,p,p,p" data-h="100" data-area="1.45" data-gap="64"></div><div class="flag"></div></div>
+
+<div class="c">
+  <p class="eyb">IMUN ’27 · COMMITTEES REVEAL · 19 DECEMBER 2026</p>
+  <h2 class="t">Certificate of <span data-f="kind">Participation</span></h2>
+  <p class="pres">This is to certify that</p>
+  <div class="nm"><h1 data-f="name">Participant Name</h1></div>
+  <p class="body">has participated in the online session organised by <b>International Model United Nations Pakistan</b> in partnership with <b>Cohort Zero</b>.</p>
+</div>
+
+<div class="sigs">
+  <div class="sig"><div class="s" data-sig="sigA">Hassan Khan</div><hr><b>Hassan Khan</b><small>Founder &amp; CEO, Cohort Zero</small></div>
+  <div class="sig"><div class="s" data-sig="sigB">Mohsin Ejaz Chaudhary</div><hr><b>Mohsin Ejaz Chaudhary</b><small>Secretary-General, IMUN ’27</small></div>
+</div>
+<div class="sealbox"><div class="seal" data-size="190" data-bg="#0B1E4A"></div><p>No. <b data-f="no">IMUN27-CR-0000</b></p></div>
+<script src="common.js"></script>
+</body></html>
