@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="medal.css">
+<style>
+.rays{top:-330px}.glow{top:120px}
+.medal{top:200px}
+.c{position:absolute;left:0;right:0;top:632px;text-align:center;font-family:'Instrument Serif',serif;font-style:italic;font-size:62px;line-height:1;color:#FFD9DE}
+.nm{position:absolute;left:60px;right:60px;top:716px;text-align:center}
+.nm h1{font-size:118px;font-weight:900;letter-spacing:-.045em;line-height:1;white-space:nowrap;text-shadow:0 10px 40px rgba(0,0,0,.35)}
+.badge{position:absolute;left:0;right:0;top:900px;display:flex;justify-content:center}
+.badge div{display:flex;align-items:center;gap:18px;padding:18px 36px;border-radius:70px;background:#fff;color:#0B0B0F;box-shadow:0 20px 40px -16px rgba(0,0,0,.6)}
+.badge b{font-size:30px;font-weight:900;letter-spacing:.04em}
+.badge i{font-style:normal;color:#C8102E;font-size:28px}
+.badge span{font-family:'Instrument Serif',serif;font-style:italic;font-size:34px;color:#C8102E}
+.mo{position:absolute;left:100px;right:100px;top:1036px;text-align:center;font-size:24px;font-weight:500;line-height:1.5;color:rgba(255,255,255,.82)}
+</style></head><body>
+<div class="grain"></div><div class="rays"></div><div class="glow"></div>
+<span class="spark" style="left:250px;top:300px;width:10px;height:10px"></span><span class="spark" style="left:820px;top:240px;width:12px;height:12px"></span><span class="spark" style="left:770px;top:480px;width:7px;height:7px"></span>
+<div class="top"><img src="logo-cz-white.png" alt="Cohort Zero"><span class="pill">DECEMBER 2026</span></div>
+<div class="medal" data-size="270"></div>
+<p class="c">Congratulations</p>
+<div class="nm"><h1 id="name">Name Surname</h1></div>
+<div class="badge"><div><i>★</i><b>TOP AMBASSADOR</b><span>of the Month</span></div></div>
+<p class="mo">Recognised for outstanding work in growing Cohort Zero on campus.</p>
+<p class="ft">One of Pakistan’s fastest-growing ecosystems<br>connecting <b>founders, builders, students &amp; industry.</b></p>
+<script>
+const n=new URLSearchParams(location.search).get('name');if(n)document.getElementById('name').textContent=n;
+document.fonts.ready.then(()=>{const h=document.getElementById('name');let fs=118;while(h.scrollWidth>h.clientWidth&&fs>56){fs-=2;h.style.fontSize=fs+'px'}document.body.dataset.ready=1});
+</script>
+<script src="medal.js"></script>
+</body></html>

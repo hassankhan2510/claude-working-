@@ -1,0 +1,15 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;position:relative;
+  background:radial-gradient(70% 50% at 50% 30%,#B00E28 0%,#5A0614 45%,#170306 75%,#0B0B0F 100%)}
+.grain{position:absolute;inset:0;opacity:.06;background:repeating-linear-gradient(135deg,#fff 0 2px,transparent 2px 26px)}
+.rays{position:absolute;left:50%;width:1500px;height:1500px;margin-left:-750px;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.10) 0deg 4deg,transparent 4deg 14deg);
+  -webkit-mask:radial-gradient(closest-side,#000 10%,transparent 70%);mask:radial-gradient(closest-side,#000 10%,transparent 70%)}
+.glow{position:absolute;left:50%;width:640px;height:640px;margin-left:-320px;border-radius:50%;background:radial-gradient(circle,rgba(255,70,90,.55),transparent 65%)}
+.top{position:absolute;left:70px;right:70px;top:62px;display:flex;justify-content:space-between;align-items:center;z-index:3}
+.top img{height:46px;filter:brightness(0) invert(1)}
+.pill{font-size:16px;font-weight:800;letter-spacing:.24em;padding:12px 24px 12px 28px;border-radius:40px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.4)}
+.medal{position:absolute;left:50%;transform:translateX(-50%);z-index:2}
+.spark{position:absolute;border-radius:50%;background:#fff;box-shadow:0 0 22px 6px rgba(255,255,255,.6)}
+.ft{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:17px;font-weight:500;color:rgba(255,255,255,.7);line-height:1.5}
+.ft b{color:#fff;font-weight:700}
