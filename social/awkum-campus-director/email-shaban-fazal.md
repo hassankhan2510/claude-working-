@@ -6,7 +6,7 @@ Congratulations! I'm happy to share that you have been selected as **Campus Dire
 
 We were impressed by your energy and how seriously you think about building things on campus, and we're confident you can make Cohort Zero a real presence at AWKUM.
 
-This role runs for **six months, from January to June 2027**. As Campus Director, you will:
+This voluntary role runs for **six months, from December 2026 to July 2027**. As Campus Director, you will:
 
 - **Build and lead the campus team**, including the core, media and volunteer teams
 - **Plan and run campus events**, such as sessions, workshops, founder talks and meetups
