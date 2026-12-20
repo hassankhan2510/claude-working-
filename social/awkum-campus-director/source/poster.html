@@ -29,7 +29,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 .h{position:absolute;left:64px;top:246px;font-weight:900;line-height:.86;letter-spacing:-.045em}
 .h b{display:block;font-size:158px;color:#0B0B0F}
 .h b+b{color:#C8102E}
-.wel{position:absolute;left:70px;top:842px;font-size:22px;font-weight:500;color:#5A5560;line-height:1.5;width:540px}
+.wel{position:absolute;left:70px;top:842px;font-size:21px;white-space:nowrap;font-weight:500;color:#5A5560;line-height:1.5;width:540px}
 .wel strong{color:#0B0B0F;font-weight:700}
 
 .nm{position:absolute;left:70px;width:560px;top:566px}
@@ -60,7 +60,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 
 <p class="eyb">WELCOME ABOARD</p>
 <div class="h"><b>CAMPUS</b><b>DIRECTOR</b></div>
-<p class="wel">Leading Cohort Zero at <strong>AWKUM</strong> for the next six months.</p>
+<p class="wel">Leading Cohort Zero at <strong>AWKUM</strong> for six months.</p>
 
 <div class="nm"><h1 id="name">Shaban<br><span>Fazal</span></h1><p><i></i>Abdul Wali Khan University, Mardan</p></div>
 
@@ -76,7 +76,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 </div></div>
 <script>
 const q=new URLSearchParams(location.search);
-if(q.get('photo'))document.getElementById('pic').innerHTML=`<img src="${q.get('photo')}" style="object-position:${q.get('pos')||'50% 30%'}">`;
+const ph=q.get('photo')||'shaban.jpg';if(ph)document.getElementById('pic').innerHTML=`<img src="${ph}" style="object-position:${q.get('pos')||'50% 50%'}">`;
 
 </script>
 </body></html>
