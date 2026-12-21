@@ -24,7 +24,8 @@ What we'll get into:
 
 Whether you're a student choosing your path, a professional planning your next move, or a researcher curious about where the field is heading, this session is for you.
 
-Date & time: [add]
+Saturday, 26 December 2026
+8:00 PM (Pakistan time)
 Register: [link]
 
 Know someone who should be in this room? Tag them below.
@@ -51,8 +52,8 @@ Industrial PostDoc, KTH Royal Institute of Technology
 ✅ How quantum connects with AI, HPC and next-gen networks
 ✅ How to start from Pakistan and reach global opportunities
 
-📅 Date: [add]
-⏰ Time: [add]
+📅 Saturday, 26 December 2026
+⏰ 8:00 PM (Pakistan time)
 🔗 Register: [link]
 
 Students, professionals and researchers, this is one you don't want to miss. Share it with your friends and classmates 🔥

@@ -9,3 +9,12 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;p
 .cred div{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.35;font-weight:500}
 .cred div:before{content:"";flex:none;width:4px;height:24px;border-radius:2px;background:#FF2E45;margin-top:1px}
 .cred b{font-weight:700}
+.ft{left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.dt{display:flex;align-items:center;gap:22px}
+.dt b{font-size:84px;font-weight:900;letter-spacing:-.05em;line-height:1}
+.dt div{display:flex;flex-direction:column;gap:4px;padding-left:22px;border-left:3px solid currentColor}
+.dt div span:first-child{font-size:24px;font-weight:800;letter-spacing:.14em}
+.dt div span+span{font-size:20px;font-weight:600;opacity:.75}
+.cta{font-weight:800;font-size:20px;letter-spacing:.1em;padding:22px 38px;border-radius:50px}
+.role{font-size:21px;font-weight:500;line-height:1.4}
+.role b{font-weight:700}
