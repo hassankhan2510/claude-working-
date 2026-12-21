@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="common.css"><script src="bloch.js"></script>
+<style>
+body{background:#fff;color:#0B0B0F}
+.bg{inset:0;background:radial-gradient(50% 40% at 92% 55%,rgba(200,16,46,.14),transparent 70%),radial-gradient(40% 30% at 0% 10%,rgba(200,16,46,.06),transparent 70%)}
+.grid{inset:0;opacity:.6;background-image:linear-gradient(#F1ECEE 1.5px,transparent 1.5px),linear-gradient(90deg,#F1ECEE 1.5px,transparent 1.5px);background-size:60px 60px;-webkit-mask:linear-gradient(180deg,#000,transparent 70%)}
+.top{left:64px;right:64px;top:58px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:46px}
+.pill{background:#0B0B0F;color:#fff}.pill i{background:#FF2E45;box-shadow:0 0 0 5px rgba(255,46,69,.25)}
+.eyb{left:66px;top:172px;font-size:17px;font-weight:800;letter-spacing:.28em;color:#C8102E;display:flex;gap:14px;align-items:center}
+.eyb:before{content:"";width:40px;height:3px;background:#C8102E;border-radius:2px}
+.h1{left:62px;top:205px;font-size:104px;font-weight:900;letter-spacing:-.045em;line-height:1}
+.yr{left:50px;top:296px;font-size:300px;font-weight:900;letter-spacing:-.06em;line-height:1;background:linear-gradient(100deg,#8E0A20,#E0182F 45%,#FF2E45);-webkit-background-clip:text;color:transparent}
+.sub{left:66px;top:592px;width:600px;font-size:37px;font-weight:700;line-height:1.28;letter-spacing:-.01em}
+.sub em{font-style:normal;background:#C8102E;color:#fff;padding:0 14px 3px;border-radius:10px;font-weight:800}
+.hook{left:66px;top:712px;width:500px;font-size:20px;line-height:1.5;color:#5A5560}
+.hook b{color:#0B0B0F}
+.circ{left:600px;top:560px;width:430px;height:430px}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 210deg,#C8102E 0 70%,transparent 70%);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - 11px),#000 calc(100% - 10px))}
+.ring2{position:absolute;inset:-26px;border-radius:50%;border:1.5px dashed rgba(200,16,46,.4)}
+.pic{position:absolute;inset:24px;border-radius:50%;overflow:hidden;background:linear-gradient(160deg,#FFE9EC,#F6C3CA);box-shadow:0 30px 60px -20px rgba(142,10,32,.45)}
+.pic img{position:absolute;left:-6%;top:6%;width:112%}
+.bl{left:815px;top:250px;width:190px;height:190px}
+.stat{left:574px;top:900px;background:#0B0B0F;color:#fff;border-radius:20px;padding:14px 22px;box-shadow:0 20px 40px -14px rgba(0,0,0,.5)}
+.stat b{font-size:40px;font-weight:900;color:#FF2E45;line-height:1;display:block;letter-spacing:-.03em}
+.stat span{font-size:14px;font-weight:600;display:block;margin-top:4px;opacity:.85}
+.sp{left:66px;top:850px;width:500px}
+.sp .k{font-size:14px;font-weight:800;letter-spacing:.3em;color:#C8102E}
+.sp h2{font-size:44px;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:8px 0 16px}
+.cred div{font-size:18px;color:#2B2830}
+.cred div:before{background:#C8102E}
+.sp2{left:610px;top:1005px;width:420px;text-align:center}
+.chips{left:66px;right:60px;top:1112px}
+.chips span{background:#fff;border:1.5px solid #EBD9DC;color:#0B0B0F}
+.chips span:first-child{background:#C8102E;border-color:#C8102E;color:#fff}
+.ft{left:0;right:0;bottom:0;height:130px;background:#0B0B0F;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.ft .w{font-size:15px;font-weight:700;letter-spacing:.2em;color:#FF5A6C}
+.ft .d{font-size:26px;font-weight:800;margin-top:2px}
+.cta{background:#E0182F;color:#fff;font-weight:800;font-size:20px;letter-spacing:.08em;padding:20px 34px;border-radius:50px}
+</style></head><body>
+<div class="abs bg"></div><div class="abs grid"></div>
+<div class="abs top"><img src="logo-cz.png"><div class="pill"><i></i>LIVE SESSION</div></div>
+<div class="abs eyb">ARE YOU READY FOR WHAT’S NEXT?</div>
+<div class="abs h1">The Skills of</div>
+<div class="abs yr">2030</div>
+<div class="abs sub">Next horizons like <em>Quantum</em><br>for Pakistani students</div>
+<div class="abs hook">The jobs of 2030 don’t exist yet. <b>The skills behind them do.</b></div>
+<div class="abs circ"><div class="ring2"></div><div class="ring"></div><div class="pic"><img src="asad-cut.png"></div></div>
+<div class="abs bl" id="bl"></div>
+<div class="abs stat"><b>10+ yrs</b><span>in quantum computing</span></div>
+<div class="abs sp"><div class="k">SPEAKER</div><h2>Dr. Muhammad<br>Asad Ullah</h2>
+<div class="cred"><div><span><b>Senior Researcher</b>, Ericsson · Sweden</span></div><div><span><b>Industrial PostDoc</b>, KTH Royal Institute of Technology</span></div></div></div>
+<div class="abs chips"><span>Quantum Computing</span><span>Hybrid Quantum-Classical</span><span>High-Performance Computing</span><span>NextG Networks</span><span>AI &amp; Optimization</span></div>
+<div class="abs ft"><div><div class="w">FOR STUDENTS · PROFESSIONALS · RESEARCHERS</div><div class="d" data-when>Date &amp; time announced soon</div></div><div class="cta">REGISTER NOW</div></div>
+<script>bloch(document.getElementById('bl'),{c:'rgba(200,16,46,.55)',a:'#C8102E',w:2});fill()</script>
+</body></html>
