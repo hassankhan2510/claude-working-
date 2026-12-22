@@ -26,7 +26,9 @@ Whether you're a student choosing your path, a professional planning your next m
 
 Saturday, 26 December 2026
 8:00 PM (Pakistan time)
-Register: [link]
+
+Register here: https://docs.google.com/forms/d/1SNqdz9z4jm2DOGkuDu6SS40uIeXtQY7XYBc3U8gPstw/viewform
+Join the WhatsApp group for session updates: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 
 Know someone who should be in this room? Tag them below.
 
@@ -54,6 +56,7 @@ Industrial PostDoc, KTH Royal Institute of Technology
 
 📅 Saturday, 26 December 2026
 ⏰ 8:00 PM (Pakistan time)
-🔗 Register: [link]
+📝 *Register:* https://docs.google.com/forms/d/1SNqdz9z4jm2DOGkuDu6SS40uIeXtQY7XYBc3U8gPstw/viewform
+💬 *WhatsApp group for updates:* https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 
 Students, professionals and researchers, this is one you don't want to miss. Share it with your friends and classmates 🔥
