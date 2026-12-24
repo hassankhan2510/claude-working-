@@ -46,3 +46,8 @@ Students, professionals and researchers, this is one you don't want to miss. Sha
 
 Add this credit line at the end of any post that uses the video:
 Music: "Interloper" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+
+## Video credits (add at the end of the post caption)
+
+Music: "Interloper" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0. Voice-over is AI-generated. Background photos: Unsplash.

@@ -1,0 +1,12 @@
+Background photos, all from Unsplash (https://unsplash.com/license: free for commercial use, no attribution required).
+Image CDN ids (https://images.unsplash.com/photo-<id>):
+blackboard 1635070041078-e363dbe005cb
+circuit    1518770660439-4636190af475
+lattice    1639322537228-f710d846310a
+lab        1532094349884-543bc11b234d
+earth      1446776811953-b23d57bd21aa
+plasma     1507413245164-6160d8298b31
+finance    1611974789855-9c2a0a7236a3
+nebula     1462331940025-496dfbfc7564
+chip       1550751827-4bd374c3f58b
+library    1427504494785-3a9ca7044f45 (from reels/public/bg/hook-library.jpg)
