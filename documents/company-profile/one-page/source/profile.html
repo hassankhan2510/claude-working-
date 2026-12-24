@@ -6,7 +6,7 @@
 html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 body{font-family:Inter,Arial,sans-serif;color:#1E1B22;background:#fff}
 .page{width:210mm;height:297mm;position:relative;overflow:hidden}
-.hero{background:#0B0B0F;color:#fff;padding:12mm 14mm 9mm;position:relative;overflow:hidden}
+.hero{background:#0B0B0F;color:#fff;padding:11mm 14mm 7mm;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;right:-40mm;top:-50mm;width:140mm;height:140mm;border-radius:50%;background:radial-gradient(circle,rgba(200,16,46,.55),rgba(200,16,46,0) 65%)}
 .hero .row{display:flex;justify-content:space-between;align-items:center;position:relative}
 .hero img{height:9mm}
@@ -19,13 +19,13 @@ body{font-family:Inter,Arial,sans-serif;color:#1E1B22;background:#fff}
 .stats b{display:block;font-size:24px;font-weight:800;letter-spacing:-.8px}
 .stats b i{font-style:normal;color:#FF4A5E}
 .stats span{font-size:9.5px;color:#A9A2A6;line-height:1.35;display:block;margin-top:.5mm}
-.body{padding:7mm 14mm 0;display:grid;grid-template-columns:1fr 1fr;gap:0 9mm}
+.body{padding:5mm 14mm 0;display:grid;grid-template-columns:1fr 1fr;gap:0 9mm}
 h2{font-size:9px;font-weight:800;letter-spacing:2.4px;color:#C8102E;margin-top:6mm;padding-bottom:2mm;border-bottom:1.5px solid #C8102E}
 .col>h2:first-child{margin-top:0}
 .do{margin-top:2.5mm}
 .do div{font-size:10.5px;line-height:1.45;color:#3A3640;margin-top:1.8mm}
 .do b{color:#141218}
-.ses{display:flex;gap:3mm;align-items:center;margin-top:3mm}
+.ses{display:flex;gap:3mm;align-items:center;margin-top:2.4mm}
 .ph{display:flex;flex:none;width:17mm}
 .ph img{width:10mm;height:10mm;border-radius:50%;object-fit:cover;border:1.5px solid #fff;box-shadow:0 0 0 1px #C8102E}
 .ph img+img{margin-left:-3mm}
@@ -41,14 +41,29 @@ h2{font-size:9px;font-weight:800;letter-spacing:2.4px;color:#C8102E;margin-top:6
 .chips{display:flex;flex-wrap:wrap;gap:1.6mm;margin-top:2.5mm}
 .chips span{font-size:9.5px;font-weight:600;padding:1.2mm 2.8mm;border-radius:9px;border:1px solid #E7C9CE;color:#3E3A44}
 .ground{font-size:10.5px;line-height:1.5;color:#3A3640;margin-top:2.5mm}
-.lead{padding:0 14mm;margin-top:6mm}
+.lead{padding:0 14mm;margin-top:5mm}
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:3.5mm}
 .team div{text-align:center}
-.team img{width:17mm;height:17mm;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #C8102E}
+.team img{width:15mm;height:15mm;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #C8102E}
 .team b{display:block;font-size:11px;font-weight:800;color:#141218;margin-top:2mm}
 .team span{display:block;font-size:9px;color:#6A6570;line-height:1.35;margin-top:.5mm}
 .foot{position:absolute;left:0;right:0;bottom:0;background:#C8102E;color:#fff;padding:4.5mm 14mm;display:flex;justify-content:space-between;align-items:center;font-size:10px;font-weight:600}
 .foot b{font-size:12px;font-weight:800}
+.voices{display:flex;align-items:center;justify-content:center;gap:5mm;padding:4mm 14mm;border-bottom:1px solid #EEE8EA}
+.voices span{white-space:nowrap;font-size:8px;font-weight:700;letter-spacing:2px;color:#8A8590}
+.voices b{white-space:nowrap;font-size:12px;font-weight:900;letter-spacing:2.2px;color:#141218}
+.voices i{width:1.4mm;height:1.4mm;border-radius:50%;background:#C8102E;display:block}
+.wall{padding:0 14mm;margin-top:5mm}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-top:3mm}
+.lg{border:1px solid #EEE8EA;border-radius:2.5mm;height:25mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6mm;padding:2mm}
+.lg .im{height:14mm;display:flex;align-items:center;justify-content:center;gap:2mm}
+.lg img{max-height:14mm;max-width:36mm;object-fit:contain}
+.lg span{font-size:7.5px;font-weight:700;letter-spacing:.9px;color:#C8102E;text-transform:uppercase;text-align:center;line-height:1.25}
+.wm{font-weight:900;color:#141218;letter-spacing:-.5px;font-size:19px}
+.wm.p{letter-spacing:3.5px;font-size:18px}
+.wm.p em{font-style:normal;color:#C8102E}
+.wm.q{font-size:21px;letter-spacing:.5px}
+.wm.q small{display:block;font-size:6.5px;letter-spacing:2.6px;font-weight:700;color:#6A6570;text-align:center;margin-top:.4mm}
 </style></head><body><div class="page">
 <div class="hero">
   <div class="row"><img src="img/lockup-t.png"><div class="tag">COMPANY PROFILE</div></div>
@@ -61,6 +76,7 @@ h2{font-size:9px;font-weight:800;letter-spacing:2.4px;color:#C8102E;margin-top:6
     <div><b>14</b><span>campus leads in our first cohort</span></div>
   </div>
 </div>
+<div class="voices"><span>FEATURED VOICES FROM</span><b>HARVARD</b><i></i><b>MICROSOFT</b><i></i><b>DIPLOMACY</b><i></i><b>GLOBAL STARTUPS</b></div>
 <div class="body">
   <div class="col">
     <h2>WHAT WE DO</h2>
@@ -68,24 +84,29 @@ h2{font-size:9px;font-weight:800;letter-spacing:2.4px;color:#C8102E;margin-top:6
       <div><b>Sessions &amp; events:</b> expert talks and panels with leaders from Pakistan and abroad.</div>
       <div><b>Practical training:</b> hands-on workshops in AI, technology and career skills.</div>
       <div><b>Industry partnerships:</b> real projects, internships and jobs with partner companies.</div>
-      <div><b>Campus network:</b> student leaders bringing Cohort Zero to their universities.</div>
+      <div><b>On the ground:</b> campus presence and on-campus sessions across Pakistan.</div>
     </div>
-    <h2>TOP SESSIONS</h2>
-    <div class="ses"><div class="ph"><img src="img/dania.jpg"><img src="img/sukhmani.jpg"></div><div><div class="t">HARVARD</div><div class="h">What It Takes to Reach Harvard</div><div class="s">Harvard Graduate School of Education speakers · 100+ live</div></div></div>
-    <div class="ses"><div class="ph"><img src="img/saad.jpg"></div><div><div class="t">MICROSOFT</div><div class="h">AI Careers and Building at Global Tech</div><div class="s">Saad Siddique, Enterprise AI Transformation, Microsoft</div></div></div>
-    <div class="ses"><div class="ph"><img src="img/khayyam.jpg"></div><div><div class="t">DIPLOMACY</div><div class="h">The Art of Communication</div><div class="s">Ambassador (Retd.) Khayyam Akbar · 30 years in diplomacy</div></div></div>
-    <div class="ses"><div class="ph"><img src="img/rivar.jpg"></div><div><div class="t">FOUNDER STORY</div><div class="h">From Idea to Investment</div><div class="s">Rivar Maharaj · raised a $60,000+ pre-seed as a student</div></div></div>
+    <div class="chips"><span>NUST</span><span>COMSATS</span><span>NUML</span><span>Air University</span><span>Punjab University</span><span>Sukkur IBA</span><span>+ more</span></div>
   </div>
   <div class="col">
-    <h2>PARTNERS &amp; MOUS</h2>
-    <div class="mou"><b>NexAura<span class="badge">MOU</span></b><span>Strategic AI &amp; industry partner</span></div>
-    <div class="mou"><b>Paranine<span class="badge">MOU</span></b><span>Sovereign AI inference partner</span></div>
-    <div class="mou"><b>Qawex Solutions<span class="badge">MOU</span></b><span>AI product &amp; training partner</span></div>
-    <div class="mou"><b>Mashal<span class="badge">MOU</span></b><span>Human Rights Council of Pakistan</span></div>
-    <div class="collab"><b>Collaborations:</b> Origin (top student projects featured), AU Business Incubation Center, Effec Global Education.</div>
-    <h2>ON THE GROUND</h2>
-    <div class="ground">Campus presence and on-campus sessions at universities across Pakistan, led by our Campus Founders and Regional Leads.</div>
-    <div class="chips"><span>NUST</span><span>COMSATS</span><span>NUML</span><span>Air University</span><span>Punjab University</span><span>Sukkur IBA</span><span>+ more</span></div>
+    <h2>TOP SESSIONS</h2>
+    <div class="ses"><div class="ph"><img src="img/dania.jpg"><img src="img/sukhmani.jpg"></div><div><div class="t">HARVARD</div><div class="h">What It Takes to Reach Harvard</div><div class="s">Harvard Graduate School of Education speakers · 100+ live</div></div></div>
+    <div class="ses"><div class="ph"><img src="img/saad.jpg"></div><div><div class="t">MICROSOFT</div><div class="h">AI Careers and Building at Global Tech</div><div class="s">Saad Siddique, Enterprise AI Transformation</div></div></div>
+    <div class="ses"><div class="ph"><img src="img/khayyam.jpg"></div><div><div class="t">DIPLOMACY</div><div class="h">The Art of Communication</div><div class="s">Ambassador (Retd.) Khayyam Akbar · 30 years in diplomacy</div></div></div>
+    <div class="ses"><div class="ph"><img src="img/rivar.jpg"></div><div><div class="t">FOUNDER STORY</div><div class="h">From Idea to Investment</div><div class="s">Rivar Maharaj · $60,000+ pre-seed raised as a student</div></div></div>
+  </div>
+</div>
+<div class="wall">
+  <h2>PARTNERS &amp; COLLABORATIONS</h2>
+  <div class="logos">
+    <div class="lg"><div class="im"><img src="img/logo-nexaura.png" style="max-height:8mm"></div><span>Strategic AI Partner</span></div>
+    <div class="lg"><div class="im"><div class="wm p">PARA<em>NINE</em></div></div><span>AI Inference Partner</span></div>
+    <div class="lg"><div class="im"><div class="wm q">QAWEX<small>SOLUTIONS</small></div></div><span>AI Product Partner</span></div>
+    <div class="lg"><div class="im"><img src="img/logo-mashal.png"><img src="img/logo-hrc.png"></div><span>Youth &amp; Advocacy Partner</span></div>
+    <div class="lg"><div class="im"><img src="img/logo-imun.png"></div><span>Official Ecosystem Partner · IMUN’27</span></div>
+    <div class="lg"><div class="im"><img src="img/logo-nutech.png"></div><span>Media Partner · Impact Innovators Cup</span></div>
+    <div class="lg"><div class="im"><img src="img/logo-aubic.png" style="max-height:11mm;max-width:38mm"></div><span>AU Business Incubation Center</span></div>
+    <div class="lg"><div class="im"><img src="img/logo-origin.png"></div><span>Startup Showcase Partner</span></div>
   </div>
 </div>
 <div class="lead">
