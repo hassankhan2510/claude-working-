@@ -41,3 +41,8 @@ Industrial PostDoc, KTH Royal Institute of Technology
 💬 *WhatsApp group for updates:* https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 
 Students, professionals and researchers, this is one you don't want to miss. Share it with your friends and classmates 🔥
+
+## Teaser video (skills-of-2030-teaser.mp4)
+
+Add this credit line at the end of any post that uses the video:
+Music: "Interloper" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
