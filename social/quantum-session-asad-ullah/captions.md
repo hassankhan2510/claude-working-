@@ -46,8 +46,3 @@ Students, professionals and researchers, this is one you don't want to miss. Sha
 
 Add this credit line at the end of any post that uses the video:
 Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
-
-
-## Video credits (add at the end of the post caption)
-
-Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.
