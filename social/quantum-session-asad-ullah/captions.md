@@ -48,20 +48,22 @@ Add this credit line at the end of any post that uses the video:
 Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
 
 
-## LinkedIn caption for the corrected teaser video
+## LinkedIn caption for the founder-style teaser video
 
-The jobs of 2030 don't exist yet. The skills do.
+The next wave of computing has a name: Quantum.
 
-Quantum computing is one of the most talked-about and most misunderstood fields in tech. It won't make every computer faster. For specific problems, like simulating molecules and materials, it could change what's possible.
+Tech leaders and governments around the world are investing in it. The world will need people who understand it. Will Pakistan be ready?
 
-Join Dr. Muhammad Asad Ullah, Senior Researcher at Ericsson Sweden and PostDoc at KTH Royal Institute of Technology, for an honest look at where quantum really stands and the skills that will matter.
+So we brought the conversation home.
+
+Join Dr. Muhammad Asad Ullah, Senior Researcher at Ericsson Sweden and PostDoc at KTH Royal Institute of Technology, live with Cohort Zero.
 
 The Skills of 2030: Next Horizons like Quantum for Pakistani Students
 📅 Saturday, 26 December 2026
 🕗 8:00 PM PKT
 
 Register: https://docs.google.com/forms/d/1SNqdz9z4jm2DOGkuDu6SS40uIeXtQY7XYBc3U8gPstw/viewform
-WhatsApp group for updates: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
+WhatsApp group: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 
 #CohortZero #QuantumComputing #FutureSkills #Pakistan
 
