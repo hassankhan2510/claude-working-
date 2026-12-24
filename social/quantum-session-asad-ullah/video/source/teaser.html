@@ -88,6 +88,10 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 #pk3 b{color:#FF4A5E;font-weight:800}
 #t7{left:90px;top:1222px;display:flex;align-items:center;gap:14px;font-size:26px;font-weight:700;color:#fff;letter-spacing:.01em}
 #t7 svg{width:42px;height:28px;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.big{left:90px;top:380px;width:900px;font-size:72px;font-weight:800;letter-spacing:-.04em;line-height:1.08}
+.big b{color:#FF4A5E;font-weight:850}
+.sub{left:90px;top:760px;width:900px;font-size:38px;font-weight:600;line-height:1.3;color:rgba(255,255,255,.9)}
+#m3r{left:90px;top:620px;font-size:84px;font-weight:900;letter-spacing:-.05em;color:#FF2E45}
 </style></head><body>
 <div class="bgi" id="g-blackboard"><img src="bg/blackboard.jpg"></div>
 <div class="bgi" id="g-circuit"><img src="bg/circuit.jpg"></div>
@@ -110,32 +114,18 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 <div class="a k" id="s1k">Cohort Zero presents</div>
 <div class="a serif" id="q"></div>
 <div class="a" id="qw">QUANTUM</div>
-<div class="a" id="att"><b>Cohort Zero</b> brings you the science, not the hype.</div>
+<div class="a" id="att">And <b>Cohort Zero</b> is bringing it to you.</div>
 <div class="a" id="flash"></div>
 
 <!-- S2 -->
-<div class="a" id="s2a">A classical bit is</div>
-<div class="a" id="bits"><div id="b0">0</div><span>or</span><div id="b1">1</div></div>
-<div class="a" id="s2b">A qubit is a<br>superposition</div>
-<div class="a serif" id="s2c">of 0 and 1.</div>
-<div class="a" id="s2d">Measure it, and you get just one.</div>
-<canvas class="a" id="bloch" width="880" height="880" style="width:440px;height:440px"></canvas>
-
-<!-- S3 -->
-<div class="a" id="s3a">Each qubit added <b>doubles</b> the numbers needed to describe the state.</div>
-<div class="a" id="cn"><b id="n">1</b>QUBITS</div>
-<div class="a" id="st">2</div>
-<div class="a" id="stl">amplitudes to describe 50 qubits</div>
-<div class="a" id="s3c">But it does <b>not</b> try every answer at once. Algorithms use <b>interference</b> to cancel out wrong answers.</div>
-<div class="a" id="bar"><i id="bari"></i></div>
-
-<!-- S4 -->
-<div class="a k" id="w0" style="top:240px">Where it could matter</div>
-<div class="a w4" id="w1" style="top:300px">Simulating molecules.</div>
-<div class="a w4" id="w2" style="top:400px">Designing new materials.</div>
-<div class="a w4" id="w3" style="top:500px">Breaking RSA encryption.</div>
-<div class="a w4" id="w4" style="top:600px">Most other problems? <span style="color:#FF4A5E">Unproven.</span></div>
-<div class="a serif" id="s4l">Not faster at everything. Powerful for <em>specific problems</em>, and the future needs people who know which.</div>
+<div class="a k" id="m1k" style="top:330px;left:90px">Why it matters</div>
+<div class="a big" id="m1">Tech leaders and governments around the world are investing in <b>quantum computing.</b></div>
+<div class="a k" id="m2k" style="top:330px;left:90px">What it is</div>
+<div class="a big" id="m2">A new kind of computer, built for problems even today’s <b>supercomputers</b> struggle with.</div>
+<div class="a sub" id="m2s">Like understanding molecules and designing new materials.</div>
+<div class="a big" id="m3">The world will need people who <b>understand it.</b></div>
+<div class="a" id="m3r">Will Pakistan be ready?</div>
+<canvas id="bloch" width="880" height="880" style="display:none"></canvas>
 
 <!-- S5 -->
 <div class="a serif" id="s5a">Yet this conversation rarely reaches Pakistani students.</div>
@@ -169,7 +159,7 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 <canvas class="a" id="grain" width="590" height="725" style="width:1180px;height:1450px"></canvas>
 <div class="a" id="prog"></div>
 <script>
-const W=1080,H=1350,T=45.5;
+const W=1080,H=1350,T=44;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ss=x=>{x=cl(x);return x*x*(3-2*x)};
@@ -207,11 +197,11 @@ function drawBloch(t){const c=bc,S=2,cx=220*S,cy=220*S,r=170*S;c.clearRect(0,0,8
   c.fillStyle='#FF2E45';c.shadowColor='#FF2E45';c.shadowBlur=30*S;c.beginPath();c.arc(x,y,11*S,0,7);c.fill();c.shadowBlur=0;
   c.fillStyle='#fff';c.beginPath();c.arc(cx,cy,5*S,0,7);c.fill()}
 // quote words
-const QW=['Everyone','is','talking','about'];
+const QW=['The','next','wave','of','computing:'];
 $('q').innerHTML=QW.map(w=>w[0]==='*'?`<span><em>${w.slice(1)}</em></span>`:`<span>${w}</span>`).join('');
 const qs=[...$('q').children];
 function fmt(n){return BigInt(2)**BigInt(n)}
-const BG=[['plasma',0,6.3,.9],['circuit',5.9,8.6,.9],['lattice',8.2,11.8,.9],['chip',11.4,17.3,.85],['lab',16.95,17.95,.95],['lattice',17.55,18.45,.9],['chip',18.05,18.95,.9],['earth',18.55,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
+const BG=[['plasma',0,6.3,.9],['circuit',5.9,11.8,.85],['lab',11.4,17.3,.9],['earth',16.9,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
 function bgs(t){const best={};BG.forEach(([n,a,b,m],i)=>{const fa=ss((t-a)/.45),fb=1-ss((t-(b-.45))/.45);const o=m*fa*fb;if(!best[n]||o>best[n].o)best[n]={o,a,b}});
   for(const n in best){const e=$('g-'+n),{o,a,b}=best[n];e.style.opacity=o;const p=cl((t-a)/Math.max(1,(Math.min(b,T)-a)));e.firstChild.style.transform=`scale(${1.08+.1*p}) translate(${-12*p}px,${-8*p}px)`}}
 // waving Pakistan flag
@@ -223,9 +213,9 @@ function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1100,x0=-1
  for(let x=0;x<fw;x+=sl){const k=x/fw;const dy=26*Math.sin(x*.009-t*3.2)*(.3+k)+10*Math.sin(x*.021-t*4.1)*k;
   c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
   const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
-const QT=Array.from({length:4},(_,i)=>.55+i*.3);
+const QT=Array.from({length:5},(_,i)=>.55+i*.25);
 function render(T0,f){
-  const t=T0<16.4?T0:(T0<17.9?16.4:T0-1.5);
+  const t=T0;
   bgs(t);drawBG(T0);drawGrain(f||Math.round(T0*30));
   $('prog').style.width=(T0/T*100)+'%';
   $('glow').style.opacity=.7+.3*Math.sin(t*.8);
@@ -236,21 +226,12 @@ function render(T0,f){
    $('flash').style.opacity=t>2.1?.35*Math.exp(-(t-2.1)*6):0;}
   const q=$('q');q.style.opacity=t<6?1-ss((t-5.55)/.45):0;q.style.transform=`translateY(${-20*ss((t-5.55)/.45)}px)`;
   qs.forEach((s,i)=>{const p=prog(t,QT[i]-.1,.45);s.style.opacity=p;s.style.filter=p<1?`blur(${8*(1-p)}px)`:'none';s.style.transform=`translateY(${14*(1-p)}px)`});
-  // S2 6-11.5
-  vis('s2a',t,6.1,11.5);vis('bits',t,6.45,11.5,{dy:20});
-  const fl=t>6.7&&t<8.4?Math.floor((t-6.7)/.28)%2:-1;
-  $('b0').style.background=fl===0?'#fff':'rgba(10,10,14,.35)';$('b0').style.color=fl===0?'#0A0A0E':'#fff';
-  $('b1').style.background=fl===1?'#fff':'rgba(10,10,14,.35)';$('b1').style.color=fl===1?'#0A0A0E':'#fff';
-  vis('s2b',t,8.1,11.5);vis('s2c',t,8.6,11.5,{sc:.08});vis('s2d',t,9.4,11.5);
-  const ba=vis('bloch',t,8.1,11.5,{dy:0,sc:.15,blur:0});if(ba>0)drawBloch(t);
-  // S3 11.5-17
-  vis('s3a',t,11.6,17);vis('cn',t,12.3,17);vis('st',t,12.3,17);vis('stl',t,12.6,17);vis('s3c',t,14.3,17);vis('bar',t,12.3,17,{dy:0,blur:0});
-  const n=Math.max(1,Math.round(1+49*ss((t-12.5)/2.9)));$('n').textContent=n;$('st').textContent=fmt(n).toLocaleString('en-US');$('bari').style.width=(n/50*100)+'%';
-  $('cn').lastChild.textContent=n===1?'QUBIT':'QUBITS';
-  // S4 17-22
-  vis('w0',t,17.0,22);const WT=[17.1,17.6,18.1,18.6];
-  ['w1','w2','w3','w4'].forEach((id,i)=>{vis(id,t,WT[i]-.1,22,{dy:40});$(id).style.color=(i<3&&t>WT[i+1]-.1)?'rgba(255,255,255,.55)':'#fff'});
-  vis('s4l',t,19.3,22);
+  // M1 6-11.5
+  vis('m1k',t,6.1,11.5);vis('m1',t,6.3,11.5);
+  // M2 11.5-17
+  vis('m2k',t,11.6,17);vis('m2',t,11.8,17);vis('m2s',t,13.6,17);
+  // M3 17-22
+  vis('m3',t,17.1,22);vis('m3r',t,18.9,22,{sc:.12,dy:0});
   // S5 22-26
   vis('s5a',t,22.1,26);vis('s5b',t,23.3,26,{sc:.12,dy:0});
   const uu=$('s5u');const up=eo((t-23.9)/.5);uu.style.width=($('s5b').offsetWidth*up)+'px';uu.style.opacity=t<26?1-ss((t-25.55)/.45):0;if(t<23.9)uu.style.width='0';
