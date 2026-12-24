@@ -45,9 +45,9 @@ Students, professionals and researchers, this is one you don't want to miss. Sha
 ## Teaser video (skills-of-2030-teaser.mp4)
 
 Add this credit line at the end of any post that uses the video:
-Music: "Interloper" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
 
 
 ## Video credits (add at the end of the post caption)
 
-Music: "Interloper" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0. Voice-over is AI-generated. Background photos: Unsplash.
+Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0.
