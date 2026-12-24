@@ -34,8 +34,9 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 #bits{left:90px;top:400px;display:flex;gap:28px;align-items:center}
 #bits div{width:170px;height:170px;border-radius:28px;border:2px solid rgba(255,255,255,.45);background:rgba(10,10,14,.35);display:flex;align-items:center;justify-content:center;font-size:120px;font-weight:800}
 #bits span{font-size:44px;color:rgba(255,255,255,.75);font-weight:600}
-#s2b{left:90px;top:680px;font-size:60px;font-weight:700;letter-spacing:-.03em}
-#s2c{left:90px;top:760px;font-size:84px;color:#FF4A5E;font-weight:850;letter-spacing:-.04em}
+#s2b{left:90px;top:640px;font-size:54px;font-weight:700;letter-spacing:-.03em;line-height:1.08}
+#s2d{left:90px;top:900px;width:520px;font-size:32px;font-weight:600;color:rgba(255,255,255,.88)}
+#s2c{left:90px;top:770px;font-size:84px;color:#FF4A5E;font-weight:850;letter-spacing:-.04em}
 #bloch{left:610px;top:560px;width:440px;height:440px}
 /* S3 */
 #s3a{left:90px;top:300px;width:900px;font-size:58px;font-weight:700;letter-spacing:-.03em;line-height:1.12}
@@ -44,11 +45,14 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 #cn b{font-size:120px;color:#fff;font-weight:800;letter-spacing:-.04em;display:block;line-height:1;margin:8px 0 6px}
 #st{left:90px;top:800px;font-size:66px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:#FF4A5E;white-space:nowrap}
 #stl{left:90px;top:885px;font-size:32px;color:rgba(255,255,255,.85);font-weight:500}
+#s3c{left:90px;top:1010px;width:900px;font-size:34px;font-weight:600;line-height:1.3;color:#fff}
+#s3c b{color:#FF4A5E}
 #bar{left:90px;top:950px;width:900px;height:8px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden}
 #bar i{display:block;height:100%;background:linear-gradient(90deg,#8E0A20,#FF2E45);width:0}
 /* S4 */
-.w4{left:90px;font-size:84px;font-weight:800;letter-spacing:-.035em}
-#s4l{left:90px;top:860px;width:900px;font-size:54px;line-height:1.18}
+.w4{left:90px;font-size:58px;font-weight:800;letter-spacing:-.035em}
+#w0{left:90px;font-size:22px}
+#s4l{left:90px;top:860px;width:900px;font-size:50px;line-height:1.2}
 #s4l em{color:#FF4A5E;font-style:normal;font-weight:850}
 /* S5 */
 #s5a{left:90px;top:390px;width:900px;font-size:70px;line-height:1.14}
@@ -106,29 +110,32 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 <div class="a k" id="s1k">Cohort Zero presents</div>
 <div class="a serif" id="q"></div>
 <div class="a" id="qw">QUANTUM</div>
-<div class="a" id="att">And <b>Cohort Zero</b> is bringing it to you.</div>
+<div class="a" id="att"><b>Cohort Zero</b> brings you the science, not the hype.</div>
 <div class="a" id="flash"></div>
 
 <!-- S2 -->
 <div class="a" id="s2a">A classical bit is</div>
 <div class="a" id="bits"><div id="b0">0</div><span>or</span><div id="b1">1</div></div>
-<div class="a" id="s2b">A qubit can be</div>
-<div class="a serif" id="s2c">both, at once.</div>
+<div class="a" id="s2b">A qubit is a<br>superposition</div>
+<div class="a serif" id="s2c">of 0 and 1.</div>
+<div class="a" id="s2d">Measure it, and you get just one.</div>
 <canvas class="a" id="bloch" width="880" height="880" style="width:440px;height:440px"></canvas>
 
 <!-- S3 -->
-<div class="a" id="s3a">Every qubit you add <b>doubles</b> what a computer can explore.</div>
+<div class="a" id="s3a">Each qubit added <b>doubles</b> the numbers needed to describe the state.</div>
 <div class="a" id="cn"><b id="n">1</b>QUBITS</div>
 <div class="a" id="st">2</div>
-<div class="a" id="stl">possible states, held in superposition</div>
+<div class="a" id="stl">amplitudes to describe 50 qubits</div>
+<div class="a" id="s3c">But it does <b>not</b> try every answer at once. Algorithms use <b>interference</b> to cancel out wrong answers.</div>
 <div class="a" id="bar"><i id="bari"></i></div>
 
 <!-- S4 -->
-<div class="a w4" id="w1" style="top:300px">New medicines.</div>
-<div class="a w4" id="w2" style="top:410px">Climate models.</div>
-<div class="a w4" id="w3" style="top:520px">Secure networks.</div>
-<div class="a w4" id="w4" style="top:630px">Smarter finance.</div>
-<div class="a serif" id="s4l">The problems of 2030 will be solved by people who <em>understand this.</em></div>
+<div class="a k" id="w0" style="top:240px">Where it could matter</div>
+<div class="a w4" id="w1" style="top:300px">Simulating molecules.</div>
+<div class="a w4" id="w2" style="top:400px">Designing new materials.</div>
+<div class="a w4" id="w3" style="top:500px">Breaking RSA encryption.</div>
+<div class="a w4" id="w4" style="top:600px">Most other problems? <span style="color:#FF4A5E">Unproven.</span></div>
+<div class="a serif" id="s4l">Not faster at everything. Powerful for <em>specific problems</em>, and the future needs people who know which.</div>
 
 <!-- S5 -->
 <div class="a serif" id="s5a">Yet this conversation rarely reaches Pakistani students.</div>
@@ -162,7 +169,7 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 <canvas class="a" id="grain" width="590" height="725" style="width:1180px;height:1450px"></canvas>
 <div class="a" id="prog"></div>
 <script>
-const W=1080,H=1350,T=44;
+const W=1080,H=1350,T=45.5;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ss=x=>{x=cl(x);return x*x*(3-2*x)};
@@ -200,11 +207,11 @@ function drawBloch(t){const c=bc,S=2,cx=220*S,cy=220*S,r=170*S;c.clearRect(0,0,8
   c.fillStyle='#FF2E45';c.shadowColor='#FF2E45';c.shadowBlur=30*S;c.beginPath();c.arc(x,y,11*S,0,7);c.fill();c.shadowBlur=0;
   c.fillStyle='#fff';c.beginPath();c.arc(cx,cy,5*S,0,7);c.fill()}
 // quote words
-const QW=['The','next','big','thing','in','tech','is','here.'];
+const QW=['Everyone','is','talking','about'];
 $('q').innerHTML=QW.map(w=>w[0]==='*'?`<span><em>${w.slice(1)}</em></span>`:`<span>${w}</span>`).join('');
 const qs=[...$('q').children];
 function fmt(n){return BigInt(2)**BigInt(n)}
-const BG=[['plasma',0,6.3,.9],['circuit',5.9,8.6,.9],['lattice',8.2,11.8,.9],['chip',11.4,17.3,.85],['lab',16.95,17.95,.95],['earth',17.55,18.45,.95],['plasma',18.05,18.95,.95],['finance',18.55,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
+const BG=[['plasma',0,6.3,.9],['circuit',5.9,8.6,.9],['lattice',8.2,11.8,.9],['chip',11.4,17.3,.85],['lab',16.95,17.95,.95],['lattice',17.55,18.45,.9],['chip',18.05,18.95,.9],['earth',18.55,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
 function bgs(t){const best={};BG.forEach(([n,a,b,m],i)=>{const fa=ss((t-a)/.45),fb=1-ss((t-(b-.45))/.45);const o=m*fa*fb;if(!best[n]||o>best[n].o)best[n]={o,a,b}});
   for(const n in best){const e=$('g-'+n),{o,a,b}=best[n];e.style.opacity=o;const p=cl((t-a)/Math.max(1,(Math.min(b,T)-a)));e.firstChild.style.transform=`scale(${1.08+.1*p}) translate(${-12*p}px,${-8*p}px)`}}
 // waving Pakistan flag
@@ -216,10 +223,11 @@ function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1100,x0=-1
  for(let x=0;x<fw;x+=sl){const k=x/fw;const dy=26*Math.sin(x*.009-t*3.2)*(.3+k)+10*Math.sin(x*.021-t*4.1)*k;
   c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
   const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
-const QT=Array.from({length:8},(_,i)=>.55+i*.16);
-function render(t,f){
-  bgs(t);drawBG(t);drawGrain(f||Math.round(t*30));
-  $('prog').style.width=(t/T*100)+'%';
+const QT=Array.from({length:4},(_,i)=>.55+i*.3);
+function render(T0,f){
+  const t=T0<16.4?T0:(T0<17.9?16.4:T0-1.5);
+  bgs(t);drawBG(T0);drawGrain(f||Math.round(T0*30));
+  $('prog').style.width=(T0/T*100)+'%';
   $('glow').style.opacity=.7+.3*Math.sin(t*.8);
   vis('logo',t,.2,99,{dy:0,blur:0});vis('tag',t,.4,99,{dy:0,blur:0});
   // S1 0-6
@@ -233,14 +241,14 @@ function render(t,f){
   const fl=t>6.7&&t<8.4?Math.floor((t-6.7)/.28)%2:-1;
   $('b0').style.background=fl===0?'#fff':'rgba(10,10,14,.35)';$('b0').style.color=fl===0?'#0A0A0E':'#fff';
   $('b1').style.background=fl===1?'#fff':'rgba(10,10,14,.35)';$('b1').style.color=fl===1?'#0A0A0E':'#fff';
-  vis('s2b',t,8.3,11.5);vis('s2c',t,8.8,11.5,{sc:.08});
+  vis('s2b',t,8.1,11.5);vis('s2c',t,8.6,11.5,{sc:.08});vis('s2d',t,9.4,11.5);
   const ba=vis('bloch',t,8.1,11.5,{dy:0,sc:.15,blur:0});if(ba>0)drawBloch(t);
   // S3 11.5-17
-  vis('s3a',t,11.6,17);vis('cn',t,12.3,17);vis('st',t,12.3,17);vis('stl',t,12.6,17);vis('bar',t,12.3,17,{dy:0,blur:0});
+  vis('s3a',t,11.6,17);vis('cn',t,12.3,17);vis('st',t,12.3,17);vis('stl',t,12.6,17);vis('s3c',t,14.3,17);vis('bar',t,12.3,17,{dy:0,blur:0});
   const n=Math.max(1,Math.round(1+49*ss((t-12.5)/2.9)));$('n').textContent=n;$('st').textContent=fmt(n).toLocaleString('en-US');$('bari').style.width=(n/50*100)+'%';
   $('cn').lastChild.textContent=n===1?'QUBIT':'QUBITS';
   // S4 17-22
-  const WT=[17.1,17.6,18.1,18.6];
+  vis('w0',t,17.0,22);const WT=[17.1,17.6,18.1,18.6];
   ['w1','w2','w3','w4'].forEach((id,i)=>{vis(id,t,WT[i]-.1,22,{dy:40});$(id).style.color=(i<3&&t>WT[i+1]-.1)?'rgba(255,255,255,.55)':'#fff'});
   vis('s4l',t,19.3,22);
   // S5 22-26

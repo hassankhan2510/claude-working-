@@ -1,6 +1,6 @@
 // node capture.js <out.mp4> <music.mp3>
 const {chromium}=require('playwright');const path=require('path');const {spawn}=require('child_process');
-(async()=>{const [out,music]=process.argv.slice(2);const FPS=30,T=+(process.env.T||44),N=Math.round(FPS*T);
+(async()=>{const [out,music]=process.argv.slice(2);const FPS=30,T=+(process.env.T||45.5),N=Math.round(FPS*T);
 const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
 await p.goto('file://'+path.resolve(__dirname,'teaser.html'));await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);
 const ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate',String(FPS),'-i','-','-ss','0','-i',music,

@@ -1,33 +1,33 @@
-# Voice-over script (English): The Skills of 2030 (44 sec video)
+# Voice-over script (English): The Skills of 2030 (45 sec video, corrected)
 
-Tone: confident, energetic, like a movie trailer. Not shouting.
+Tone: confident and energetic, but calm and credible. Not shouting.
 Pause briefly at each "/". Times show which scene each line plays over.
 
-**0:00 to 0:06** (Cohort Zero presents: QUANTUM)
-Cohort Zero presents... / the next big thing in tech. / QUANTUM. / And we're bringing it to you.
+**0:00 to 0:06** (Everyone is talking about QUANTUM)
+Everyone is talking about quantum computing. / Few explain what it really is. / Cohort Zero brings you the science, not the hype.
 
 **0:06 to 0:11** (0 or 1, qubit)
-A normal computer thinks in zeros or ones. / But a qubit? / It can be both. At once.
+A classical bit is either zero or one. / A qubit is a superposition of zero and one. / Measure it, and you get just one.
 
-**0:11 to 0:17** (qubit counter)
-Every qubit you add doubles the power. / Just fifty qubits... / over a quadrillion possibilities.
+**0:11 to 0:18** (qubit counter)
+Each qubit added doubles the numbers needed to describe the state. / Fifty qubits need over a quadrillion of them. / But a quantum computer does not try every answer at once. / Good algorithms use interference to cancel out wrong answers.
 
-**0:17 to 0:22** (medicines, climate, networks, finance)
-New medicines. / Climate models. / Secure networks. / Smarter finance. / The problems of 2030 will be solved by people who understand this.
+**0:18 to 0:23** (where it could matter)
+Where could it matter? / Simulating molecules. / Designing new materials. / Breaking today's encryption. / Most other problems? Still unproven. / It's not faster at everything, and the future needs people who know the difference.
 
-**0:22 to 0:26** (Not even at the top)
+**0:23 to 0:27** (Not even at the top)
 Yet this conversation rarely reaches Pakistani students. / Not even at the top.
 
-**0:26 to 0:31** (Pakistan flag)
+**0:27 to 0:33** (Pakistan flag)
 Pakistan's deep-tech future won't be imported. / It will be built here. / And Cohort Zero is building the generation that will lead it.
 
-**0:31 to 0:37** (Dr. Asad Ullah)
+**0:33 to 0:38** (Dr. Asad Ullah)
 So we brought it home. / Dr. Muhammad Asad Ullah. / Senior Researcher at Ericsson, Sweden. / Over ten years in quantum computing.
 
-**0:37 to 0:44** (title and date)
-The Skills of 2030. / Saturday, December 26th, 8 PM Pakistan time. / Register now. / Cohort Zero. Building Pakistan's next deep-tech generation.
+**0:38 to 0:45** (title and date)
+The Skills of 2030. / Saturday, December 26th, 8 PM Pakistan time. / Register now.
 
 ## Recording notes
 - Record in a quiet room. A phone voice memo is fine.
 - Leave 1 second of silence before starting.
-- If the read runs a little longer than 44 seconds, that is fine: the video can be re-timed to the voice.
+- If the read runs a little longer than 45 seconds, that is fine: the video can be re-timed to the voice.

@@ -46,3 +46,23 @@ Students, professionals and researchers, this is one you don't want to miss. Sha
 
 Add this credit line at the end of any post that uses the video:
 Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+
+## LinkedIn caption for the corrected teaser video
+
+The jobs of 2030 don't exist yet. The skills do.
+
+Quantum computing is one of the most talked-about and most misunderstood fields in tech. It won't make every computer faster. For specific problems, like simulating molecules and materials, it could change what's possible.
+
+Join Dr. Muhammad Asad Ullah, Senior Researcher at Ericsson Sweden and PostDoc at KTH Royal Institute of Technology, for an honest look at where quantum really stands and the skills that will matter.
+
+The Skills of 2030: Next Horizons like Quantum for Pakistani Students
+📅 Saturday, 26 December 2026
+🕗 8:00 PM PKT
+
+Register: https://docs.google.com/forms/d/1SNqdz9z4jm2DOGkuDu6SS40uIeXtQY7XYBc3U8gPstw/viewform
+WhatsApp group for updates: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
+
+#CohortZero #QuantumComputing #FutureSkills #Pakistan
+
+Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
