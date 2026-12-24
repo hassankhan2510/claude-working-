@@ -1,0 +1,20 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;position:relative}
+.abs{position:absolute}
+.pill{font-size:15px;font-weight:800;letter-spacing:.24em;padding:12px 24px 12px 28px;border-radius:40px;display:flex;align-items:center;gap:12px}
+.pill i{width:10px;height:10px;border-radius:50%;background:currentColor;box-shadow:0 0 0 5px rgba(255,255,255,.18)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{font-size:16px;font-weight:600;padding:9px 18px;border-radius:30px;white-space:nowrap}
+.cred{display:flex;flex-direction:column;gap:12px}
+.cred div{display:flex;gap:14px;align-items:flex-start;font-size:19px;line-height:1.35;font-weight:500}
+.cred div:before{content:"";flex:none;width:4px;height:24px;border-radius:2px;background:#FF2E45;margin-top:1px}
+.cred b{font-weight:700}
+.ft{left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.dt{display:flex;align-items:center;gap:22px}
+.dt b{font-size:84px;font-weight:900;letter-spacing:-.05em;line-height:1}
+.dt div{display:flex;flex-direction:column;gap:4px;padding-left:22px;border-left:3px solid currentColor}
+.dt div span:first-child{font-size:24px;font-weight:800;letter-spacing:.14em}
+.dt div span+span{font-size:20px;font-weight:600;opacity:.75}
+.cta{font-weight:800;font-size:20px;letter-spacing:.1em;padding:22px 38px;border-radius:50px}
+.role{font-size:21px;font-weight:500;line-height:1.4}
+.role b{font-weight:700}
