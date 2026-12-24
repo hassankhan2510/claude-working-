@@ -5,7 +5,7 @@ Pause briefly at each "/". Times show which scene each line plays over.
 
 | Time | Scene on screen | Voice-over |
 |---|---|---|
-| 0:00 to 0:06 | Feynman quote | 1981 mein Nobel laureate Richard Feynman ne kaha tha: / nature ko samajhna hai, to computer bhi quantum chahiye. |
+| 0:00 to 0:06 | Cohort Zero presents: QUANTUM | Cohort Zero presents... / tech ki duniya ka next big thing aa chuka hai. / QUANTUM! / Aur Cohort Zero isay aap tak la raha hai. |
 | 0:06 to 0:11 | 0 or 1, qubit | Aaj ka computer sirf zero ya one mein sochta hai. / Lekin ek qubit? / Dono. Ek saath. |
 | 0:11 to 0:17 | Qubit counter | Har naya qubit computer ki power double kar deta hai. / Sirf pachaas qubits, / aur ek quadrillion se zyada possibilities. |
 | 0:17 to 0:22 | Medicines, climate, networks, finance | Nayi medicines. / Climate models. / Secure networks. / Smart finance. / 2030 ke masle wahi solve karenge jo yeh samajhte hain. |

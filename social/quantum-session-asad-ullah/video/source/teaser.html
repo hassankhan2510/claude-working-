@@ -21,11 +21,14 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 #tag i{width:9px;height:9px;border-radius:50%;background:#FF2E45;box-shadow:0 0 12px #FF2E45}
 #prog{left:0;bottom:0;height:5px;background:#C8102E}
 /* S1 */
-#s1k{left:90px;top:330px;font-size:24px}
-#q{left:90px;top:420px;width:910px;font-size:72px;line-height:1.14;letter-spacing:-.03em}
+#s1k{left:90px;top:330px;font-size:26px}
+#q{left:90px;top:400px;width:910px;font-size:92px;font-weight:850;line-height:1.02;letter-spacing:-.045em}
 #q span{display:inline-block;margin-right:.24em}
 #q em{color:#FF4A5E;font-style:normal;font-weight:800}
-#att{left:90px;top:900px;font-size:30px;color:rgba(255,255,255,.8);font-weight:500}
+#att{left:90px;top:870px;font-size:42px;color:#fff;font-weight:700;letter-spacing:-.02em}
+#att b{color:#FF4A5E}
+#qw{left:80px;top:610px;font-size:178px;font-weight:900;letter-spacing:-.06em;line-height:1;background:linear-gradient(100deg,#FF2E45,#FF8A96 50%,#E0182F);-webkit-background-clip:text;color:transparent;text-shadow:none;transform-origin:left center}
+#flash{inset:0;background:#FF2E45;opacity:0;mix-blend-mode:screen}
 /* S2 */
 #s2a{left:90px;top:300px;font-size:60px;font-weight:700;letter-spacing:-.03em}
 #bits{left:90px;top:400px;display:flex;gap:28px;align-items:center}
@@ -100,9 +103,11 @@ body *{text-shadow:0 2px 24px rgba(0,0,0,.55)}
 <div class="a" id="tag"><i></i>LIVE SESSION · 26 DEC</div>
 
 <!-- S1 -->
-<div class="a k" id="s1k">1981</div>
+<div class="a k" id="s1k">Cohort Zero presents</div>
 <div class="a serif" id="q"></div>
-<div class="a" id="att">Richard Feynman, Nobel laureate in physics</div>
+<div class="a" id="qw">QUANTUM</div>
+<div class="a" id="att">And <b>Cohort Zero</b> is bringing it to you.</div>
+<div class="a" id="flash"></div>
 
 <!-- S2 -->
 <div class="a" id="s2a">A classical bit is</div>
@@ -195,11 +200,11 @@ function drawBloch(t){const c=bc,S=2,cx=220*S,cy=220*S,r=170*S;c.clearRect(0,0,8
   c.fillStyle='#FF2E45';c.shadowColor='#FF2E45';c.shadowBlur=30*S;c.beginPath();c.arc(x,y,11*S,0,7);c.fill();c.shadowBlur=0;
   c.fillStyle='#fff';c.beginPath();c.arc(cx,cy,5*S,0,7);c.fill()}
 // quote words
-const QW=['Nature','isn’t','classical…','if','you','want','to','make','a','simulation','of','nature,','you’d','better','make','it','*quantum','*mechanical.'];
+const QW=['The','next','big','thing','in','tech','is','here.'];
 $('q').innerHTML=QW.map(w=>w[0]==='*'?`<span><em>${w.slice(1)}</em></span>`:`<span>${w}</span>`).join('');
 const qs=[...$('q').children];
 function fmt(n){return BigInt(2)**BigInt(n)}
-const BG=[['blackboard',0,6.3,.95],['circuit',5.9,8.6,.9],['lattice',8.2,11.8,.9],['chip',11.4,17.3,.85],['lab',16.95,17.95,.95],['earth',17.55,18.45,.95],['plasma',18.05,18.95,.95],['finance',18.55,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
+const BG=[['plasma',0,6.3,.9],['circuit',5.9,8.6,.9],['lattice',8.2,11.8,.9],['chip',11.4,17.3,.85],['lab',16.95,17.95,.95],['earth',17.55,18.45,.95],['plasma',18.05,18.95,.95],['finance',18.55,22.3,.9],['library',21.9,26.3,.9],['nebula',31.1,37.3,.75],['circuit',36.9,99,.8]];
 function bgs(t){const best={};BG.forEach(([n,a,b,m],i)=>{const fa=ss((t-a)/.45),fb=1-ss((t-(b-.45))/.45);const o=m*fa*fb;if(!best[n]||o>best[n].o)best[n]={o,a,b}});
   for(const n in best){const e=$('g-'+n),{o,a,b}=best[n];e.style.opacity=o;const p=cl((t-a)/Math.max(1,(Math.min(b,T)-a)));e.firstChild.style.transform=`scale(${1.08+.1*p}) translate(${-12*p}px,${-8*p}px)`}}
 // waving Pakistan flag
@@ -211,14 +216,16 @@ function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1100,x0=-1
  for(let x=0;x<fw;x+=sl){const k=x/fw;const dy=26*Math.sin(x*.009-t*3.2)*(.3+k)+10*Math.sin(x*.021-t*4.1)*k;
   c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
   const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
-const QT=Array.from({length:18},(_,i)=>.6+i*.15);
+const QT=Array.from({length:8},(_,i)=>.55+i*.16);
 function render(t,f){
   bgs(t);drawBG(t);drawGrain(f||Math.round(t*30));
   $('prog').style.width=(t/T*100)+'%';
   $('glow').style.opacity=.7+.3*Math.sin(t*.8);
   vis('logo',t,.2,99,{dy:0,blur:0});vis('tag',t,.4,99,{dy:0,blur:0});
   // S1 0-6
-  vis('s1k',t,.3,6);vis('att',t,3.6,6,{dy:12});
+  vis('s1k',t,.2,6);vis('att',t,3.3,6,{dy:16});
+  {const p=eo((t-2.1)/.35);const e=$('qw');e.style.opacity=t<2.1?0:(t<6?1-ss((t-5.55)/.45):0);e.style.transform=`scale(${1.35-.35*p})`;e.style.filter=p<1?`blur(${10*(1-p)}px)`:'none';
+   $('flash').style.opacity=t>2.1?.35*Math.exp(-(t-2.1)*6):0;}
   const q=$('q');q.style.opacity=t<6?1-ss((t-5.55)/.45):0;q.style.transform=`translateY(${-20*ss((t-5.55)/.45)}px)`;
   qs.forEach((s,i)=>{const p=prog(t,QT[i]-.1,.45);s.style.opacity=p;s.style.filter=p<1?`blur(${8*(1-p)}px)`:'none';s.style.transform=`translateY(${14*(1-p)}px)`});
   // S2 6-11.5
