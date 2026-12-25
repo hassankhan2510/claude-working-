@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0C;font-family:Archivo,sans-serif;color:#F4EFE8;position:relative}
+.sq{position:absolute;left:0;top:0;width:1080px;height:1080px;overflow:hidden;background:radial-gradient(70% 60% at 70% 20%,#8E0A20 0%,#2A0610 45%,#0A0A0C 80%)}
+body.red .sq{background:radial-gradient(70% 60% at 70% 20%,#FF2E45 0%,#C8102E 45%,#7A0618 100%)}
+.ring{position:absolute;left:50%;top:50%;width:820px;height:820px;margin:-410px 0 0 -410px;border-radius:50%;border:2px solid rgba(244,239,232,.16)}
+.mk{position:absolute;left:50%;top:258px;width:170px;margin-left:-85px}
+.g{position:absolute;left:0;right:0;top:405px;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:250px;line-height:1;letter-spacing:-.03em}
+.g span{color:#FF2E45}
+body.red .g span{color:#0B0B0F}
+.t{position:absolute;left:0;right:0;top:672px;text-align:center;font-stretch:125%;font-weight:900;font-size:58px;letter-spacing:.12em;color:#F4EFE8}
+.cz{position:absolute;left:0;right:0;top:772px;text-align:center;font-stretch:125%;font-weight:700;font-size:20px;letter-spacing:.42em;color:rgba(244,239,232,.7)}
+</style></head><body>
+<div class="sq"><div class="ring"></div><img class="mk" id="mk" src="mark-white.png">
+<div class="g">Growth<span>.</span></div><div class="t">ASSOCIATES</div><div class="cz">COHORT ZERO</div></div>
+<script>if(location.search.includes('red'))document.body.classList.add('red')</script>
+</body></html>
