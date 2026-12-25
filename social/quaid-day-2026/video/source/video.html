@@ -28,6 +28,8 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 .card .lb div{margin-top:16px;font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .duo{position:absolute;inset:0;display:flex}
 .duo div{flex:1;background-size:cover;background-position:center 25%}
+.nx{background:radial-gradient(60% 55% at 50% 42%,#4A0A16 0%,#16070B 60%,#0B0B0F 100%);display:flex;align-items:center;justify-content:center;padding-bottom:120px}
+.nx img{width:640px;filter:drop-shadow(0 0 40px rgba(255,46,69,.45))}
 #dots{left:0;right:0;top:1110px;display:flex;justify-content:center;gap:14px}
 #dots i{width:44px;height:6px;border-radius:4px;background:rgba(255,255,255,.2)}
 #dots i.on{background:#FF2E45}
@@ -79,7 +81,8 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
  <div class="a card" id="c_c"><div class="im" style="background-image:url(khayyam.jpg);background-position:center 20%"></div><div class="sh"></div><div class="lb"><b>DIPLOMACY</b><div>30 years of diplomacy, shared live</div></div></div>
  <div class="a card" id="c_d"><div class="im" style="background-image:url(campus-talk.jpg);background-position:center 35%"></div><div class="sh"></div><div class="lb"><b>ON THE GROUND</b><div>Sessions on campuses across Pakistan</div></div></div>
  <div class="a card" id="c_e"><div class="im" style="background-image:url(mashal-partnership.jpg);background-position:center 62%"></div><div class="sh"></div><div class="lb"><b>PARTNERSHIP</b><div>Cohort Zero × Mashal, Human Rights Council of Pakistan</div></div></div>
- <div class="a" id="dots"><i></i><i></i><i></i><i></i><i></i></div>
+ <div class="a card" id="c_f"><div class="im nx"><img src="nexaura-white.svg"></div><div class="lb"><b>STRATEGIC AI PARTNER</b><div>Cohort Zero × NexAura</div></div></div>
+ <div class="a" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
 </div>
 <div class="a" id="s3"><canvas class="a" id="flag" width="1080" height="1350"></canvas><div class="a" id="fshade"></div>
  <div class="a" id="c1">0+</div><div class="a" id="c1l">CITIES ACROSS PAKISTAN</div>
@@ -96,7 +99,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 <img class="a" id="logo" src="logo-cz-white.png"><div class="a" id="tag">QUAID DAY · 150</div>
 <div class="a" id="flash"></div><div class="a" id="prog"></div>
 <script>
-const W=1080,H=1350,T=22,P=0.6415;
+const W=1080,H=1350,T=23.3,P=0.6415;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ss=x=>{x=cl(x);return x*x*(3-2*x)};
@@ -108,7 +111,7 @@ function vis(id,t,tin,tout,o={}){const e=typeof id==='string'?$(id):id;const din
   e.style.opacity=a;e.style.transform=`translateY(${dy}px) scale(${sc})`;e.style.filter=bl>.05?`blur(${bl}px)`:'none';e.style.visibility=a<=0.001?'hidden':'visible';return a}
 function scene(id,t,a,b){const e=$(id);const on=t>=a&&t<b;e.style.display=on?'block':'none';return on}
 const B=k=>k*P; // beat time
-const S2=B(8),S3=B(18),S4=B(22),S5=B(27);
+const S2=B(8),S3=B(20),S4=B(24),S5=B(29);
 // flag
 const FO=document.createElement('canvas');FO.width=1500;FO.height=1000;{const c=FO.getContext('2d');c.fillStyle='#01411C';c.fillRect(0,0,1500,1000);c.fillStyle='#fff';c.fillRect(0,0,375,1000);
  c.beginPath();c.arc(960,500,270,0,7);c.fill();c.fillStyle='#01411C';c.beginPath();c.arc(1040,430,230,0,7);c.fill();
@@ -119,7 +122,7 @@ function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1500,x0=-3
   c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
   const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
 function flash(t,at,amt=.55){return t>=at?amt*Math.exp(-(t-at)*7):0}
-const cards=['c_a','c_b','c_c','c_d','c_e'];
+const cards=['c_a','c_b','c_c','c_d','c_e','c_f'];
 function render(t,f){
   $('prog').style.width=(t/T*100)+'%';
   let fl=0;
@@ -136,14 +139,14 @@ function render(t,f){
   // S2
   if(scene('s2',t,S2,S3)){
     vis('s2k',t,S2,S3+.3,{dy:16});vis('s2h',t,S2+.1,S3+.3,{dy:20});
-    cards.forEach((id,i)=>{const a=S2+i*B(2),b=a+B(2),e=$(id);const last=i===4;
+    cards.forEach((id,i)=>{const a=S2+i*B(2),b=a+B(2),e=$(id);const last=i===5;
       const p=eo((t-a)/.32),q=last?0:eo((t-b)/.28);const on=t>=a&&(last||t<b+.28);
       e.style.visibility=on?'visible':'hidden';e.style.zIndex=10+i;
       e.style.opacity=on?Math.min(p,1-q):0;
       e.style.transform=`translateX(${160*(1-p)-200*q}px) rotate(${4*(1-p)-3*q}deg) scale(${1.06-.06*p-.06*q})`;
       e.querySelector('.im').style.transform=`scale(${1.02+.08*cl((t-a)/B(2.5))})`;});
     [...$('dots').children].forEach((d,i)=>d.className=t>=S2+i*B(2)?'on':'');
-    for(let i=0;i<5;i++)fl+=flash(t,S2+i*B(2),.25);
+    for(let i=0;i<6;i++)fl+=flash(t,S2+i*B(2),.25);
   }
   // S3
   if(scene('s3',t,S3,S4)){

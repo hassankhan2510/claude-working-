@@ -33,7 +33,7 @@ Happy Quaid Day from Cohort Zero.
 
 150 years ago, the Quaid called the youth "the real makers of Pakistan."
 
-Today, they're building. Harvard, Microsoft and diplomacy sessions, our partnership with Mashal, Human Rights Council of Pakistan, campuses across 19+ cities, and 800+ young builders in one of Pakistan's fastest-growing ecosystems.
+Today, they're building. Harvard, Microsoft and diplomacy sessions, partnerships with NexAura and Mashal, Human Rights Council of Pakistan, campuses across 19+ cities, and 800+ young builders in one of Pakistan's fastest-growing ecosystems.
 
 Learn. Build. Lead.
 
