@@ -1,3 +1,3 @@
-jinnah-1945.jpg: "Jinnah1945.jpg", Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jinnah1945.jpg), public domain.
-Quote: "With faith, discipline and selfless devotion to duty, there is nothing worthwhile that you cannot achieve." Quaid-e-Azam, Lahore, 30 October 1947.
-Motto: Unity, Faith, Discipline.
+quaid-color-cut.png: colourised 1945 portrait supplied by Cohort Zero, upscaled 4x (Real-ESRGAN) and background removed.
+jinnah-1945.jpg: "Jinnah1945.jpg", Wikimedia Commons, public domain (used in the first versions).
+Quote: "My young friends, I look forward to you as the real makers of Pakistan." Quaid-e-Azam, address to students.
