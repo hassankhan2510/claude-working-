@@ -42,7 +42,7 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 #c2l{left:0;right:0;top:915px;text-align:center;font-size:30px;font-weight:700;letter-spacing:.24em;color:#9FE3B5}
 /* S4 */
 #s4{inset:0;background:linear-gradient(160deg,#E0182F 0%,#B00C26 50%,#5E0414 100%)}
-#w{left:0;right:0;top:300px;text-align:center}
+#w{left:0;right:0;top:330px;text-align:center}
 #w div{font-size:190px;font-weight:900;letter-spacing:-.06em;line-height:.92}
 #w div span{color:#0B0B0F}
 #w div:nth-child(2){color:#0B0B0F}
@@ -51,6 +51,14 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 #endl img{height:70px}
 #endl b{font-size:22px;font-weight:800;letter-spacing:.3em;border:2px solid rgba(255,255,255,.6);padding:14px 32px;border-radius:50px}
 #endl span{font-size:26px;font-weight:600;opacity:.9}
+/* S5 */
+#s5{inset:0;background:linear-gradient(180deg,#050507 0%,#0B0B0F 45%,#2A0610 75%,#5E0414 100%);overflow:hidden}
+#sun{left:190px;top:1050px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,#FFD3A1 0%,#FF8A5B 22%,#FF2E45 45%,rgba(224,24,47,0) 70%)}
+#hz{left:0;right:0;top:1170px;height:2px;background:linear-gradient(90deg,transparent,rgba(255,200,170,.7),transparent)}
+#qa{left:60px;right:60px;top:330px;text-align:center;font-size:58px;font-weight:600;letter-spacing:-.02em;color:rgba(255,255,255,.75)}
+#qb{left:40px;right:40px;top:420px;text-align:center;font-size:104px;font-weight:900;letter-spacing:-.05em;line-height:.98}
+.dawn{background:linear-gradient(100deg,#FFB38A,#FF5A6B 45%,#FF2E45);-webkit-background-clip:text;color:transparent}
+#endl{top:690px!important}
 /* global */
 #logo{left:64px;top:56px;height:46px}
 #tag{right:64px;top:56px;font-size:15px;font-weight:800;letter-spacing:.26em;padding:12px 24px;border-radius:40px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.06)}
@@ -70,7 +78,8 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
  <div class="a card" id="c_b"><div class="im" style="background-image:url(ms-live.jpg);background-position:30% center"></div><div class="sh"></div><div class="lb"><b>MICROSOFT</b><div>Live: AI careers at global tech</div></div></div>
  <div class="a card" id="c_c"><div class="im" style="background-image:url(khayyam.jpg);background-position:center 20%"></div><div class="sh"></div><div class="lb"><b>DIPLOMACY</b><div>30 years of diplomacy, shared live</div></div></div>
  <div class="a card" id="c_d"><div class="im" style="background-image:url(campus-talk.jpg);background-position:center 35%"></div><div class="sh"></div><div class="lb"><b>ON THE GROUND</b><div>Sessions on campuses across Pakistan</div></div></div>
- <div class="a" id="dots"><i></i><i></i><i></i><i></i></div>
+ <div class="a card" id="c_e"><div class="im" style="background-image:url(mashal-partnership.jpg);background-position:center 62%"></div><div class="sh"></div><div class="lb"><b>PARTNERSHIP</b><div>Cohort Zero × Mashal, Human Rights Council of Pakistan</div></div></div>
+ <div class="a" id="dots"><i></i><i></i><i></i><i></i><i></i></div>
 </div>
 <div class="a" id="s3"><canvas class="a" id="flag" width="1080" height="1350"></canvas><div class="a" id="fshade"></div>
  <div class="a" id="c1">0+</div><div class="a" id="c1l">CITIES ACROSS PAKISTAN</div>
@@ -78,12 +87,16 @@ body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;c
 </div>
 <div class="a" id="s4">
  <div class="a" id="w"><div id="w1">Learn<span>.</span></div><div id="w2">Build<span>.</span></div><div id="w3">Lead<span>.</span></div></div>
+ </div>
+<div class="a" id="s5"><div class="a" id="sun"></div><div class="a" id="hz"></div>
+ <div class="a" id="qa">I’ll live through the darkness,</div>
+ <div class="a" id="qb">but after me<br><span class="dawn">comes the dawn.</span></div>
  <div class="a" id="endl"><img src="logo-cz-white.png"><b>HAPPY QUAID DAY</b><span>Building Pakistan’s builders</span></div>
 </div>
 <img class="a" id="logo" src="logo-cz-white.png"><div class="a" id="tag">QUAID DAY · 150</div>
 <div class="a" id="flash"></div><div class="a" id="prog"></div>
 <script>
-const W=1080,H=1350,T=16.2,P=0.6415;
+const W=1080,H=1350,T=22,P=0.6415;
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const ss=x=>{x=cl(x);return x*x*(3-2*x)};
@@ -95,7 +108,7 @@ function vis(id,t,tin,tout,o={}){const e=typeof id==='string'?$(id):id;const din
   e.style.opacity=a;e.style.transform=`translateY(${dy}px) scale(${sc})`;e.style.filter=bl>.05?`blur(${bl}px)`:'none';e.style.visibility=a<=0.001?'hidden':'visible';return a}
 function scene(id,t,a,b){const e=$(id);const on=t>=a&&t<b;e.style.display=on?'block':'none';return on}
 const B=k=>k*P; // beat time
-const S2=B(8),S3=B(16),S4=B(20);
+const S2=B(8),S3=B(18),S4=B(22),S5=B(27);
 // flag
 const FO=document.createElement('canvas');FO.width=1500;FO.height=1000;{const c=FO.getContext('2d');c.fillStyle='#01411C';c.fillRect(0,0,1500,1000);c.fillStyle='#fff';c.fillRect(0,0,375,1000);
  c.beginPath();c.arc(960,500,270,0,7);c.fill();c.fillStyle='#01411C';c.beginPath();c.arc(1040,430,230,0,7);c.fill();
@@ -106,7 +119,7 @@ function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1500,x0=-3
   c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
   const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
 function flash(t,at,amt=.55){return t>=at?amt*Math.exp(-(t-at)*7):0}
-const cards=['c_a','c_b','c_c','c_d'];
+const cards=['c_a','c_b','c_c','c_d','c_e'];
 function render(t,f){
   $('prog').style.width=(t/T*100)+'%';
   let fl=0;
@@ -123,14 +136,14 @@ function render(t,f){
   // S2
   if(scene('s2',t,S2,S3)){
     vis('s2k',t,S2,S3+.3,{dy:16});vis('s2h',t,S2+.1,S3+.3,{dy:20});
-    cards.forEach((id,i)=>{const a=S2+i*B(2),b=a+B(2),e=$(id);const last=i===3;
+    cards.forEach((id,i)=>{const a=S2+i*B(2),b=a+B(2),e=$(id);const last=i===4;
       const p=eo((t-a)/.32),q=last?0:eo((t-b)/.28);const on=t>=a&&(last||t<b+.28);
       e.style.visibility=on?'visible':'hidden';e.style.zIndex=10+i;
       e.style.opacity=on?Math.min(p,1-q):0;
       e.style.transform=`translateX(${160*(1-p)-200*q}px) rotate(${4*(1-p)-3*q}deg) scale(${1.06-.06*p-.06*q})`;
       e.querySelector('.im').style.transform=`scale(${1.02+.08*cl((t-a)/B(2.5))})`;});
     [...$('dots').children].forEach((d,i)=>d.className=t>=S2+i*B(2)?'on':'');
-    for(let i=0;i<4;i++)fl+=flash(t,S2+i*B(2),.25);
+    for(let i=0;i<5;i++)fl+=flash(t,S2+i*B(2),.25);
   }
   // S3
   if(scene('s3',t,S3,S4)){
@@ -141,13 +154,18 @@ function render(t,f){
     fl+=flash(t,S3,.4);fl+=flash(t,S3+B(2),.2);
   }
   // S4
-  if(scene('s4',t,S4,99)){
-    vis('w1',t,S4,99,{sc:.35,dy:0,din:.25});vis('w2',t,S4+B(1),99,{sc:.35,dy:0,din:.25});vis('w3',t,S4+B(2),99,{sc:.35,dy:0,din:.25});
-    vis('endl',t,S4+B(3.2),99,{dy:30});
+  if(scene('s4',t,S4,S5)){
+    vis('w1',t,S4,S5+.3,{sc:.35,dy:0,din:.25});vis('w2',t,S4+B(1),S5+.3,{sc:.35,dy:0,din:.25});vis('w3',t,S4+B(2),S5+.3,{sc:.35,dy:0,din:.25});
     fl+=flash(t,S4,.45);fl+=flash(t,S4+B(1),.18);fl+=flash(t,S4+B(2),.18);
   }
+  if(scene('s5',t,S5,99)){
+    const r=ss((t-S5)/3.2);$('sun').style.transform=`translateY(${-240*r}px) scale(${.8+.3*r})`;$('sun').style.opacity=.35+.65*r;
+    $('s5').style.background=`linear-gradient(180deg,#050507 0%,#0B0B0F ${45-15*r}%,#2A0610 ${75-15*r}%,#8E0A20 100%)`;
+    vis('qa',t,S5+.2,99,{dy:20,din:.7});vis('qb',t,S5+B(2),99,{dy:24,din:.8});
+    vis('endl',t,S5+B(5.5),99,{dy:30,din:.6});
+  }
   $('flash').style.opacity=Math.min(.7,fl);
-  const lg=prog(t,.1,.4);$('logo').style.opacity=t>S4+B(3)?Math.max(0,1-(t-S4-B(3))/.3):lg;$('tag').style.opacity=$('logo').style.opacity;
+  const lg=prog(t,.1,.4);$('logo').style.opacity=t>S5+B(5)?Math.max(0,1-(t-S5-B(5))/.3):lg;$('tag').style.opacity=$('logo').style.opacity;
 }
 render(0,0);
 </script></body></html>
