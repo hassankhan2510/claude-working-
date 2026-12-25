@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0A0A0C;--fg:#F4EFE8;--mute:rgba(244,239,232,.62);--line:rgba(244,239,232,.22);--red:#FF2E45}
+body.light{--bg:#F4EFE8;--fg:#0B0B0F;--mute:rgba(11,11,15,.6);--line:rgba(11,11,15,.18);--red:#C8102E}
+body{width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--fg);font-family:Archivo,sans-serif;position:relative}
+.a{position:absolute}
+.glow{inset:0;background:radial-gradient(70% 45% at 88% 6%,rgba(200,16,46,.55),transparent 65%),radial-gradient(55% 35% at 0% 100%,rgba(200,16,46,.2),transparent 70%)}
+body.light .glow{background:radial-gradient(70% 45% at 88% 6%,rgba(200,16,46,.13),transparent 65%),radial-gradient(55% 35% at 0% 100%,rgba(200,16,46,.07),transparent 70%)}
+.ring{right:-260px;top:250px;width:900px;height:900px;border-radius:50%;border:70px solid var(--red);opacity:.08}
+.dot{right:70px;top:550px;width:120px;height:120px;border-radius:50%;background:var(--red);opacity:.08}
+.top{left:64px;right:64px;top:58px;display:flex;justify-content:space-between;align-items:center}
+.top img{height:42px}
+.tag{font-stretch:125%;font-weight:800;font-size:13px;letter-spacing:.3em;padding:12px 20px;background:var(--fg);color:var(--bg)}
+.kick{left:64px;top:230px;font-stretch:125%;font-weight:700;font-size:16px;letter-spacing:.34em;color:var(--red);display:flex;align-items:center;gap:18px}
+.kick:after{content:"";width:120px;height:1.5px;background:var(--red)}
+.first{left:56px;top:270px;font-stretch:62%;font-weight:900;font-size:250px;line-height:.86;text-transform:uppercase;letter-spacing:-.005em}
+.last{left:64px;top:478px;font-family:"Instrument Serif",serif;font-style:italic;font-size:200px;line-height:1;letter-spacing:-.02em;color:var(--red)}
+.joins{left:64px;top:760px;font-family:"Instrument Serif",serif;font-size:46px;line-height:1;color:var(--mute)}
+.joins em{color:var(--fg)}
+.role{left:60px;top:820px;font-stretch:125%;font-weight:900;font-size:92px;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.role span{display:block;-webkit-text-stroke:1.6px var(--fg);color:transparent}
+.rule{left:64px;right:64px;top:1110px;height:1.5px;background:var(--fg)}
+.foot{left:64px;right:64px;top:1145px;display:flex;justify-content:space-between;align-items:flex-start}
+.foot p{width:600px;font-family:"Instrument Serif",serif;font-size:32px;line-height:1.2}
+.foot p em{color:var(--red)}
+.foot div{font-stretch:125%;font-weight:700;font-size:13px;letter-spacing:.28em;color:var(--mute);text-align:right;line-height:1.9}
+.foot div b{color:var(--red);font-weight:800}
+</style></head><body>
+<div class="a glow"></div><div class="a ring"></div><div class="a dot"></div>
+<div class="a top"><img id="lg" src="logo-cz-white.png"><div class="tag">NOW ON BOARD</div></div>
+<div class="a kick">WELCOME TO THE TEAM</div>
+<div class="a first" id="f"></div>
+<div class="a last" id="l"></div>
+<div class="a joins">joins <em>Cohort Zero</em> as</div>
+<div class="a role">Growth<span>Associate</span></div>
+<div class="a rule"></div>
+<div class="a foot"><p>Bringing Pakistan’s top experts and speakers into <em>one of the country’s fastest-growing ecosystems.</em></p><div><b>@COHORT_ZERO</b><br>BUILDING<br>PAKISTAN’S BUILDERS</div></div>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('f').textContent=q.get('f');document.getElementById('l').textContent=q.get('l');
+if(q.get('t')==='light'){document.body.classList.add('light');document.getElementById('lg').src='logo-cz.png'}
+</script>
+</body></html>
