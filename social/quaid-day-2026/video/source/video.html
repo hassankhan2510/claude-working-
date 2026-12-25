@@ -1,0 +1,153 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;background:#0B0B0F;position:relative}
+.a{position:absolute}
+.grad{background:linear-gradient(100deg,#FF2E45,#FF8A96 50%,#FF2E45);-webkit-background-clip:text;color:transparent}
+/* S1 */
+#s1{inset:0;background:linear-gradient(160deg,#E0182F 0%,#B00C26 45%,#5E0414 100%);overflow:hidden}
+#rays{left:-500px;top:-700px;width:2080px;height:2080px;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.08) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(circle,#000 0,transparent 55%)}
+#disc{left:220px;top:110px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,#FF5A6B 0%,#E0182F 55%,rgba(224,24,47,0) 72%)}
+#quaid{left:190px;top:120px;width:700px;height:833px;background:url(quaid.png) center top/contain no-repeat;-webkit-mask:linear-gradient(180deg,#000 58%,transparent 86%);filter:drop-shadow(0 30px 50px rgba(60,0,10,.6))}
+#k1{left:0;right:0;top:880px;text-align:center;font-size:22px;font-weight:800;letter-spacing:.32em}
+#h1{left:0;right:0;top:925px;text-align:center;font-size:118px;font-weight:900;letter-spacing:-.05em;line-height:.95}
+#h1 span{color:#0B0B0F}
+#q1{left:0;right:0;top:880px;text-align:center;font-size:24px;font-weight:700;letter-spacing:.26em;color:rgba(255,255,255,.9)}
+#q2{left:40px;right:40px;top:925px;text-align:center;font-size:100px;font-weight:900;letter-spacing:-.05em;line-height:.98}
+#q2 span{color:#0B0B0F}
+/* S2 */
+#s2{inset:0;background:radial-gradient(60% 45% at 50% 40%,#3A0710 0%,#0B0B0F 70%)}
+#s2k{left:0;right:0;top:150px;text-align:center;font-size:24px;font-weight:800;letter-spacing:.34em;color:#FF4A5E}
+#s2h{left:0;right:0;top:190px;text-align:center;font-size:66px;font-weight:900;letter-spacing:-.04em}
+.card{left:110px;top:310px;width:860px;height:760px;border-radius:30px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6),0 0 0 2px rgba(255,46,69,.4)}
+.card .im{position:absolute;inset:0;background-size:cover;background-position:center}
+.card .sh{position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(180deg,transparent,rgba(5,5,8,.92))}
+.card .lb{position:absolute;left:44px;bottom:40px;right:44px}
+.card .lb b{display:inline-block;background:#E0182F;font-size:22px;font-weight:800;letter-spacing:.24em;padding:10px 22px;border-radius:40px}
+.card .lb div{margin-top:16px;font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.duo{position:absolute;inset:0;display:flex}
+.duo div{flex:1;background-size:cover;background-position:center 25%}
+#dots{left:0;right:0;top:1110px;display:flex;justify-content:center;gap:14px}
+#dots i{width:44px;height:6px;border-radius:4px;background:rgba(255,255,255,.2)}
+#dots i.on{background:#FF2E45}
+/* S3 */
+#s3{inset:0;background:#011F0E;overflow:hidden}
+#flag{inset:0}
+#fshade{inset:0;background:linear-gradient(180deg,rgba(1,20,9,.55),rgba(1,20,9,.85) 60%,rgba(1,20,9,.95))}
+#c1{left:0;right:0;top:300px;text-align:center;font-size:300px;font-weight:900;letter-spacing:-.06em;line-height:1}
+#c1l{left:0;right:0;top:620px;text-align:center;font-size:40px;font-weight:800;letter-spacing:.2em}
+#c2{left:0;right:0;top:780px;text-align:center;font-size:120px;font-weight:900;letter-spacing:-.05em;line-height:1}
+#c2 span{color:#FF2E45}
+#c2l{left:0;right:0;top:915px;text-align:center;font-size:30px;font-weight:700;letter-spacing:.24em;color:#9FE3B5}
+/* S4 */
+#s4{inset:0;background:linear-gradient(160deg,#E0182F 0%,#B00C26 50%,#5E0414 100%)}
+#w{left:0;right:0;top:300px;text-align:center}
+#w div{font-size:190px;font-weight:900;letter-spacing:-.06em;line-height:.92}
+#w div span{color:#0B0B0F}
+#w div:nth-child(2){color:#0B0B0F}
+#w div:nth-child(2) span{color:#fff}
+#endl{left:0;right:0;top:960px;display:flex;flex-direction:column;align-items:center;gap:26px}
+#endl img{height:70px}
+#endl b{font-size:22px;font-weight:800;letter-spacing:.3em;border:2px solid rgba(255,255,255,.6);padding:14px 32px;border-radius:50px}
+#endl span{font-size:26px;font-weight:600;opacity:.9}
+/* global */
+#logo{left:64px;top:56px;height:46px}
+#tag{right:64px;top:56px;font-size:15px;font-weight:800;letter-spacing:.26em;padding:12px 24px;border-radius:40px;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.06)}
+#flash{inset:0;background:#fff;opacity:0}
+#prog{left:0;bottom:0;height:6px;background:#FF2E45}
+</style></head><body>
+<div class="a" id="s1"><div class="a" id="rays"></div><div class="a" id="disc"></div><div class="a" id="quaid"></div>
+ <div class="a" id="k1">25 DECEMBER · 1876 – 2026</div>
+ <div class="a" id="h1">150 years of<br><span>the Quaid.</span></div>
+ <div class="a" id="q1">HE CALLED THE YOUTH</div>
+ <div class="a" id="q2">the real makers<br><span>of Pakistan.</span></div>
+</div>
+<div class="a" id="s2">
+ <div class="a" id="s2k">TODAY, THEY’RE BUILDING</div>
+ <div class="a" id="s2h">with Cohort Zero.</div>
+ <div class="a card" id="c_a"><div class="duo im"><div style="background-image:url(dania.jpg)"></div><div style="background-image:url(sukhmani.jpg)"></div></div><div class="sh"></div><div class="lb"><b>HARVARD</b><div>What It Takes to Reach Harvard</div></div></div>
+ <div class="a card" id="c_b"><div class="im" style="background-image:url(ms-live.jpg);background-position:30% center"></div><div class="sh"></div><div class="lb"><b>MICROSOFT</b><div>Live: AI careers at global tech</div></div></div>
+ <div class="a card" id="c_c"><div class="im" style="background-image:url(khayyam.jpg);background-position:center 20%"></div><div class="sh"></div><div class="lb"><b>DIPLOMACY</b><div>30 years of diplomacy, shared live</div></div></div>
+ <div class="a card" id="c_d"><div class="im" style="background-image:url(campus-talk.jpg);background-position:center 35%"></div><div class="sh"></div><div class="lb"><b>ON THE GROUND</b><div>Sessions on campuses across Pakistan</div></div></div>
+ <div class="a" id="dots"><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="a" id="s3"><canvas class="a" id="flag" width="1080" height="1350"></canvas><div class="a" id="fshade"></div>
+ <div class="a" id="c1">0+</div><div class="a" id="c1l">CITIES ACROSS PAKISTAN</div>
+ <div class="a" id="c2">800<span>+</span></div><div class="a" id="c2l">YOUNG BUILDERS. ONE PAKISTAN.</div>
+</div>
+<div class="a" id="s4">
+ <div class="a" id="w"><div id="w1">Learn<span>.</span></div><div id="w2">Build<span>.</span></div><div id="w3">Lead<span>.</span></div></div>
+ <div class="a" id="endl"><img src="logo-cz-white.png"><b>HAPPY QUAID DAY</b><span>Building Pakistan’s builders</span></div>
+</div>
+<img class="a" id="logo" src="logo-cz-white.png"><div class="a" id="tag">QUAID DAY · 150</div>
+<div class="a" id="flash"></div><div class="a" id="prog"></div>
+<script>
+const W=1080,H=1350,T=16.2,P=0.6415;
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const ss=x=>{x=cl(x);return x*x*(3-2*x)};
+const eo=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
+const prog=(t,a,d)=>eo((t-a)/d);
+function vis(id,t,tin,tout,o={}){const e=typeof id==='string'?$(id):id;const din=o.din||.4,dout=o.dout||.3;
+  const pi=prog(t,tin,din),po=ss((t-(tout-dout))/dout);const a=pi*(1-po);
+  const dy=(o.dy??30)*(1-pi)-(o.up??20)*po, bl=(o.blur??8)*(1-pi)+(o.blur??8)*po*.6, sc=o.sc?(1+(o.sc)*(1-pi)):1;
+  e.style.opacity=a;e.style.transform=`translateY(${dy}px) scale(${sc})`;e.style.filter=bl>.05?`blur(${bl}px)`:'none';e.style.visibility=a<=0.001?'hidden':'visible';return a}
+function scene(id,t,a,b){const e=$(id);const on=t>=a&&t<b;e.style.display=on?'block':'none';return on}
+const B=k=>k*P; // beat time
+const S2=B(8),S3=B(16),S4=B(20);
+// flag
+const FO=document.createElement('canvas');FO.width=1500;FO.height=1000;{const c=FO.getContext('2d');c.fillStyle='#01411C';c.fillRect(0,0,1500,1000);c.fillStyle='#fff';c.fillRect(0,0,375,1000);
+ c.beginPath();c.arc(960,500,270,0,7);c.fill();c.fillStyle='#01411C';c.beginPath();c.arc(1040,430,230,0,7);c.fill();
+ c.fillStyle='#fff';c.save();c.translate(1110,390);c.rotate(-0.7);c.beginPath();for(let i=0;i<10;i++){const r=i%2?38:95,a=-Math.PI/2+i*Math.PI/5;c.lineTo(r*Math.cos(a),r*Math.sin(a))}c.closePath();c.fill();c.restore();}
+const fc=$('flag').getContext('2d');
+function drawFlag(t){const c=fc;c.clearRect(0,0,W,H);const fw=1650,fh=1500,x0=-300,y0=-80,sl=6;
+ for(let x=0;x<fw;x+=sl){const k=x/fw;const dy=26*Math.sin(x*.009-t*3.2)*(.3+k)+10*Math.sin(x*.021-t*4.1)*k;
+  c.drawImage(FO,x/fw*1500,0,sl/fw*1500+1,1000,x0+x,y0+dy,sl+1,fh);
+  const sh=Math.cos(x*.009-t*3.2);c.fillStyle=sh>0?`rgba(255,255,255,${.10*sh*(.3+k)})`:`rgba(0,0,0,${-.28*sh*(.3+k)})`;c.fillRect(x0+x,y0+dy,sl+1,fh)}}
+function flash(t,at,amt=.55){return t>=at?amt*Math.exp(-(t-at)*7):0}
+const cards=['c_a','c_b','c_c','c_d'];
+function render(t,f){
+  $('prog').style.width=(t/T*100)+'%';
+  let fl=0;
+  // S1
+  if(scene('s1',t,0,S2)){
+    const beat=t%P, punch=1+.018*Math.exp(-beat*9);
+    $('rays').style.transform=`rotate(${t*6}deg)`;
+    const qp=eo(t/1.1);$('quaid').style.transform=`translateY(${60*(1-qp)}px) scale(${(1.12-.12*qp)*(t>B(4)?punch:1)})`;$('quaid').style.opacity=qp;
+    $('disc').style.transform=`scale(${.7+.3*qp+.04*Math.sin(t*3)})`;
+    vis('k1',t,.25,B(4),{dy:16});vis('h1',t,B(1),B(4),{sc:.25,dy:0});
+    vis('q1',t,B(4)+.05,S2,{dy:16});vis('q2',t,B(5),S2,{sc:.25,dy:0});
+    fl+=flash(t,B(4),.45);
+  }
+  // S2
+  if(scene('s2',t,S2,S3)){
+    vis('s2k',t,S2,S3+.3,{dy:16});vis('s2h',t,S2+.1,S3+.3,{dy:20});
+    cards.forEach((id,i)=>{const a=S2+i*B(2),b=a+B(2),e=$(id);const last=i===3;
+      const p=eo((t-a)/.32),q=last?0:eo((t-b)/.28);const on=t>=a&&(last||t<b+.28);
+      e.style.visibility=on?'visible':'hidden';e.style.zIndex=10+i;
+      e.style.opacity=on?Math.min(p,1-q):0;
+      e.style.transform=`translateX(${160*(1-p)-200*q}px) rotate(${4*(1-p)-3*q}deg) scale(${1.06-.06*p-.06*q})`;
+      e.querySelector('.im').style.transform=`scale(${1.02+.08*cl((t-a)/B(2.5))})`;});
+    [...$('dots').children].forEach((d,i)=>d.className=t>=S2+i*B(2)?'on':'');
+    for(let i=0;i<4;i++)fl+=flash(t,S2+i*B(2),.25);
+  }
+  // S3
+  if(scene('s3',t,S3,S4)){
+    drawFlag(t);
+    const n=Math.round(19*eo((t-S3-.1)/1.0));$('c1').textContent=n+'+';
+    vis('c1',t,S3,S4+.3,{sc:.3,dy:0});vis('c1l',t,S3+.25,S4+.3,{dy:16});
+    vis('c2',t,S3+B(2),S4+.3,{sc:.3,dy:0});vis('c2l',t,S3+B(2)+.2,S4+.3,{dy:16});
+    fl+=flash(t,S3,.4);fl+=flash(t,S3+B(2),.2);
+  }
+  // S4
+  if(scene('s4',t,S4,99)){
+    vis('w1',t,S4,99,{sc:.35,dy:0,din:.25});vis('w2',t,S4+B(1),99,{sc:.35,dy:0,din:.25});vis('w3',t,S4+B(2),99,{sc:.35,dy:0,din:.25});
+    vis('endl',t,S4+B(3.2),99,{dy:30});
+    fl+=flash(t,S4,.45);fl+=flash(t,S4+B(1),.18);fl+=flash(t,S4+B(2),.18);
+  }
+  $('flash').style.opacity=Math.min(.7,fl);
+  const lg=prog(t,.1,.4);$('logo').style.opacity=t>S4+B(3)?Math.max(0,1-(t-S4-B(3))/.3):lg;$('tag').style.opacity=$('logo').style.opacity;
+}
+render(0,0);
+</script></body></html>

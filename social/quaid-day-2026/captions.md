@@ -28,3 +28,15 @@ Learn. Build. Lead.
 Happy Quaid Day from Cohort Zero.
 
 #QuaidDay #Jinnah150 #CohortZero
+
+## Video caption (LinkedIn / Instagram)
+
+150 years ago, the Quaid called the youth "the real makers of Pakistan."
+
+Today, they're building. Harvard, Microsoft and diplomacy sessions, campuses across 19+ cities, and 800+ young builders in one of Pakistan's fastest-growing ecosystems.
+
+Learn. Build. Lead.
+
+Happy Quaid Day from Cohort Zero. 🇵🇰
+
+#QuaidDay #Jinnah150 #CohortZero #YouthOfPakistan #BuildInPakistan
