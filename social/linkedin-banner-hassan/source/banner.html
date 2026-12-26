@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1584px;height:396px;overflow:hidden;background:#0A0A0C;color:#F4EFE8;font-family:Archivo,sans-serif;position:relative}
+body.red{background:#B00C26}
+.a{position:absolute}
+.glow{inset:0;background:radial-gradient(45% 90% at 78% 30%,rgba(200,16,46,.55),transparent 70%),radial-gradient(30% 80% at 5% 0%,rgba(200,16,46,.25),transparent 70%)}
+body.red .glow{background:radial-gradient(50% 100% at 80% 20%,rgba(255,80,100,.55),transparent 70%),linear-gradient(90deg,rgba(60,0,10,.35),transparent 50%)}
+.grid{inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:66px 66px;-webkit-mask:linear-gradient(90deg,transparent 0,#000 35%,#000 100%)}
+.ring{left:-120px;top:-170px;width:620px;height:620px;border-radius:50%;border:56px solid rgba(255,46,69,.12)}
+body.red .ring{border-color:rgba(255,255,255,.08)}
+.cz{left:60px;top:44px;height:38px}
+.k{left:620px;top:62px;display:flex;gap:16px;align-items:center;font-stretch:125%;font-weight:700;font-size:13px;letter-spacing:.28em;color:rgba(244,239,232,.72)}
+.k b{color:#FF2E45;font-weight:800}
+body.red .k b{color:#fff}
+.k i{width:5px;height:5px;border-radius:50%;background:#FF2E45;display:block}
+body.red .k i{background:#0B0B0F}
+.h1{left:612px;top:96px;font-family:"Instrument Serif",serif;font-style:italic;font-size:96px;line-height:1;letter-spacing:-.02em}
+.h2{left:614px;top:186px;font-stretch:62%;font-weight:900;font-size:118px;line-height:.9;letter-spacing:-.005em;text-transform:uppercase;color:#FF2E45}
+body.red .h2{color:#0B0B0F}
+.h2 span{color:#F4EFE8}
+.row{left:620px;top:318px;display:flex;gap:0;align-items:center;font-stretch:125%;font-weight:700;font-size:13px;letter-spacing:.24em;color:rgba(244,239,232,.8)}
+.row div{padding:0 20px;border-left:1px solid rgba(244,239,232,.3)}
+.row div:first-child{padding-left:0;border-left:0}
+.row b{color:#fff;font-weight:900}
+</style></head><body>
+<div class="a glow"></div><div class="a grid"></div><div class="a ring"></div>
+<img class="a cz" id="cz" src="logo-cz-white.png">
+<div class="a k"><b>FOUNDER, COHORT ZERO</b><i></i>AI DELIVERY, NEXAURA GROUP (UK)</div>
+<div class="a h1">Building Pakistan’s</div>
+<div class="a h2">next <span>builders.</span></div>
+<div class="a row"><div><b>1,000+</b> BUILDERS</div><div><b>19+</b> CITIES</div><div>TALENT · STARTUPS · INDUSTRY · UNIVERSITIES</div></div>
+<script>if(location.search.includes('red')){document.body.classList.add('red');document.getElementById('cz').src='logo-allwhite.png'}</script>
+</body></html>
