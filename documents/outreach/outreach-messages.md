@@ -1,5 +1,21 @@
 # AI startup outreach: hackathon credits
 
+## 0. Message for early-stage startups (YC and seed)
+
+Hi [Name], congrats on the launch of [Company]!
+
+I'm Hassan Khan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems: 1,000+ students and young builders across 19+ cities, with strong on-campus support at universities across Pakistan.
+
+We're running AI hackathons and build sprints in 2027, and [Company] would be a great fit for what our builders are making.
+
+We'd love to give [Company] a sponsored challenge track, which means hundreds of builders using your product, real feedback, and new sign-ups. In return, could you support with API credits for participants and a few larger credits for the winning teams?
+
+Happy to send a one-page overview. Would you be open to a quick chat?
+
+Hassan Khan
+Founder, Cohort Zero
+
+
 ## 1. Connection note (under 300 characters)
 
 Hi [Name], I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems: 1,000+ builders and strong campus presence across Pakistan. We're planning AI hackathons and would love [Company] on board. Open to connect?
