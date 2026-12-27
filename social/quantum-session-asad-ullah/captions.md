@@ -84,4 +84,3 @@ This is just the beginning.
 
 #CohortZero #QuantumComputing #FutureSkills #Pakistan
 
-Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0

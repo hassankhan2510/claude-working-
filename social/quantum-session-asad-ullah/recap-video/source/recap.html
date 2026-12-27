@@ -28,11 +28,14 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0D;color:#F4EFE8
 #s2c{left:70px;top:610px;width:940px;transform-origin:50% 50%}
 #s2s{left:72px;top:1180px;font-size:56px}
 /* s3 */
-#s3img{left:70px;top:200px;width:940px;height:620px}
-#s3img img{width:100%;height:100%;object-fit:cover}
-#s3k{left:70px;top:870px}
-#s3n{left:66px;top:905px;font-size:96px;line-height:1;letter-spacing:-.02em}
-#s3r{left:70px;top:1110px;font-size:30px;font-weight:700;line-height:1.45}
+#s3glow{left:120px;top:380px;width:960px;height:960px;border-radius:50%;background:radial-gradient(circle,rgba(255,46,69,.55),rgba(200,16,46,.18) 45%,transparent 70%)}
+#s3ring{left:250px;top:470px;width:760px;height:760px;border-radius:50%;border:2px solid rgba(255,46,69,.45)}
+#s3img{left:190px;top:450px;width:900px;height:900px}
+#s3img img{width:100%;height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+#s3fade{left:0;top:1020px;width:1080px;height:330px;background:linear-gradient(transparent,rgba(10,10,13,.92) 60%)}
+#s3k{left:70px;top:190px}
+#s3n{left:64px;top:225px;font-size:118px;line-height:.98;letter-spacing:-.02em}
+#s3r{left:70px;top:1170px;font-size:30px;font-weight:700;line-height:1.45}
 #s3r span{color:#FF2E45}
 /* s4 */
 #s4k{left:70px;top:200px}
@@ -80,9 +83,11 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0D;color:#F4EFE8
 </div>
 <!-- S3 -->
 <div class="sc" id="S3">
- <div class="a card" id="s3img"><img src="asad-cam.png"></div>
- <div class="a wide red" id="s3k">LIVE FROM STOCKHOLM</div>
- <div class="a serif" id="s3n">Dr. Muhammad Asad Ullah</div>
+ <div class="a" id="s3glow"></div><div class="a" id="s3ring"></div>
+ <div class="a" id="s3img"><img src="asad-cut.png"></div>
+ <div class="a" id="s3fade"></div>
+ <div class="a wide red" id="s3k">OUR SPEAKER · LIVE FROM SWEDEN</div>
+ <div class="a serif" id="s3n">Dr. Muhammad<br>Asad Ullah</div>
  <div class="a" id="s3r">Senior Researcher, <span>Ericsson Sweden</span><br>Industrial PostDoc, <span>KTH Royal Institute of Technology</span></div>
 </div>
 <!-- S4 -->
@@ -116,8 +121,8 @@ body{width:1080px;height:1350px;overflow:hidden;background:#0A0A0D;color:#F4EFE8
 </div>
 <div class="a" id="prog"></div>
 <script>
-const T=25.6;
-const S=[['S1',0,3.4],['S2',3.4,7.0],['S3',7.0,10.6],['S4',10.6,14.6],['S5',14.6,18.6],['S6',18.6,22.0],['S7',22.0,T]];
+const T=24.0;
+const S=[['S1',0,3.2],['S2',3.2,6.6],['S3',6.6,10.0],['S4',10.0,13.8],['S5',13.8,17.6],['S6',17.6,20.8],['S7',20.8,T]];
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const eo=x=>1-Math.pow(1-cl(x),3), eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
@@ -140,8 +145,9 @@ function render(t){
   inn($('s1l'),u-1.4,.6);inn($('s1m'),u-1.9,.6)}
  if(id==='S2'){inn($('s2k'),u);const k=back((u-.1)/.6);$('s2t').style.transform=`scale(${.6+.4*k})`;$('s2t').style.transformOrigin='left center';$('s2t').style.opacity=cl((u-.1)/.2);
   const c=eo((u-.6)/.9);$('s2c').style.opacity=c;$('s2c').style.transform=`perspective(1600px) translateY(${(1-c)*160}px) rotateX(${(1-c)*25}deg) scale(${1+u*.02})`;inn($('s2s'),u-1.6,.6)}
- if(id==='S3'){const c=eo(u/.8);$('s3img').style.opacity=c;$('s3img').style.clipPath=`inset(${(1-c)*50}% 0 ${(1-c)*50}% 0 round 24px)`;$('s3img').querySelector('img').style.transform=`scale(${1.12-u*.03})`;
-  inn($('s3k'),u-.6);mask($('s3n'),u-.8,.8);inn($('s3r'),u-1.4,.6)}
+ if(id==='S3'){const c=eo((u-.1)/.9);const im=$('s3img');im.style.opacity=cl((u-.1)/.3);im.style.transform=`translateY(${(1-c)*120}px) scale(${1+u*.015})`;
+  $('s3glow').style.opacity=cl(u/.6);$('s3glow').style.transform=`scale(${.8+.2*eo(u/1)+.03*Math.sin(u*3)})`;const r=back((u-.3)/.7);$('s3ring').style.opacity=cl((u-.3)/.2)*.9;$('s3ring').style.transform=`scale(${.6+.4*r})`;
+  inn($('s3k'),u-.2);mask($('s3n'),u-.4,.8);inn($('s3r'),u-1.1,.6)}
  if(id==='S4'){inn($('s4k'),u);inn($('s4q'),u-.1,.6);const q=$('s4q');$('s4s').style.backgroundSize=(eio((u-1.0)/.5)*100)+'% 9px';
   q.style.opacity=u<1.5?cl(u/.4):1-.6*cl((u-1.5)/.3);const k=back((u-1.5)/.5);$('s4n').style.opacity=cl((u-1.5)/.15);$('s4n').style.transform=`scale(${.5+.5*k}) rotate(${-4+4*eo((u-1.5)/.5)}deg)`;$('s4n').style.transformOrigin='left center';
   const c=eo((u-1.9)/.8);$('s4c').style.opacity=c;$('s4c').style.transform=`translateY(${(1-c)*120}px) scale(${1+cl(u-1.9)*.03})`}
