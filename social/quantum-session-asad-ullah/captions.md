@@ -68,3 +68,20 @@ WhatsApp group: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 #CohortZero #QuantumComputing #FutureSkills #Pakistan
 
 Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
+
+## Session recap video (recap-video/quantum-session-recap.mp4)
+
+### LinkedIn
+Saturday night. 8 PM. 100+ students from across Pakistan, live, learning quantum.
+
+Thank you, Dr. Muhammad Asad Ullah (Senior Researcher, Ericsson Sweden · KTH Royal Institute of Technology), for breaking it down so simply, and busting the biggest myth: quantum is not only for physics geniuses.
+
+The hands kept going up. The questions kept coming. The love was real.
+
+Our mission is simple: take quantum to every student, in every city, in every corner of Pakistan.
+
+This is just the beginning.
+
+#CohortZero #QuantumComputing #FutureSkills #Pakistan
+
+Music: "EDM Detection Mode" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0
