@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0F;font-family:Archivo,sans-serif;color:#fff;position:relative}
+.a{position:absolute}
+#media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}
+#shade{inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 48%,rgba(0,0,0,.55) 75%,rgba(0,0,0,.7) 100%)}
+#cap{left:70px;right:70px;top:1180px;text-align:center}
+.cl{display:block;font-weight:900;font-size:80px;line-height:1.08;letter-spacing:-.02em;text-shadow:0 4px 0 rgba(0,0,0,.5),0 10px 40px rgba(0,0,0,.7)}
+.cl.sm{font-size:40px;font-stretch:125%;font-weight:800;letter-spacing:.2em;color:#fff}
+.cl.ser{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:104px;letter-spacing:-.01em}
+.hl{background:#E0182F;padding:0 16px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
+.r{color:#FF2E45}
+#flash{inset:0;background:#fff;opacity:0}
+#grid{left:90px;right:90px;top:760px;display:grid;grid-template-columns:repeat(2,1fr);gap:28px;opacity:0}
+.pl{height:190px;border-radius:26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.pl.w{background:#fff}
+.logo-w{filter:brightness(0) invert(1)}
+#end{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;background:radial-gradient(45% 30% at 50% 46%,rgba(224,24,47,.5),transparent 70%),#0B0B0F}
+#tag{left:60px;top:70px;display:flex;align-items:center;gap:14px;font-stretch:125%;font-weight:800;font-size:24px;letter-spacing:.2em}
+#tag img{height:44px}
+#bar{left:0;top:0;height:8px;background:#E0182F}
+</style></head><body>
+<img id="media">
+<div class="a" id="shade"></div>
+<img class="a" id="card" style="left:60px;width:960px;top:560px;border-radius:26px;box-shadow:0 40px 90px rgba(0,0,0,.7);border:2px solid rgba(255,255,255,.15);opacity:0">
+<div class="a" id="grid">
+ <div class="pl"><img src="img/partner-nexaura-logo-white.png" style="height:62px"></div>
+ <div class="pl" style="flex-direction:column;gap:6px"><div style="font-weight:900;font-size:60px;letter-spacing:-.02em;line-height:1">Qawex</div><div style="font-stretch:125%;font-weight:700;font-size:20px;letter-spacing:.32em;color:#FF2E45">SOLUTIONS</div></div>
+ <div class="pl"><img src="img/hrc.png" class="logo-w" style="height:135px"></div>
+ <div class="pl"><img src="img/mashal.png" class="logo-w" style="height:135px"></div>
+ <div class="pl w"><img src="img/nutech-ais.jpg" style="height:160px;border-radius:50%"></div>
+ <div class="pl w"><img src="img/imun.jpg" style="height:160px;border-radius:50%"></div>
+</div>
+<div class="a" id="cap"></div>
+<div class="a" id="tag"><img src="img/logo-allwhite.png"></div>
+<div class="a" id="bar"></div>
+<div class="a" id="end">
+ <img src="img/logo-allwhite.png" style="height:160px">
+ <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:66px;margin-top:70px;text-align:center;line-height:1.1">Building Pakistan's next<br><span class="r">generation of builders.</span></div>
+ <div style="font-stretch:125%;font-weight:800;font-size:26px;letter-spacing:.28em;margin-top:70px;color:rgba(255,255,255,.75)">@COHORT_ZERO</div>
+</div>
+<div class="a" id="flash"></div>
+<script>
+// [start,end, media, opts, captions:[[t,html,cls]]]
+const SEQ=(p,n)=>({seq:p,n});
+const SC=[
+ [0,3.23,{img:'img/hassan.jpg',pos:'50% 30%'},{zoom:[1.0,1.12]},[[0.3,'POV:','sm'],[0.75,'you started building<br>for <span class="hl">Pakistan\'s students</span>']]],
+ [3.23,5.5,{seq:'nu',off:2.4,n:856},{zoom:[1.08,1.0]},[[3.3,'Hassan Khan','ser'],[3.81,'Founder, <span class="r">Cohort Zero</span>','sm']]],
+ [5.5,8.94,{seq:'ib',off:2.0,n:593},{zoom:[1.1,1.0]},[[5.6,'Took the stage at<br><span class="hl">Ibadat International University</span>']]],
+ [8.94,11.22,{seq:'ib',off:9.0,n:593},{zoom:[1.0,1.08]},[[9.0,'to tell students<br>one thing:']]],
+ [11.22,13.51,{seq:'ib',off:5.0,n:593},{zoom:[1.15,1.05]},[[11.25,'you can build','ser'],[11.8,'<span class="hl">from Pakistan.</span>']]],
+ [13.51,16.39,{seq:'nu',off:14.0,n:856},{zoom:[1.0,1.1]},[[13.55,'President,','sm'],[13.9,'NUTECH Accessibility<br>&amp; <span class="hl">Inclusion Society</span>']]],
+ [16.39,19.02,{seq:'nu',off:18.3,n:856},{zoom:[1.1,1.0]},[[16.45,'Because tech should'],[16.95,'<span class="hl">include everyone.</span>']]],
+ [19.02,22.08,{seq:'ma',off:0,n:96},{zoom:[1.0,1.08]},[[19.05,'Signing MoUs','ser'],[19.6,'for <span class="hl">our students</span>']]],
+ [22.08,23.8,{seq:'mb',off:0,n:54},{zoom:[1.05,1.0]},[[22.1,'Mashal &amp; the<br><span class="hl">Human Rights Council</span><br>of Pakistan']]],
+ [23.8,26.66,{img:'img/hassan.jpg',pos:'50% 30%',dim:.22,blur:16},{grid:1},[[23.85,'Our partners','sm']]],
+ [26.66,27.82,{img:'img/session-saad-siddique-crop.jpg',card:1,dim:.35,blur:24,pos:'50% 50%'},{zoom:[1.05,1.0]},[[26.7,'Experts from <span class="hl">Microsoft</span>,']]],
+ [27.82,28.96,{img:'img/meet1.png',card:1,dim:.35,blur:24,pos:'30% 50%'},{zoom:[1.05,1.0]},[[27.85,'<span class="hl">Ericsson</span> &amp; <span class="hl">Harvard</span>']]],
+ [28.96,30.09,{img:'img/meet2.jpg',card:1,dim:.35,blur:24,pos:'35% 50%'},{zoom:[1.05,1.0]},[[28.99,'live for our students']]],
+ [30.09,31.79,{img:'img/event-ibadat-award.jpg',pos:'38% 50%'},{zoom:[1.0,1.1]},[[30.12,'<span class="hl">1,000+</span> builders.'],[30.65,'<span class="hl">19+</span> cities.']]],
+ [31.79,35.81,{img:'img/event-ibadat-talk-1.jpg',pos:'50% 40%',bw:1},{zoom:[1.04,1.16]},[[32.1,'This was never<br>about me.'],[33.51,'It\'s about them.','ser']]],
+ [35.81,38.64,{seq:'ib',off:12.0,n:593},{zoom:[1.0,1.1]},[[35.85,'For every student'],[36.73,'who <span class="hl">builds anyway.</span>']]],
+ [38.64,40.45,{img:'img/event-ibadat-talk-2.jpg',pos:'50% 40%'},{zoom:[1.12,1.0]},[[38.68,'Pakistan\'s next generation'],[39.24,'is <span class="hl">already building.</span>']]],
+];
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const eo=x=>1-Math.pow(1-cl(x),3);
+const pad=n=>String(n).padStart(4,'0');
+let lastCap='';
+async function render(t){
+ const media=$('media');let waits=[];
+ const sc=SC.find(s=>t>=s[0]&&t<s[1]);
+ $('end').style.opacity=t>=40.45?eo((t-40.45)/.5):0;
+ const fl=SC.some(s=>t>=s[0]&&t<s[0]+.12)?1-(t-SC.find(s=>t>=s[0]&&t<s[0]+.12)[0])/.12:0;$('flash').style.opacity=t<0.2?0:fl*.35;
+ $('bar').style.width=(cl(t/42.6)*1080)+'px';
+ if(!sc){$('cap').innerHTML='';$('grid').style.opacity=0;return;}
+ const [a,b,m,o,caps]=sc;const p=cl((t-a)/(b-a));
+ let src;if(m.seq){const i=cl(Math.floor((m.off+(t-a))*30)+1,1,m.n);src=`frames/${m.seq}_${pad(i)}.jpg`;}else src=m.img;
+ if(media.getAttribute('src')!==src){media.src=src;waits.push(media.decode().catch(()=>{}));}
+ media.style.objectPosition=m.pos||'50% 50%';
+ let f='';if(m.bw)f+='grayscale(1) contrast(1.1) brightness(.8) ';if(m.dim)f+=`brightness(${m.dim}) `;if(m.blur)f+=`blur(${m.blur}px) `;media.style.filter=f||'none';
+ const z=o.zoom||[1,1];const punch=1+.06*Math.exp(-(t-a)*9);media.style.transform=`scale(${(z[0]+(z[1]-z[0])*p)*punch})`;
+ const cd=$('card');if(m.card){if(cd.getAttribute('src')!==m.img){cd.src=m.img;waits.push(cd.decode().catch(()=>{}));}const q=eo((t-a)/.3);cd.style.opacity=1;cd.style.transform=`translateY(${(1-q)*80}px) rotate(${(1-q)*-3}deg)`;}else cd.style.opacity=0;
+ // grid
+ const g=$('grid');if(o.grid){g.style.opacity=1;[...g.children].forEach((e,i)=>{const q=eo((t-(a+.25+i*.3))/.3);e.style.opacity=q;e.style.transform=`scale(${.8+.2*q})`;});}else g.style.opacity=0;
+ // captions: show all captions whose time passed; pop-in
+ const shown=caps.filter(c=>t>=c[0]);
+ const html=shown.map((c,i)=>`<span class="cl ${c[2]||''}" data-t="${c[0]}">${c[1]}</span>`).join('');
+ if(html!==lastCap){$('cap').innerHTML=html;lastCap=html;}
+ $('cap').style.top=o.grid?'560px':'1180px';
+ [...$('cap').children].forEach(e=>{const q=eo((t-(+e.dataset.t))/.22);e.style.opacity=q;e.style.transform=`scale(${1.25-.25*q})`;});
+ await Promise.all(waits);
+}
+</script></body></html>
