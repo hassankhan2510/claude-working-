@@ -1,8 +1,19 @@
 [
- {"company":"Floot","founders":[],"yc":"floot"},
- {"company":"Orchids","founders":[],"yc":"orchids"},
- {"company":"Same","founders":[],"yc":"same"},
- {"company":"a0.dev","founders":[],"yc":"a0-dev"},
- {"company":"Rork","founders":[],"yc":"rork"},
- {"company":"Tempo Labs","founders":[],"yc":"tempo-labs"}
+ {"company":"Tavily","founders":["Rotem Weiss"]},
+ {"company":"Firecrawl","founders":["Caleb Peffer","Nicolas Camara","Eric Ciarla"],"yc":"firecrawl"},
+ {"company":"Daytona","founders":["Ivan Burazin"]},
+ {"company":"Exa","founders":["Will Bryk","Jeff Wang"]},
+ {"company":"Vapi","founders":["Jordan Dearsley","Nikhil Gupta"],"yc":"vapi"},
+ {"company":"Nebius","founders":[]},
+ {"company":"Browserbase","founders":["Paul Klein"]},
+ {"company":"Composio","founders":["Soham Ganatra","Karan Vaidya"]},
+ {"company":"Convex","founders":["Jamie Turner","James Cowling"]},
+ {"company":"n8n","founders":["Jan Oberhauser"]},
+ {"company":"Wispr Flow","founders":["Tanay Kothari"]},
+ {"company":"Lovable","founders":["Anton Osika"]},
+ {"company":"Backboard.io","founders":[]},
+ {"company":"Momen","founders":[]},
+ {"company":"Agentboxd","founders":[]},
+ {"company":"DevSwarm","founders":[]},
+ {"company":"Napster API","founders":[]}
 ]
