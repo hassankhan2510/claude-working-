@@ -1,0 +1,58 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Archivo,sans-serif;position:relative;--acc:#E0182F;--ink:#F4EFE8;--sub:rgba(244,239,232,.8);--card:#15141A;--cardfg:#F4EFE8;--ftbg:#E0182F;--ftfg:#fff;--ctab:#0B0B0F;--ctaf:#fff;background:#0B0B0F;color:var(--ink)}
+body.white{background:#fff;--acc:#E0182F;--ink:#0B0B0F;--sub:#3A3540;--card:#0B0B0F;--cardfg:#fff;--ftbg:#0B0B0F;--ftfg:#fff;--ctab:#E0182F;--ctaf:#fff}
+body.red{background:linear-gradient(160deg,#FF2E45 0%,#E0182F 38%,#A50C24 78%,#6E0718 100%);--acc:#0B0B0F;--ink:#fff;--sub:rgba(255,255,255,.88);--card:#0B0B0F;--cardfg:#fff;--ftbg:#fff;--ftfg:#0B0B0F;--ctab:#0B0B0F;--ctaf:#fff}
+.a{position:absolute}
+#glow{inset:0;background:radial-gradient(50% 40% at 80% 60%,rgba(224,24,47,.4),transparent 70%),radial-gradient(40% 30% at 0% 0%,rgba(224,24,47,.18),transparent 70%)}
+body.white #glow{background:radial-gradient(50% 40% at 80% 62%,rgba(224,24,47,.14),transparent 70%)}
+body.red #glow{background:radial-gradient(45% 35% at 78% 60%,rgba(255,255,255,.22),transparent 70%)}
+#big{right:-40px;top:470px;font-stretch:62%;font-weight:900;font-size:560px;line-height:.8;color:transparent;-webkit-text-stroke:3px rgba(224,24,47,.35);letter-spacing:-.02em}
+body.white #big{-webkit-text-stroke:3px rgba(224,24,47,.22)}
+body.red #big{-webkit-text-stroke:3px rgba(255,255,255,.28)}
+#top{left:64px;right:64px;top:58px;display:flex;justify-content:space-between;align-items:center}
+#top img{height:42px}
+.pill{display:flex;align-items:center;gap:12px;font-stretch:125%;font-weight:800;font-size:15px;letter-spacing:.22em;padding:12px 22px;border-radius:40px;background:var(--acc);color:#fff}
+body.red .pill{background:#fff;color:#C8102E}
+.pill i{width:9px;height:9px;border-radius:50%;background:currentColor}
+#eyb{left:66px;top:165px;font-stretch:125%;font-weight:800;font-size:16px;letter-spacing:.24em;color:var(--acc)}
+body.red #eyb{color:#fff;opacity:.9}
+#h1{left:62px;top:195px;font-family:"Instrument Serif",serif;font-style:italic;font-size:118px;line-height:1}
+#h2{left:58px;top:305px;font-stretch:62%;font-weight:900;font-size:150px;line-height:.86;white-space:nowrap;letter-spacing:-.01em}
+#h2 span{color:var(--acc)}
+#sub{left:66px;top:450px;width:560px;font-size:34px;line-height:1.3;color:var(--sub)}
+#sub b{color:var(--ink);font-weight:800}
+#aud{left:66px;top:592px;font-stretch:125%;font-weight:800;font-size:15px;letter-spacing:.2em;color:var(--ink);opacity:.75}
+#ph{left:500px;top:470px;width:620px;height:730px}
+#ph img{width:100%;height:100%;object-fit:contain;object-position:bottom right;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+#card{left:56px;top:700px;width:500px;background:var(--card);color:var(--cardfg);border-radius:26px;padding:28px 32px;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+#card .k{font-stretch:125%;font-size:14px;font-weight:800;letter-spacing:.28em;color:#FF4A5E}
+#card h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:54px;line-height:1;margin:10px 0 16px}
+.cred{display:flex;flex-direction:column;gap:11px}
+.cred div{display:flex;gap:12px;font-size:18px;line-height:1.35;color:rgba(255,255,255,.85)}
+.cred div:before{content:"";flex:none;width:4px;height:22px;border-radius:2px;background:#FF2E45;margin-top:1px}
+.cred b{color:#fff}
+#ft{left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;justify-content:space-between;padding:0 60px;background:var(--ftbg);color:var(--ftfg)}
+.dt{display:flex;align-items:center;gap:22px}
+.dt b{font-stretch:62%;font-size:96px;font-weight:900;line-height:1}
+.dt div{display:flex;flex-direction:column;gap:4px;padding-left:22px;border-left:3px solid currentColor}
+.dt div span:first-child{font-stretch:125%;font-size:22px;font-weight:800;letter-spacing:.14em}
+.dt div span+span{font-size:20px;font-weight:600;opacity:.8}
+.cta{font-stretch:125%;font-weight:800;font-size:18px;letter-spacing:.12em;padding:22px 34px;border-radius:50px;background:var(--ctab);color:var(--ctaf)}
+body.red .dt b{color:#C8102E}
+body.red #logo{filter:brightness(0) invert(1)}
+</style></head><body>
+<div class="a" id="glow"></div><div class="a" id="big">100</div>
+<div class="a" id="top"><img id="logo" src="logo-cz-white.png"><div class="pill"><i></i>LIVE SESSION</div></div>
+<div class="a" id="eyb">NO BIG BUDGET. NO WASTED ADS.</div>
+<div class="a" id="h1">Your First</div>
+<div class="a" id="h2"><span>100</span> CUSTOMERS</div>
+<div class="a" id="sub">Real customers on a small budget, plus <b>Meta Ads</b> explained simply.</div>
+<div class="a" id="aud">FOR FOUNDERS · FREELANCERS · STUDENTS</div>
+<div class="a" id="ph"><img src="shahab-cut.png"></div>
+<div class="a" id="card"><div class="k">SPEAKER</div><h2>Muhammad<br>Shahab Iqbal</h2><div class="cred"><div><span><b>Founder &amp; CEO</b>, The Digital Corporation</span></div><div><span><b>Founder &amp; CEO</b>, CV Ustad</span></div><div><span>Scaled <b>50+ B2B &amp; agency</b> clients</span></div></div></div>
+<div class="a" id="ft"><div class="dt"><b>02</b><div><span>JANUARY 2027</span><span>Saturday · 9:00 PM PKT</span></div></div><div class="cta">REGISTER NOW</div></div>
+<script>const t=(location.search.match(/t=(\w+)/)||[])[1];if(t){document.body.classList.add(t);if(t==='white')document.getElementById('logo').src='logo-cz.png'}</script>
+</body></html>
