@@ -1,0 +1,193 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0F;font-family:Archivo,sans-serif;color:#fff}
+.sc{position:absolute;inset:0;opacity:0;overflow:hidden}
+.a{position:absolute}
+.glow{inset:0;background:radial-gradient(60% 40% at 50% 45%,rgba(224,24,47,.28),transparent 70%)}
+.lines{inset:0;opacity:.07;background:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 135px)}
+.big{font-weight:800;font-size:104px;line-height:1.02;letter-spacing:-.03em}
+.ser{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.red{color:#FF2E45}
+.lbl{font-stretch:125%;font-weight:800;font-size:22px;letter-spacing:.28em}
+.pill{display:inline-flex;align-items:center;gap:14px;background:#E0182F;color:#fff;font-stretch:125%;font-weight:800;font-size:22px;letter-spacing:.22em;padding:16px 28px;border-radius:50px}
+.pill i{width:12px;height:12px;border-radius:50%;background:#fff}
+.full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{inset:0;background:linear-gradient(180deg,rgba(11,11,15,.55) 0%,rgba(11,11,15,0) 22%,rgba(11,11,15,0) 50%,rgba(11,11,15,.92) 85%)}
+.ln{display:block;will-change:transform,opacity}
+.card{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6);border:2px solid rgba(255,255,255,.12)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.logo-w{filter:brightness(0) invert(1)}
+</style></head><body>
+
+<!-- S1 -->
+<div class="sc" id="s1"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a lbl red" style="left:90px;top:700px" id="s1l">COHORT ZERO</div>
+ <div class="a" style="left:90px;top:770px;width:900px">
+  <span class="ln big" id="s1a">Somewhere in Pakistan,</span>
+  <span class="ln big ser red" style="font-size:118px;margin-top:14px" id="s1b">a student has a big idea</span>
+ </div></div>
+
+<!-- S2 -->
+<div class="sc" id="s2"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" style="left:90px;top:720px;width:900px">
+  <span class="ln big" style="color:rgba(255,255,255,.9)" id="s2a">and nowhere to take it.</span>
+  <span class="ln big" style="font-size:150px;margin-top:40px" id="s2b">So we built</span>
+  <span class="ln big ser red" style="font-size:190px;line-height:.95" id="s2c">the place.</span>
+  <div style="height:8px;background:#E0182F;margin-top:26px;transform-origin:left" id="s2u"></div>
+ </div></div>
+
+<!-- S3 Ibadat clip -->
+<div class="sc" id="s3"><img class="full" id="ib"><div class="a shade"></div>
+ <div class="a" style="left:70px;top:90px" id="s3p"><span class="pill"><i></i>ON STAGE</span></div>
+ <div class="a" style="left:70px;right:70px;bottom:220px" id="s3t">
+  <div class="lbl red" style="margin-bottom:18px">IBADAT INTERNATIONAL UNIVERSITY</div>
+  <div class="big" style="font-size:88px">Talking to the students<br><span class="ser red" style="font-size:100px">who will build what's next.</span></div>
+ </div></div>
+
+<!-- S4 stats -->
+<div class="sc" id="s4"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" style="left:90px;top:560px">
+  <div style="font-stretch:62%;font-weight:900;font-size:330px;line-height:.82;letter-spacing:-.02em" id="s4n">1,000+</div>
+  <div class="ser" style="font-size:96px;margin-top:6px" id="s4a">builders</div>
+  <div style="display:flex;align-items:baseline;gap:30px;margin-top:70px" id="s4b"><span style="font-stretch:62%;font-weight:900;font-size:220px;line-height:.82" class="red">19+</span><span class="ser" style="font-size:96px">cities</span></div>
+  <div class="lbl" style="margin-top:60px;color:rgba(255,255,255,.7)" id="s4c">ONE MISSION.</div>
+ </div></div>
+
+<!-- S5 NUTECH clip -->
+<div class="sc" id="s5"><img class="full" id="nu"><div class="a shade"></div>
+ <div class="a" style="left:70px;top:90px"><span class="pill"><i></i>ACCESSIBILITY &amp; INCLUSION</span></div>
+ <div class="a" style="left:70px;right:70px;bottom:220px" id="s5t">
+  <div class="lbl red" style="margin-bottom:18px">NUTECH · ISLAMABAD</div>
+  <div class="big" style="font-size:92px">Tech that leaves<br><span class="ser red" style="font-size:110px">no one behind.</span></div>
+ </div></div>
+
+<!-- S6 MoU clip -->
+<div class="sc" id="s6"><img class="full" id="ma"><div class="a shade"></div>
+ <div class="a" style="left:70px;top:90px"><span class="pill"><i></i>OFFICIAL PARTNERSHIP</span></div>
+ <div class="a" style="left:70px;right:70px;bottom:200px" id="s6t">
+  <div class="big" style="font-size:96px">Cohort Zero <span class="red">×</span> Mashal</div>
+  <div class="ser" style="font-size:64px;margin-top:10px;color:rgba(255,255,255,.9)">a wing of the Human Rights Council of Pakistan</div>
+  <div style="display:flex;gap:40px;align-items:center;margin-top:40px" id="s6l"><img src="img/hrc.png" class="logo-w" style="height:120px"><img src="img/mashal.png" class="logo-w" style="height:120px"></div>
+ </div></div>
+
+<!-- S7 NexAura -->
+<div class="sc" id="s7"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" id="ring1" style="left:240px;top:420px;width:600px;height:600px;border-radius:50%;border:2px solid rgba(255,46,69,.5)"></div>
+ <div class="a" id="ring2" style="left:140px;top:320px;width:800px;height:800px;border-radius:50%;border:2px solid rgba(255,46,69,.22)"></div>
+ <div class="a" style="left:0;right:0;top:560px;display:flex;flex-direction:column;align-items:center;gap:40px" id="s7l">
+  <img src="img/logo-allwhite.png" style="height:120px">
+  <div class="red" style="font-size:90px;font-weight:300;line-height:1">×</div>
+  <img src="img/partner-nexaura-logo-white.png" style="height:96px">
+ </div>
+ <div class="a" style="left:90px;right:90px;top:1260px;text-align:center" id="s7t">
+  <div class="lbl red" style="margin-bottom:22px">COLLABORATION</div>
+  <div class="big" style="font-size:78px">Bringing enterprise AI<br><span class="ser red" style="font-size:92px">closer to Pakistan's students.</span></div>
+ </div></div>
+
+<!-- S8 partners -->
+<div class="sc" id="s8"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" style="left:90px;right:90px;top:420px" id="s8t">
+  <div class="lbl red" style="margin-bottom:24px">TOGETHER WITH</div>
+  <div class="big" style="font-size:84px">Signed MoUs and partnerships<br><span class="ser red" style="font-size:98px">in Pakistan and abroad.</span></div>
+ </div>
+ <div class="a" style="left:90px;right:90px;top:1020px;display:grid;grid-template-columns:repeat(2,1fr);gap:34px">
+  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/partner-nexaura-logo-white.png" style="height:70px"></div>
+  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/hrc.png" class="logo-w" style="height:150px"></div>
+  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/mashal.png" class="logo-w" style="height:150px"></div>
+  <div class="pl" style="height:220px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:center;gap:24px"><img src="img/nutech-ais.jpg" style="height:170px;border-radius:50%"><img src="img/imun.jpg" style="height:170px;border-radius:50%"></div>
+ </div></div>
+
+<!-- S9 sessions -->
+<div class="sc" id="s9"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" style="left:90px;right:90px;top:250px" id="s9t">
+  <div class="lbl red" style="margin-bottom:22px">LIVE SESSIONS</div>
+  <div class="big" style="font-size:80px">Experts from Harvard,<br>Microsoft and Ericsson.<br><span class="ser red" style="font-size:96px">Live, for Pakistani students.</span></div>
+ </div>
+ <div class="card" id="c1" style="left:80px;top:900px;width:920px;height:453px"><img src="img/session-saad-siddique-crop.jpg"></div>
+ <div class="card" id="c2" style="left:80px;top:900px;width:920px;height:434px"><img src="img/meet1.png"></div>
+ <div class="card" id="c3" style="left:80px;top:900px;width:920px;height:427px"><img src="img/skills.png"></div>
+ <div class="card" id="c4" style="left:80px;top:900px;width:920px;height:409px"><img src="img/meet2.jpg"></div>
+ <div class="card" id="c5" style="left:200px;top:860px;width:680px;height:907px"><img src="img/event-ibadat-talk-2.jpg"></div>
+</div>
+
+<!-- S10 emotional -->
+<div class="sc" id="s10"><img class="full" id="s10i" src="img/event-ibadat-talk-1.jpg" style="filter:grayscale(1) contrast(1.1) brightness(.75)">
+ <div class="a" style="inset:0;background:linear-gradient(180deg,rgba(11,11,15,.2),rgba(110,7,24,.35) 50%,rgba(11,11,15,.95) 85%)"></div>
+ <div class="a" style="left:80px;right:80px;bottom:260px">
+  <span class="ln big" style="font-size:100px" id="s10a">This was never<br>about us.</span>
+  <span class="ln big ser red" style="font-size:150px;margin-top:20px" id="s10b">It's about them.</span>
+ </div></div>
+
+<!-- S11 -->
+<div class="sc" id="s11"><div class="a glow"></div><div class="a lines"></div>
+ <div class="a" style="left:90px;top:640px;width:900px" id="s11g1">
+  <span class="ln big" id="s11a">For every student</span>
+  <span class="ln big ser red" style="font-size:124px" id="s11b">who builds anyway,</span>
+  <span class="ln big" id="s11c">across Pakistan.</span>
+ </div>
+ <div class="a" style="left:90px;top:700px;width:900px" id="s11g2">
+  <span class="ln big" style="font-size:96px" id="s11d">Pakistan's next generation</span>
+  <span class="ln big ser red" style="font-size:150px;line-height:1" id="s11e">is already building.</span>
+ </div></div>
+
+<!-- S12 end -->
+<div class="sc" id="s12"><div class="a" id="burst" style="inset:0;background:radial-gradient(45% 30% at 50% 44%,rgba(224,24,47,.55),transparent 70%)"></div><div class="a lines"></div>
+ <div class="a" style="left:0;right:0;top:640px;display:flex;flex-direction:column;align-items:center" id="s12l">
+  <img src="img/logo-allwhite.png" style="height:170px">
+  <div class="ser" style="font-size:66px;margin-top:70px;text-align:center;line-height:1.1">Building Pakistan's next<br><span class="red">generation of builders.</span></div>
+  <div class="lbl" style="margin-top:80px;color:rgba(255,255,255,.75)">@COHORT_ZERO</div>
+ </div></div>
+
+<script>
+const S=[['s1',0,3.23],['s2',3.23,7.04],['s3',7.04,11.80],['s4',11.80,14.65],['s5',14.65,18.85],['s6',18.85,23.80],['s7',23.80,26.66],['s8',26.66,28.75],['s9',28.75,31.79],['s10',31.79,35.81],['s11',35.81,40.45],['s12',40.45,99]];
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-cl(x),3);
+function rise(el,t,t0,d=.55,dy=60){const p=eo((t-t0)/d);el.style.opacity=p;el.style.transform=`translateY(${(1-p)*dy}px)`;}
+function out(el,t,t0,d=.35){const p=cl((t-t0)/d);el.style.opacity=(+el.style.opacity||1)*(1-p);}
+function pad(n){return String(n).padStart(4,'0')}
+const IMG={};
+function seq(id,prefix,n,t,t0){const i=cl(Math.floor((t-t0)*30)+1,1,n);const src=`frames/${prefix}_${pad(i)}.jpg`;const el=$(id);if(el.getAttribute('src')!==src){el.src=src;return el.decode().catch(()=>{});}}
+async function render(t){
+ const waits=[];
+ for(const [id,a,b] of S){const el=$(id);const vis=t>=a&&t<b;el.style.opacity=vis?1:0;}
+ // punch on cuts
+ for(const [id,a] of S){const el=$(id);const k=eo((t-a)/.35);el.style.transform=`scale(${1.04-.04*k})`;}
+ // S1
+ $('s1l').style.opacity=eo((t-.3)/.6);rise($('s1a'),t,.6);rise($('s1b'),t,1.74,.7);
+ // S2
+ rise($('s2a'),t,3.23);$('s2a').style.opacity=t>4.95?Math.max(.25,1-(t-4.95)/.4):$('s2a').style.opacity;
+ rise($('s2b'),t,5.5,.45,80);rise($('s2c'),t,6.08,.5,80);$('s2u').style.transform=`scaleX(${eo((t-6.3)/.6)})`;
+ // S3
+ if(t>=7.04&&t<11.8){waits.push(seq('ib','ib',143,t,7.04));}
+ rise($('s3t'),t,7.6);rise($('s3p'),t,7.2,.4,-30);
+ // S4
+ const n=Math.round(1000*eo((t-11.8)/.9));$('s4n').textContent=(n>=1000?'1,000':n.toLocaleString())+'+';
+ rise($('s4a'),t,12.2);rise($('s4b'),t,13.51,.45);rise($('s4c'),t,14.09,.4);
+ // S5
+ if(t>=14.65&&t<18.85){waits.push(seq('nu','nu',126,t,14.65));}
+ rise($('s5t'),t,15.23);
+ // S6
+ if(t>=18.85&&t<23.8){ if(t<22.05) waits.push(seq('ma','ma',96,t,18.85)); else waits.push(seq('ma','mb',54,t,22.05)); }
+ rise($('s6t'),t,19.23);$('s6l').style.opacity=eo((t-22.08)/.5);
+ // S7
+ const r=cl((t-23.8)/2.86);$('ring1').style.transform=`scale(${.7+.4*r})`;$('ring2').style.transform=`scale(${.8+.3*r}) rotate(${r*20}deg)`;
+ rise($('s7l'),t,23.8,.6,40);rise($('s7t'),t,24.94,.55);
+ // S8
+ rise($('s8t'),t,26.66,.45);document.querySelectorAll('.pl').forEach((e,i)=>{const p=eo((t-(26.95+i*.42))/.35);e.style.opacity=p;e.style.transform=`scale(${.85+.15*p})`;});
+ // S9 cards on beats
+ rise($('s9t'),t,28.75,.4);
+ const cb=[28.75,29.51,30.09,30.65,31.23];
+ ['c1','c2','c3','c4','c5'].forEach((id,i)=>{const e=$(id);const p=eo((t-cb[i])/.3);const nxt=i<4?eo((t-cb[i+1])/.3):0;e.style.opacity=t<cb[i]?0:(i<4?1-nxt*.0:1);e.style.zIndex=10+i;const rot=[-3,2,-2,3,0][i];e.style.transform=`translateY(${(1-p)*120}px) rotate(${rot*p}deg) scale(${1-nxt*.06})`;});
+ // S10
+ const z=cl((t-31.79)/4.02);$('s10i').style.transform=`scale(${1.06+.1*z})`;rise($('s10a'),t,32.2,.6);rise($('s10b'),t,33.51,.7);
+ // S11
+ rise($('s11a'),t,35.81);rise($('s11b'),t,36.73);rise($('s11c'),t,37.5);
+ const g=cl((t-38.5)/.3);$('s11g1').style.opacity=1-g;$('s11g2').style.opacity=g;rise($('s11d'),t,38.64,.5);rise($('s11e'),t,39.24,.6);
+ // S12
+ const e=eo((t-40.45)/.8);$('s12l').style.opacity=e;$('s12l').style.transform=`scale(${1.12-.12*e})`;$('burst').style.opacity=.6+.4*Math.exp(-(t-40.45)*1.5);
+ await Promise.all(waits);
+}
+</script></body></html>
