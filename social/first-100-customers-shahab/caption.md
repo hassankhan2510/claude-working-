@@ -44,7 +44,7 @@ What you'll learn:
 📍 Live online
 
 Register here 👇
-[registration link]
+https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 Share this with a friend who's starting a business or freelancing.
 
@@ -71,7 +71,7 @@ This session is for founders, freelancers and students across Pakistan who want 
 🕘 9:00 PM PKT
 📍 Live online
 
-Register here: [registration link]
+Register here: https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 #CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
 
@@ -107,7 +107,7 @@ What you'll learn:
 📍 Live online
 
 Seats are filling up. Register now 👇
-[registration link]
+https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 Tag a friend who's starting a business. They need this.
 
@@ -135,7 +135,7 @@ If you're a founder, freelancer or student in Pakistan who wants real customers,
 🕘 9:00 PM PKT
 📍 Live online
 
-Register here: [registration link]
+Register here: https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 #CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
 
@@ -156,7 +156,7 @@ Learn how to get your first 100 customers without a big budget, live this Saturd
 📅 Saturday, 2 Jan · 🕘 9:00 PM PKT · 📍 Live online
 
 Register 👇
-[registration link]
+https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 ### LinkedIn, short
 
@@ -169,6 +169,6 @@ This Saturday, Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation a
 • A system you can start using the same week
 
 📅 Saturday, 2 January 2027 · 9:00 PM PKT · Live online
-Register: [registration link]
+Register: https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
 
 #CohortZero #Startups #Founders #MetaAds #Pakistan
