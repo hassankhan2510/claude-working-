@@ -15,12 +15,51 @@ Also: Figma's **Campus Leaders** program expanded to India in January 2027. Paki
 
 ---
 
-## 1. Message to Friends of Figma Islamabad (Iqbal / Haroon)
+## Message to Figma global (Jordan Scott, KB Hunt, Lauren McCann)
+
+### LinkedIn connection note (under 300 characters)
+
+```
+Hi Jordan, I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems with 1,000+ builders across 19+ cities. We're launching a Figma-based UI/UX and AI design course for Pakistani students and would love Figma on board. Open to connect?
+```
+
+### Full message (after they accept, or by email)
+
+```
+Hi Jordan,
+
+I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems with 1,000+ students and young builders across 19+ cities.
+
+We're launching a UI/UX design course for Pakistani students, built entirely on Figma, with a strong AI track (Figma Make and AI-assisted prototyping), led by our own trainer.
+
+We'll run everything end to end: the course, the trainer, the students and the final projects. From Figma, we'd only need two things:
+
+• Dedicated access for our students: a redeem code or a special link so every student can use Figma's full features while building their course projects
+• Rewards for top performers: coupon codes for a few months of Figma Professional for the best projects
+
+What Figma gets:
+• Hundreds of Pakistani students learning design on Figma from day one
+• Figma's logo and name on the course, certificates and all our promotion
+• A showcase of the best student projects, shared across our network
+• A ready-made partner for any future Figma programme in Pakistan
+
+Pakistan has a huge, young design talent pool, and we'd love to build it with Figma. Who on your team is best to take this forward?
+
+Hassan Khan
+Founder, Cohort Zero
+cohortzero.co@gmail.com
+```
+
+For KB Hunt or Lauren McCann, change only the name in the first line.
+
+---
+
+## Later: Friends of Figma Islamabad (Iqbal / Haroon)
 
 ```
 Hi Iqbal,
 
-I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems with 1,000+ builders across 19+ cities and strong on-campus support across Pakistan.
+I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems with 1,000+ builders across 19+ cities.
 
 We're launching a UI/UX design course for Pakistani students, built on Figma and covering how AI fits into the design workflow, led by our trainer [Trainer name].
 
@@ -30,30 +69,6 @@ As Friends of Figma Islamabad, you're the natural partner for this. A few ideas:
 • A joint showcase meetup in Islamabad for the best student work
 
 Would you be open to a quick call this week?
-
-Hassan Khan
-Founder, Cohort Zero
-```
-
-## 2. LinkedIn connection note: Jordan Scott / KB Hunt (under 300 characters)
-
-```
-Hi Jordan, I'm Hassan, Founder of Cohort Zero, 1,000+ student builders across 19+ cities in Pakistan. We're launching a Figma-based UI/UX and AI design course for Pakistani students and would love to explore working with Figma's programs. Open to connect?
-```
-
-## 3. After they accept (Figma global)
-
-```
-Thanks for connecting, [Name]!
-
-Cohort Zero is one of Pakistan's fastest-growing builder ecosystems: 1,000+ students and young builders across 19+ cities, with strong on-campus support across Pakistan.
-
-We're launching a UI/UX design course built on Figma, with a strong AI track (Figma Make, AI-assisted prototyping), led by our trainer [Trainer name]. We'd love Figma involved:
-• Figma for Education access for our students
-• Friends of Figma support for sessions across Pakistani cities
-• Cohort Zero as a pilot partner if Campus Leaders comes to Pakistan
-
-Pakistan has a huge, young design talent pool, and we'd love to build it with Figma. Who on your team is best to take this forward?
 
 Hassan Khan
 Founder, Cohort Zero
