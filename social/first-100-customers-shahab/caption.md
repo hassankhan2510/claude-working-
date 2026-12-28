@@ -138,3 +138,37 @@ If you're a founder, freelancer or student in Pakistan who wants real customers,
 Register here: [registration link]
 
 #CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
+
+## Short hook-first versions
+
+### Network version (WhatsApp), short
+
+🚨 *Spending on ads and getting nothing back?*
+
+Learn how to get your first 100 customers without a big budget, live this Saturday.
+
+🎤 *Muhammad Shahab Iqbal*, Founder & CEO of The Digital Corporation and CV Ustad (50+ B2B and agency clients scaled)
+
+✅ Your first 100 customers on a small budget
+✅ Meta Ads, explained simply
+✅ A system you can use the same week
+
+📅 Saturday, 2 Jan · 🕘 9:00 PM PKT · 📍 Live online
+
+Register 👇
+[registration link]
+
+### LinkedIn, short
+
+You don't need a big budget to get your first 100 customers. You need the right system.
+
+This Saturday, Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation and CV Ustad, who has scaled 50+ B2B and agency clients, shows you how, live with Cohort Zero.
+
+• Your first 100 customers on a small budget
+• Meta Ads, explained simply
+• A system you can start using the same week
+
+📅 Saturday, 2 January 2027 · 9:00 PM PKT · Live online
+Register: [registration link]
+
+#CohortZero #Startups #Founders #MetaAds #Pakistan
