@@ -19,3 +19,58 @@ Join Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation and CV Usta
 Register now. Link in bio.
 
 #CohortZero #Startups #Founders #MetaAds #DigitalMarketing #Pakistan #Freelancing
+
+## Network version (WhatsApp groups and broadcast)
+
+Assalamualaikum everyone 👋
+
+Getting your first customers is the hardest part of building anything. Most people try to fix it by spending on ads, and most of that money never comes back.
+
+This Saturday, Cohort Zero is hosting a live session on exactly this:
+
+🎯 *Your First 100 Customers Without a Big Budget & Meta Ads, Explained Simply*
+
+🎤 Speaker: *Muhammad Shahab Iqbal*, Founder & CEO of The Digital Corporation and CV Ustad. He has scaled 50+ B2B and agency clients.
+
+What you'll learn:
+✅ How to find and close your first 100 customers on a small budget
+✅ Meta Ads explained simply: what works and what wastes money
+✅ A step-by-step system you can start using the same week
+
+👥 For founders, freelancers and students across Pakistan
+
+📅 Saturday, 2 January 2027
+🕘 9:00 PM PKT
+📍 Live online
+
+Register here 👇
+[registration link]
+
+Share this with a friend who's starting a business or freelancing.
+
+## LinkedIn caption
+
+Your first 100 customers don't need a big budget. They need the right system.
+
+Most early-stage founders and freelancers face the same problem. They have a product or a service, but no steady way to bring in customers. So they spend on ads, the results don't come, and the money is gone.
+
+This Saturday, Cohort Zero is hosting a live session to fix that.
+
+"Your First 100 Customers Without a Big Budget & Meta Ads, Explained Simply"
+
+Our speaker is Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation and CV Ustad, who has scaled 50+ B2B and agency clients.
+
+In this session, you'll learn:
+• How to find and close your first 100 customers on a small budget
+• How Meta Ads actually work, explained simply: what to spend on and what to avoid
+• A practical customer acquisition system you can start using the same week
+
+This session is for founders, freelancers and students across Pakistan who want real customers, not just more followers.
+
+📅 Saturday, 2 January 2027
+🕘 9:00 PM PKT
+📍 Live online
+
+Register here: [registration link]
+
+#CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
