@@ -17,6 +17,11 @@ Also: Figma's **Campus Leaders** program expanded to India in January 2027. Paki
 
 ## Message to Figma global (Jordan Scott, KB Hunt, Lauren McCann)
 
+**How to reach them** (their personal emails are not public; don't guess them):
+- **LinkedIn DM:** Jordan Scott, KB Hunt, Lauren McCann (links in the table above)
+- **education@figma.com:** Figma's official education team address. Send the full message here too, addressed to Lauren McCann
+- **friends.figma.com:** "Contact Us" button for the Friends of Figma team
+
 ### LinkedIn connection note (under 300 characters)
 
 ```
@@ -25,21 +30,25 @@ Hi Jordan, I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing
 
 ### Full message (after they accept, or by email)
 
+**Email subject:** Partnership proposal: Figma × Cohort Zero, design course across Pakistan
+
 ```
 Hi Jordan,
 
 I'm Hassan, Founder of Cohort Zero, one of Pakistan's fastest-growing builder ecosystems with 1,000+ students and young builders across 19+ cities.
 
-We're launching a UI/UX design course for Pakistani students, built entirely on Figma, with a strong AI track (Figma Make and AI-assisted prototyping), led by our own trainer.
+We're launching a UI/UX design course for students across Pakistan, built entirely on Figma, with a strong AI track (Figma Make and AI-assisted prototyping), led by our own trainer.
 
-We'll run everything end to end: the course, the trainer, the students and the final projects. From Figma, we'd only need two things:
+We'd love to make this an official partnership: Figma × Cohort Zero, with Figma as the Official Design Partner of the course across Pakistan.
+
+We'll run everything end to end: the course, the trainer, the students and the final projects. From Figma, we'd only need:
 
 • Dedicated access for our students: a redeem code or a special link so every student can use Figma's full features while building their course projects
 • Rewards for top performers: coupon codes for a few months of Figma Professional for the best projects
 
 What Figma gets:
+• "Official Design Partner" branding on the course, certificates, events and all our promotion across Pakistan
 • Hundreds of Pakistani students learning design on Figma from day one
-• Figma's logo and name on the course, certificates and all our promotion
 • A showcase of the best student projects, shared across our network
 • A ready-made partner for any future Figma programme in Pakistan
 
