@@ -92,11 +92,13 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0F;font-family:A
   <div class="lbl red" style="margin-bottom:24px">TOGETHER WITH</div>
   <div class="big" style="font-size:84px">Signed MoUs and partnerships<br><span class="ser red" style="font-size:98px">in Pakistan and abroad.</span></div>
  </div>
- <div class="a" style="left:90px;right:90px;top:1020px;display:grid;grid-template-columns:repeat(2,1fr);gap:34px">
-  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/partner-nexaura-logo-white.png" style="height:70px"></div>
-  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/hrc.png" class="logo-w" style="height:150px"></div>
-  <div class="pl" style="height:220px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/mashal.png" class="logo-w" style="height:150px"></div>
-  <div class="pl" style="height:220px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:center;gap:24px"><img src="img/nutech-ais.jpg" style="height:170px;border-radius:50%"><img src="img/imun.jpg" style="height:170px;border-radius:50%"></div>
+ <div class="a" style="left:90px;right:90px;top:990px;display:grid;grid-template-columns:repeat(2,1fr);gap:30px">
+  <div class="pl" style="height:200px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/partner-nexaura-logo-white.png" style="height:66px"></div>
+  <div class="pl" style="height:200px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px"><div style="font-weight:900;font-size:62px;letter-spacing:-.02em;line-height:1">Qawex</div><div style="font-stretch:125%;font-weight:700;font-size:20px;letter-spacing:.32em;color:#FF2E45">SOLUTIONS</div></div>
+  <div class="pl" style="height:200px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/hrc.png" class="logo-w" style="height:140px"></div>
+  <div class="pl" style="height:200px;border-radius:26px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center"><img src="img/mashal.png" class="logo-w" style="height:140px"></div>
+  <div class="pl" style="height:200px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/nutech-ais.jpg" style="height:170px;border-radius:50%"></div>
+  <div class="pl" style="height:200px;border-radius:26px;background:#fff;display:flex;align-items:center;justify-content:center"><img src="img/imun.jpg" style="height:170px;border-radius:50%"></div>
  </div></div>
 
 <!-- S9 sessions -->
@@ -176,7 +178,7 @@ async function render(t){
  const r=cl((t-23.8)/2.86);$('ring1').style.transform=`scale(${.7+.4*r})`;$('ring2').style.transform=`scale(${.8+.3*r}) rotate(${r*20}deg)`;
  rise($('s7l'),t,23.8,.6,40);rise($('s7t'),t,24.94,.55);
  // S8
- rise($('s8t'),t,26.66,.45);document.querySelectorAll('.pl').forEach((e,i)=>{const p=eo((t-(26.95+i*.42))/.35);e.style.opacity=p;e.style.transform=`scale(${.85+.15*p})`;});
+ rise($('s8t'),t,26.66,.45);document.querySelectorAll('.pl').forEach((e,i)=>{const p=eo((t-(26.9+i*.29))/.3);e.style.opacity=p;e.style.transform=`scale(${.85+.15*p})`;});
  // S9 cards on beats
  rise($('s9t'),t,28.75,.4);
  const cb=[28.75,29.51,30.09,30.65,31.23];
