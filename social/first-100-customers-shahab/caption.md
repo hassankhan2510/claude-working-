@@ -170,5 +170,6 @@ This Saturday, Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation a
 
 📅 Saturday, 2 January 2027 · 9:00 PM PKT · Live online
 Register: https://docs.google.com/forms/d/e/1FAIpQLSeA8mE27_q-gmXeHAV-IL3-Tin8XjQn8LOVC1QhXa9UlUgZIA/viewform
+Join our WhatsApp group: https://chat.whatsapp.com/E7khG8rvqBv4qZg2rK2inD
 
 #CohortZero #Startups #Founders #MetaAds #Pakistan
