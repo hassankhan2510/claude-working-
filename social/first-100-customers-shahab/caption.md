@@ -74,3 +74,67 @@ This session is for founders, freelancers and students across Pakistan who want 
 Register here: [registration link]
 
 #CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
+
+## Hook-first versions
+
+### Opening hooks (pick one)
+
+1. You don't need a big budget to get your first 100 customers. You need this session. 🔥
+2. Spending on ads and getting nothing back? Saturday, 9 PM. Don't miss this one. 🚨
+3. 50+ clients scaled. Now he's sharing exactly how. 👀
+4. Your first 100 customers are closer than you think. 🎯
+5. Stop burning money on Meta Ads. Start getting customers. ⚡
+
+### Network version (WhatsApp), hook first
+
+🚨 *Spending on ads and getting nothing back? This one's for you.*
+
+Your first 100 customers don't need a big budget. They need the right system, and this Saturday you'll learn it live.
+
+🎯 *Your First 100 Customers Without a Big Budget & Meta Ads, Explained Simply*
+
+🎤 *Muhammad Shahab Iqbal*, Founder & CEO of The Digital Corporation and CV Ustad. He has scaled 50+ B2B and agency clients, and he's showing you how.
+
+What you'll learn:
+✅ How to find and close your first 100 customers on a small budget
+✅ Meta Ads explained simply: what works and what wastes money
+✅ A step-by-step system you can start using the same week
+
+👥 For founders, freelancers and students across Pakistan
+
+📅 Saturday, 2 January 2027
+🕘 9:00 PM PKT
+📍 Live online
+
+Seats are filling up. Register now 👇
+[registration link]
+
+Tag a friend who's starting a business. They need this.
+
+### LinkedIn, hook first
+
+You don't need a big budget to get your first 100 customers.
+
+You need the right system.
+
+Most founders and freelancers learn this the hard way. They spend on ads, the clicks come in, the customers don't, and the money is gone.
+
+This Saturday, we're breaking that cycle live.
+
+🎯 "Your First 100 Customers Without a Big Budget & Meta Ads, Explained Simply"
+
+Muhammad Shahab Iqbal, Founder & CEO of The Digital Corporation and CV Ustad, has scaled 50+ B2B and agency clients. In this session, he's sharing how:
+
+• Find and close your first 100 customers on a small budget
+• Make Meta Ads work for you, explained simply: what to spend on and what to skip
+• Build a customer acquisition system you can start using the same week
+
+If you're a founder, freelancer or student in Pakistan who wants real customers, not just more followers, be in the room.
+
+📅 Saturday, 2 January 2027
+🕘 9:00 PM PKT
+📍 Live online
+
+Register here: [registration link]
+
+#CohortZero #Startups #Founders #Freelancing #MetaAds #DigitalMarketing #CustomerAcquisition #Pakistan
