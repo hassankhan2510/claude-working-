@@ -12,6 +12,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0F;font-family:A
 .cl.ser{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;font-size:104px;letter-spacing:-.01em}
 .hl{background:#E0182F;padding:0 16px;border-radius:12px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
 .r{color:#FF2E45}
+.cl.sub{font-size:46px;font-weight:600;line-height:1.25;letter-spacing:-.005em;margin-top:18px;color:rgba(255,255,255,.95)}
 .cl.pill{display:inline-block;font-size:30px;font-stretch:125%;font-weight:800;letter-spacing:.24em;text-transform:uppercase;background:#fff;color:#C8102E;padding:14px 30px;border-radius:50px;margin-bottom:26px;text-shadow:none}
 #flash{inset:0;background:#fff;opacity:0}
 #grid{left:90px;right:90px;top:760px;display:grid;grid-template-columns:repeat(2,1fr);gap:28px;opacity:0}
@@ -49,30 +50,31 @@ body{width:1080px;height:1920px;overflow:hidden;background:#0B0B0F;font-family:A
 // [start,end, media, opts, captions:[[t,html,cls]]]
 const SEQ=(p,n)=>({seq:p,n});
 const SC=[
- [0,3.19,{seq:'ib',off:9.0,n:593},{zoom:[1.0,1.1]},[[0.15,'Talent is in'],[0.92,'<span class="hl">every city</span><br>of Pakistan.']]],
+ [0,3.19,{seq:'ib',off:9.0,n:593},{zoom:[1.0,1.1]},[[0.15,'Potential is in'],[0.92,'<span class="hl">every city</span><br>of Pakistan.']]],
  [3.19,4.73,{seq:'ib',off:12.0,n:593,bw:1},{zoom:[1.1,1.0]},[[3.22,'Opportunity','ser'],[3.77,'<span class="hl">isn\'t.</span>']]],
- [4.73,7.77,{img:'img/hassan.jpg',pos:'50% 30%'},{zoom:[1.0,1.12]},[[4.78,'At 22,','ser'],[5.31,'I started <span class="hl">Cohort Zero.</span>'],[6.63,'Hassan Khan · Founder','sm']]],
- [7.77,10.41,{seq:'ib',off:2.0,n:593},{zoom:[1.12,1.0]},[[7.8,'Enterprise AI.'],[8.91,'<span class="hl">Vibe coding.</span>']]],
- [10.41,12.34,{seq:'ib',off:5.0,n:593},{zoom:[1.0,1.1]},[[10.45,'Taught live','ser'],[11.2,'to <span class="hl">builders.</span>']]],
- [12.34,14.08,{seq:'ib',off:14.5,n:593},{zoom:[1.1,1.0]},[[12.38,'Real skills.'],[12.95,'<span class="hl">Not just theory.</span>']]],
- [14.08,16.71,{seq:'nu',off:2.4,n:856},{zoom:[1.0,1.08]},[[14.12,'Because tech should'],[15.22,'<span class="hl">include everyone.</span>']]],
- [16.71,19.77,{seq:'ma',off:0,n:96},{zoom:[1.0,1.08]},[[16.75,'Signing MoUs','ser'],[17.5,'to open doors for<br><span class="hl">every builder</span>']]],
- [19.77,21.49,{seq:'mb',off:0,n:54},{zoom:[1.05,1.0]},[[19.8,'with Mashal &amp; the<br><span class="hl">Human Rights Council</span><br>of Pakistan']]],
- [21.49,24.35,{img:'img/hassan.jpg',pos:'50% 30%',dim:.22,blur:16},{grid:1},[[21.53,'Our partners','sm']]],
- [24.35,25.4,{img:'img/session-saad-siddique-crop.jpg',card:1,dim:.35,blur:24,pos:'50% 50%'},{zoom:[1.05,1.0]},[[24.38,'Experts from <span class="hl">Microsoft</span>,']]],
- [25.4,26.44,{img:'img/meet1.png',card:1,dim:.35,blur:24,pos:'30% 50%'},{zoom:[1.05,1.0]},[[25.43,'<span class="hl">Ericsson</span> &amp; <span class="hl">Harvard</span>']]],
- [26.44,28.92,{seq:'ib',off:16.0,n:593},{zoom:[1.0,1.1]},[[26.48,'<span class="hl">1,000+</span> builders.'],[27.2,'<span class="hl">19+</span> cities.']]],
- [28.92,31.2,{img:'img/event-ibadat-talk-1.jpg',pos:'50% 40%',bw:1},{zoom:[1.04,1.14]},[[28.96,'Knowledge','ser'],[29.48,'for <span class="hl">everyone.</span>'],[30.05,'In every city.']]],
- [31.2,33.5,{img:'img/hassan.jpg',pos:'50% 30%',dim:.2,blur:22},{},[[31.24,'Coming next','pill'],[31.78,'Cohort Zero'],[32.36,'<span class="hl">Research Program</span>']]],
- [33.5,36.33,{img:'img/event-ibadat-talk-2.jpg',pos:'50% 40%',dim:.22,blur:22},{},[[33.54,'Pakistan\'s first','ser'],[34.42,'<span class="hl">AI &amp; Deep Tech</span><br>Research Lab']]],
- [36.33,38.14,{img:'img/event-ibadat-talk-2.jpg',pos:'50% 40%'},{zoom:[1.12,1.0]},[[36.37,'This is just'],[36.93,'<span class="hl">the beginning.</span>']]],
+ [4.73,7.77,{img:'img/hassan.jpg',pos:'50% 30%'},{zoom:[1.0,1.12]},[[4.78,'At 21,','ser'],[5.31,'I started <span class="hl">Cohort Zero.</span>'],[6.63,'Hassan Khan · Founder','sm']]],
+ [7.77,10.65,{seq:'ib',off:2.0,n:593},{zoom:[1.1,1.0],capTop:'200px'},[[7.8,'On stage','sm'],[8.35,'<span class="hl">Enterprise AI</span>'],[8.91,'How real companies put AI agents<br>to work on real problems.','sub']]],
+ [10.65,13.48,{seq:'ib',off:4.9,n:593},{zoom:[1.0,1.1],capTop:'200px'},[[10.68,'Live','sm'],[11.2,'<span class="hl">Vibe coding</span>'],[11.78,'Building real apps just by<br>describing them to AI.','sub']]],
+ [13.48,14.64,{seq:'ib',off:14.5,n:593},{zoom:[1.1,1.0]},[[13.5,'Real skills.'],[13.9,'<span class="hl">Not just theory.</span>']]],
+ [14.64,17.5,{seq:'nu',off:12.6,n:856,pos:'50% 55%'},{zoom:[1.05,1.18],capTop:'200px'},[[14.67,'Speaking on','sm'],[15.22,'<span class="hl">Accessible tech</span>'],[15.78,'Designing technology that works<br>for every ability.','sub']]],
+ [17.5,19.19,{seq:'nu',off:18.3,n:856},{zoom:[1.1,1.0]},[[17.53,'Tech that leaves'],[18.05,'<span class="hl">no one behind.</span>']]],
+ [19.19,21.49,{seq:'ma',off:0,n:96},{zoom:[1.0,1.08]},[[19.22,'Signing MoUs','ser'],[19.77,'to open doors for<br><span class="hl">every builder</span>']]],
+ [21.49,23.21,{seq:'mb',off:0,n:54},{zoom:[1.05,1.0]},[[21.52,'with Mashal &amp; the<br><span class="hl">Human Rights Council</span><br>of Pakistan']]],
+ [23.21,25.51,{img:'img/hassan.jpg',pos:'50% 30%',dim:.22,blur:16},{grid:1},[[23.25,'Our partners','sm']]],
+ [25.51,26.65,{img:'img/session-saad-siddique-crop.jpg',card:1,dim:.35,blur:24,pos:'50% 50%'},{zoom:[1.05,1.0]},[[25.54,'Experts from <span class="hl">Microsoft</span>,']]],
+ [26.65,27.78,{img:'img/meet1.png',card:1,dim:.35,blur:24,pos:'30% 50%'},{zoom:[1.05,1.0]},[[26.68,'<span class="hl">Ericsson</span> &amp; <span class="hl">Harvard</span>']]],
+ [27.78,29.48,{seq:'ib',off:16.0,n:593},{zoom:[1.0,1.1]},[[27.81,'<span class="hl">1,000+</span> builders.'],[28.34,'<span class="hl">19+</span> cities.']]],
+ [29.48,31.75,{img:'img/event-ibadat-talk-1.jpg',pos:'50% 40%',bw:1},{zoom:[1.04,1.14]},[[29.52,'Knowledge','ser'],[30.06,'for <span class="hl">everyone.</span>'],[30.62,'In every city.']]],
+ [31.75,33.5,{img:'img/hassan.jpg',pos:'50% 30%',dim:.2,blur:22},{},[[31.78,'Coming next','pill'],[32.36,'Cohort Zero'],[32.91,'<span class="hl">Research Program</span>']]],
+ [33.5,36.33,{img:'img/event-ibadat-talk-2.jpg',pos:'50% 40%',dim:.22,blur:22},{},[[33.53,'Coming next','pill'],[34.05,'Pakistan\'s first','ser'],[34.63,'<span class="hl">AI &amp; Deep Tech</span><br>Research Lab']]],
+ [36.33,38.14,{img:'img/event-ibadat-talk-2.jpg',pos:'50% 40%'},{zoom:[1.12,1.0]},[[36.36,'This is just'],[36.93,'<span class="hl">the beginning.</span>']]],
 ];
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));const eo=x=>1-Math.pow(1-cl(x),3);
 const pad=n=>String(n).padStart(4,'0');
 let lastCap='';
 const CITIES=['Quetta, Balochistan','Peshawar, KPK','Gilgit, Gilgit-Baltistan','Karachi, Sindh','Lahore, Punjab','Muzaffarabad, AJK','Multan, Punjab','Gwadar, Balochistan','Abbottabad, KPK','Islamabad'];
-const CW=[[0.92,3.19],[26.48,28.92],[30.05,31.2]];
+const CW=[[0.92,3.19],[27.78,29.48],[30.62,31.75]];
 async function render(t){
  {const w=CW.find(w=>t>=w[0]&&t<w[1]);const c=$('city');if(w){const k=Math.floor((t-0.92)/0.289);$('cityt').textContent=CITIES[((k%CITIES.length)+CITIES.length)%CITIES.length];const q=eo((t-w[0])/.2);c.style.opacity=q;c.style.transform=`scale(${1+.08*Math.exp(-((t-0.92)%0.289)*20)})`;}else c.style.opacity=0;}
  const media=$('media');let waits=[];
@@ -94,7 +96,7 @@ async function render(t){
  const shown=caps.filter(c=>t>=c[0]);
  const html=shown.map((c,i)=>`<span class="cl ${c[2]||''}" data-t="${c[0]}">${c[1]}</span>`).join('');
  if(html!==lastCap){$('cap').innerHTML=html;lastCap=html;}
- $('cap').style.top=o.grid?'560px':'1180px';
+ $('cap').style.top=o.grid?'560px':(o.capTop||'1180px');
  [...$('cap').children].forEach(e=>{const q=eo((t-(+e.dataset.t))/.22);e.style.opacity=q;e.style.transform=`scale(${1.25-.25*q})`;});
  await Promise.all(waits);
 }
